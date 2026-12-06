@@ -1,0 +1,16 @@
+[
+  "distance_nm",
+  "vessel_speed_knots",
+  "wind_speed_knots",
+  "wave_height_m",
+  "port_congestion_level",
+  "origin_Casablanca",
+  "origin_Dakar",
+  "origin_Tanger Med",
+  "destination_Casablanca",
+  "destination_Dakar",
+  "destination_Tanger Med",
+  "vessel_type_Container",
+  "vessel_type_Ro-Ro",
+  "vessel_type_Tanker"
+]

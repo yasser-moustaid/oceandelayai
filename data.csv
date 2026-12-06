@@ -1,0 +1,2001 @@
+origin,destination,distance_nm,vessel_speed_knots,vessel_type,wind_speed_knots,wave_height_m,port_congestion_level,actual_delay_hours
+Dakar,Tanger Med,1450.0,19.42,Container,18.14,2.24,0.102,2.03
+Dakar,Casablanca,1300.0,12.3,Container,7.97,1.99,0.027,1.82
+Tanger Med,Casablanca,280.0,16.49,Container,15.16,3.39,0.759,10.55
+Casablanca,Tanger Med,280.0,21.57,Container,25.07,1.62,0.097,1.88
+Casablanca,Dakar,1300.0,19.3,Container,0.0,1.31,0.379,3.17
+Dakar,Casablanca,1300.0,13.92,Ro-Ro,13.17,2.87,0.773,10.19
+Tanger Med,Dakar,1450.0,15.8,Container,3.48,2.24,0.163,2.52
+Dakar,Tanger Med,1450.0,18.35,Ro-Ro,27.4,1.21,0.462,5.45
+Casablanca,Tanger Med,280.0,15.24,Ro-Ro,18.31,1.53,0.822,8.6
+Tanger Med,Dakar,1450.0,20.76,Ro-Ro,10.38,1.34,0.396,4.43
+Dakar,Casablanca,1300.0,14.65,Container,18.22,2.83,0.263,4.12
+Casablanca,Dakar,1300.0,21.97,Container,9.34,2.4,0.756,9.13
+Tanger Med,Dakar,1450.0,13.6,Ro-Ro,13.44,0.82,0.385,3.88
+Casablanca,Tanger Med,280.0,19.21,Ro-Ro,12.91,1.39,0.267,2.28
+Dakar,Casablanca,1300.0,14.94,Container,18.35,1.85,0.722,7.78
+Tanger Med,Dakar,1450.0,14.98,Ro-Ro,0.0,1.1,0.153,1.4
+Tanger Med,Dakar,1450.0,15.24,Ro-Ro,36.27,2.02,0.879,11.84
+Tanger Med,Dakar,1450.0,21.47,Ro-Ro,12.02,2.59,0.069,2.42
+Dakar,Tanger Med,1450.0,18.6,Container,22.54,1.64,0.528,5.07
+Dakar,Tanger Med,1450.0,15.12,Ro-Ro,5.18,2.96,0.438,6.64
+Dakar,Casablanca,1300.0,14.48,Container,19.52,1.86,0.554,6.29
+Dakar,Tanger Med,1450.0,12.67,Container,17.49,2.5,0.514,7.03
+Casablanca,Dakar,1300.0,17.39,Container,15.24,0.17,0.576,5.83
+Casablanca,Tanger Med,280.0,12.97,Container,27.05,1.04,0.467,6.07
+Dakar,Tanger Med,1450.0,18.53,Ro-Ro,16.28,1.58,0.728,7.44
+Tanger Med,Dakar,1450.0,16.49,Ro-Ro,14.34,1.23,0.25,2.75
+Tanger Med,Casablanca,280.0,12.98,Ro-Ro,12.24,0.98,0.015,1.04
+Tanger Med,Dakar,1450.0,16.86,Tanker,25.4,1.98,0.059,2.35
+Casablanca,Tanger Med,280.0,14.65,Tanker,19.87,0.94,0.423,5.61
+Dakar,Casablanca,1300.0,13.9,Container,11.04,1.86,0.736,8.31
+Tanger Med,Casablanca,280.0,12.5,Container,0.24,2.06,0.531,6.92
+Tanger Med,Dakar,1450.0,12.68,Ro-Ro,21.33,2.33,0.942,10.9
+Dakar,Tanger Med,1450.0,17.95,Ro-Ro,11.9,1.23,0.584,5.03
+Tanger Med,Casablanca,280.0,14.66,Container,15.33,2.58,0.457,6.72
+Tanger Med,Dakar,1450.0,18.21,Tanker,14.61,1.66,0.538,5.42
+Casablanca,Tanger Med,280.0,15.7,Container,17.84,2.63,0.704,9.36
+Dakar,Tanger Med,1450.0,20.17,Ro-Ro,14.4,2.92,0.939,11.49
+Tanger Med,Dakar,1450.0,14.82,Tanker,20.96,1.98,0.687,8.22
+Casablanca,Dakar,1300.0,21.05,Tanker,20.0,1.51,0.424,4.25
+Tanger Med,Casablanca,280.0,19.41,Container,18.66,1.0,0.01,0.0
+Tanger Med,Dakar,1450.0,12.36,Ro-Ro,11.09,2.54,0.43,6.53
+Tanger Med,Casablanca,280.0,18.82,Container,19.98,1.43,0.56,5.32
+Casablanca,Tanger Med,280.0,20.65,Container,32.43,1.58,0.881,10.98
+Casablanca,Dakar,1300.0,20.64,Ro-Ro,20.03,2.03,0.787,8.36
+Tanger Med,Casablanca,280.0,20.59,Container,20.54,3.25,0.46,6.9
+Tanger Med,Dakar,1450.0,18.6,Container,31.4,1.28,0.069,2.23
+Casablanca,Dakar,1300.0,17.09,Ro-Ro,11.4,0.41,0.331,4.09
+Casablanca,Tanger Med,280.0,21.63,Ro-Ro,20.83,1.76,0.435,4.98
+Dakar,Casablanca,1300.0,18.06,Tanker,10.13,1.74,0.577,6.09
+Tanger Med,Dakar,1450.0,16.31,Tanker,30.56,3.51,0.623,10.2
+Dakar,Tanger Med,1450.0,21.0,Ro-Ro,6.15,1.75,0.326,3.47
+Tanger Med,Casablanca,280.0,21.4,Ro-Ro,8.38,1.04,0.616,5.48
+Casablanca,Dakar,1300.0,20.34,Ro-Ro,16.18,2.32,0.786,8.77
+Casablanca,Dakar,1300.0,14.14,Ro-Ro,13.62,0.1,0.796,8.4
+Tanger Med,Dakar,1450.0,17.15,Tanker,13.15,1.26,0.818,8.25
+Tanger Med,Dakar,1450.0,12.24,Container,6.04,1.83,0.85,9.82
+Tanger Med,Casablanca,280.0,20.86,Tanker,6.68,1.22,0.384,3.68
+Dakar,Tanger Med,1450.0,19.78,Container,20.67,2.08,0.696,8.47
+Casablanca,Tanger Med,280.0,14.49,Ro-Ro,23.12,1.08,0.801,8.15
+Dakar,Casablanca,1300.0,18.13,Tanker,0.0,1.62,0.831,8.07
+Dakar,Casablanca,1300.0,19.44,Container,11.88,1.9,0.247,2.64
+Dakar,Casablanca,1300.0,14.39,Ro-Ro,7.63,0.62,0.234,2.83
+Casablanca,Dakar,1300.0,12.81,Ro-Ro,22.59,2.44,0.153,3.65
+Casablanca,Dakar,1300.0,12.62,Tanker,26.07,2.2,0.77,9.54
+Dakar,Tanger Med,1450.0,15.8,Ro-Ro,25.44,1.83,0.753,9.35
+Casablanca,Tanger Med,280.0,14.19,Tanker,2.23,1.62,0.336,3.87
+Dakar,Casablanca,1300.0,13.65,Ro-Ro,13.91,1.89,0.622,7.46
+Dakar,Tanger Med,1450.0,18.43,Container,19.35,2.39,0.05,2.04
+Casablanca,Dakar,1300.0,16.55,Container,9.4,3.2,0.278,5.63
+Tanger Med,Casablanca,280.0,19.49,Container,15.47,3.67,0.224,5.56
+Tanger Med,Dakar,1450.0,21.5,Container,18.51,1.95,0.152,2.52
+Dakar,Tanger Med,1450.0,18.99,Tanker,26.48,1.85,0.607,7.13
+Dakar,Tanger Med,1450.0,21.65,Container,19.42,1.91,0.312,3.31
+Casablanca,Tanger Med,280.0,17.92,Container,0.0,2.09,0.697,7.57
+Casablanca,Tanger Med,280.0,19.83,Ro-Ro,13.15,2.49,0.371,4.78
+Casablanca,Dakar,1300.0,16.34,Container,17.73,0.71,0.46,5.29
+Tanger Med,Casablanca,280.0,19.34,Container,24.2,1.66,0.808,8.42
+Casablanca,Dakar,1300.0,20.52,Tanker,15.82,1.97,0.882,9.35
+Tanger Med,Casablanca,280.0,18.1,Ro-Ro,16.6,1.93,0.851,9.21
+Casablanca,Dakar,1300.0,20.8,Tanker,23.03,1.61,0.01,0.35
+Tanger Med,Dakar,1450.0,19.2,Container,4.56,1.9,0.691,7.22
+Tanger Med,Dakar,1450.0,14.22,Tanker,10.62,1.56,0.582,5.93
+Casablanca,Dakar,1300.0,21.97,Tanker,10.92,1.57,0.454,4.55
+Dakar,Tanger Med,1450.0,13.2,Tanker,23.43,0.48,0.185,2.51
+Tanger Med,Casablanca,280.0,19.25,Tanker,27.65,1.66,0.283,4.16
+Tanger Med,Casablanca,280.0,15.02,Container,21.1,1.69,0.046,0.92
+Tanger Med,Casablanca,280.0,21.44,Ro-Ro,9.34,0.78,0.103,1.32
+Casablanca,Dakar,1300.0,13.84,Tanker,18.5,3.61,0.478,8.33
+Tanger Med,Casablanca,280.0,12.74,Tanker,16.18,1.61,0.149,1.79
+Tanger Med,Dakar,1450.0,19.64,Ro-Ro,15.38,0.69,0.226,1.88
+Dakar,Casablanca,1300.0,21.09,Tanker,14.87,2.82,0.429,6.03
+Dakar,Tanger Med,1450.0,18.26,Container,16.82,1.77,0.24,2.92
+Dakar,Tanger Med,1450.0,12.03,Container,7.78,2.13,0.291,4.33
+Dakar,Casablanca,1300.0,18.87,Container,30.45,3.05,0.625,9.39
+Dakar,Tanger Med,1450.0,13.15,Tanker,18.72,2.25,0.266,4.17
+Casablanca,Dakar,1300.0,13.24,Tanker,20.19,1.33,0.943,9.33
+Dakar,Casablanca,1300.0,12.8,Tanker,26.24,2.01,0.322,5.1
+Dakar,Tanger Med,1450.0,20.21,Ro-Ro,21.5,0.6,0.175,1.66
+Dakar,Casablanca,1300.0,13.81,Tanker,8.24,1.22,0.492,5.53
+Casablanca,Dakar,1300.0,13.05,Ro-Ro,22.01,2.24,0.495,6.93
+Dakar,Casablanca,1300.0,12.37,Ro-Ro,23.19,2.12,0.116,2.96
+Tanger Med,Casablanca,280.0,12.54,Tanker,2.15,0.69,0.498,5.36
+Casablanca,Tanger Med,280.0,14.67,Container,22.48,2.28,0.881,10.38
+Dakar,Tanger Med,1450.0,13.58,Ro-Ro,18.19,0.84,0.093,1.14
+Tanger Med,Casablanca,280.0,18.48,Container,28.54,3.33,0.292,6.41
+Casablanca,Dakar,1300.0,16.57,Container,10.03,2.12,0.599,7.15
+Dakar,Tanger Med,1450.0,14.76,Container,20.06,1.0,0.934,8.96
+Casablanca,Dakar,1300.0,17.8,Ro-Ro,17.28,0.94,0.447,3.89
+Casablanca,Dakar,1300.0,17.52,Tanker,9.51,1.56,0.322,3.55
+Dakar,Casablanca,1300.0,20.56,Container,29.46,1.21,0.473,6.03
+Casablanca,Dakar,1300.0,19.92,Ro-Ro,15.35,1.42,0.965,10.29
+Casablanca,Tanger Med,280.0,13.0,Tanker,32.78,1.92,0.144,3.93
+Dakar,Tanger Med,1450.0,16.69,Container,25.14,1.66,0.693,7.47
+Dakar,Casablanca,1300.0,18.27,Tanker,5.36,2.5,0.541,6.55
+Dakar,Tanger Med,1450.0,18.31,Container,42.29,0.48,0.747,10.0
+Dakar,Tanger Med,1450.0,13.66,Tanker,19.47,1.74,0.324,4.0
+Tanger Med,Casablanca,280.0,15.75,Tanker,24.01,2.58,0.566,7.89
+Tanger Med,Casablanca,280.0,18.83,Ro-Ro,13.29,0.74,0.232,2.33
+Dakar,Casablanca,1300.0,14.55,Tanker,32.43,1.89,0.901,11.23
+Casablanca,Dakar,1300.0,14.99,Ro-Ro,13.79,2.99,0.457,6.77
+Casablanca,Tanger Med,280.0,20.53,Tanker,24.14,2.29,0.359,5.04
+Tanger Med,Casablanca,280.0,12.08,Tanker,29.89,2.72,0.974,12.65
+Dakar,Casablanca,1300.0,19.76,Tanker,19.79,3.23,0.219,4.71
+Dakar,Tanger Med,1450.0,12.97,Ro-Ro,23.65,1.64,0.789,8.86
+Tanger Med,Casablanca,280.0,13.31,Ro-Ro,24.0,1.42,0.416,5.2
+Casablanca,Dakar,1300.0,14.57,Container,31.39,2.21,0.806,10.34
+Dakar,Casablanca,1300.0,16.68,Container,29.93,2.41,0.226,4.6
+Casablanca,Dakar,1300.0,19.91,Container,7.28,2.79,0.455,6.39
+Dakar,Casablanca,1300.0,15.81,Ro-Ro,13.03,1.21,0.675,6.45
+Dakar,Casablanca,1300.0,14.21,Ro-Ro,19.98,3.17,0.909,11.98
+Casablanca,Dakar,1300.0,13.4,Container,24.43,1.57,0.493,6.53
+Tanger Med,Casablanca,280.0,15.71,Tanker,27.58,2.97,0.54,8.38
+Dakar,Tanger Med,1450.0,18.55,Tanker,23.55,0.84,0.939,9.72
+Tanger Med,Casablanca,280.0,21.51,Tanker,30.04,2.03,0.686,8.68
+Dakar,Casablanca,1300.0,15.98,Container,19.51,2.18,0.848,9.1
+Dakar,Tanger Med,1450.0,19.87,Container,21.31,1.82,0.565,6.44
+Tanger Med,Dakar,1450.0,14.16,Ro-Ro,22.88,1.28,0.148,2.15
+Tanger Med,Dakar,1450.0,14.51,Ro-Ro,17.65,2.34,0.026,2.17
+Tanger Med,Casablanca,280.0,17.89,Container,24.25,1.86,0.127,2.14
+Tanger Med,Casablanca,280.0,19.78,Tanker,19.87,1.42,0.504,5.03
+Dakar,Tanger Med,1450.0,19.83,Ro-Ro,24.51,1.08,0.458,5.24
+Casablanca,Dakar,1300.0,18.86,Tanker,17.36,0.1,0.073,0.78
+Tanger Med,Casablanca,280.0,13.48,Ro-Ro,25.86,2.6,0.585,8.37
+Dakar,Casablanca,1300.0,17.06,Tanker,10.39,0.51,0.114,1.48
+Dakar,Tanger Med,1450.0,16.52,Tanker,18.98,2.52,0.453,5.94
+Casablanca,Dakar,1300.0,14.55,Ro-Ro,19.8,2.97,0.474,6.92
+Tanger Med,Dakar,1450.0,16.32,Container,17.74,1.03,0.13,2.25
+Dakar,Casablanca,1300.0,13.22,Ro-Ro,25.38,1.08,0.75,8.94
+Dakar,Tanger Med,1450.0,18.0,Tanker,11.74,2.64,0.213,3.59
+Tanger Med,Casablanca,280.0,15.68,Ro-Ro,13.25,1.88,0.807,8.33
+Dakar,Tanger Med,1450.0,21.29,Ro-Ro,21.02,1.25,0.18,1.83
+Casablanca,Dakar,1300.0,13.81,Container,11.42,2.53,0.07,2.88
+Dakar,Tanger Med,1450.0,19.46,Container,19.81,2.61,0.341,4.58
+Dakar,Tanger Med,1450.0,13.56,Container,27.32,1.81,0.082,2.38
+Casablanca,Dakar,1300.0,18.07,Tanker,13.22,2.09,0.512,5.85
+Dakar,Casablanca,1300.0,18.67,Ro-Ro,21.21,2.57,0.599,7.73
+Tanger Med,Dakar,1450.0,21.45,Tanker,19.48,0.45,0.289,3.19
+Casablanca,Tanger Med,280.0,15.8,Container,24.42,1.53,0.833,8.68
+Casablanca,Tanger Med,280.0,20.62,Tanker,19.5,1.84,0.921,9.98
+Dakar,Casablanca,1300.0,18.4,Ro-Ro,10.02,1.6,0.966,10.15
+Tanger Med,Casablanca,280.0,21.2,Ro-Ro,31.13,2.61,0.243,4.96
+Casablanca,Dakar,1300.0,15.4,Ro-Ro,12.84,1.56,0.51,5.58
+Tanger Med,Dakar,1450.0,15.51,Tanker,29.13,1.5,0.148,2.99
+Tanger Med,Dakar,1450.0,12.75,Ro-Ro,21.7,2.87,0.464,7.03
+Dakar,Casablanca,1300.0,21.24,Ro-Ro,7.56,1.35,0.625,6.57
+Tanger Med,Casablanca,280.0,16.69,Container,9.53,0.83,0.591,5.56
+Casablanca,Tanger Med,280.0,16.62,Tanker,25.46,1.98,0.287,3.72
+Tanger Med,Casablanca,280.0,17.8,Tanker,0.63,3.06,0.041,2.45
+Dakar,Tanger Med,1450.0,18.05,Tanker,0.0,1.78,0.451,5.15
+Dakar,Tanger Med,1450.0,18.46,Ro-Ro,3.86,3.02,0.991,12.17
+Dakar,Tanger Med,1450.0,15.73,Tanker,16.32,2.6,0.338,4.6
+Dakar,Casablanca,1300.0,15.3,Container,9.85,1.06,0.252,2.61
+Dakar,Tanger Med,1450.0,12.82,Tanker,8.79,0.27,0.31,3.23
+Tanger Med,Dakar,1450.0,17.59,Tanker,8.21,1.36,0.128,1.07
+Dakar,Tanger Med,1450.0,18.7,Ro-Ro,16.47,1.79,0.309,3.8
+Casablanca,Tanger Med,280.0,22.0,Container,15.79,2.18,0.788,9.07
+Dakar,Tanger Med,1450.0,15.37,Ro-Ro,18.43,1.38,0.377,4.33
+Dakar,Tanger Med,1450.0,16.38,Ro-Ro,30.86,0.78,0.238,4.09
+Casablanca,Dakar,1300.0,19.84,Ro-Ro,18.59,2.39,0.966,11.07
+Tanger Med,Casablanca,280.0,21.47,Ro-Ro,1.08,2.69,0.282,4.45
+Casablanca,Dakar,1300.0,20.17,Container,19.38,1.39,0.25,2.05
+Dakar,Tanger Med,1450.0,20.46,Ro-Ro,5.37,2.19,0.763,8.37
+Casablanca,Dakar,1300.0,13.47,Ro-Ro,0.12,2.54,0.222,3.73
+Tanger Med,Casablanca,280.0,15.96,Container,20.24,1.24,0.082,1.26
+Tanger Med,Dakar,1450.0,21.31,Tanker,24.16,0.82,0.791,8.6
+Casablanca,Tanger Med,280.0,16.69,Ro-Ro,23.01,0.5,0.019,0.15
+Tanger Med,Dakar,1450.0,21.4,Ro-Ro,11.5,1.27,0.776,7.77
+Tanger Med,Casablanca,280.0,19.94,Ro-Ro,22.07,1.43,0.905,9.34
+Dakar,Tanger Med,1450.0,17.15,Ro-Ro,18.23,2.24,0.429,5.2
+Casablanca,Tanger Med,280.0,18.68,Ro-Ro,14.08,1.05,0.953,9.48
+Dakar,Tanger Med,1450.0,20.73,Tanker,25.62,2.01,0.373,5.11
+Tanger Med,Casablanca,280.0,19.33,Container,10.48,0.85,0.735,6.92
+Casablanca,Tanger Med,280.0,15.52,Container,11.94,2.77,0.83,9.88
+Casablanca,Tanger Med,280.0,12.63,Container,0.0,1.94,0.293,3.59
+Tanger Med,Dakar,1450.0,15.16,Container,15.03,2.55,0.815,9.75
+Dakar,Tanger Med,1450.0,15.57,Tanker,18.36,2.11,0.332,3.68
+Tanger Med,Casablanca,280.0,20.89,Tanker,17.29,0.1,0.387,4.27
+Casablanca,Dakar,1300.0,14.67,Ro-Ro,16.46,2.53,0.431,6.2
+Tanger Med,Casablanca,280.0,13.03,Tanker,14.85,2.39,0.446,6.06
+Casablanca,Dakar,1300.0,12.42,Tanker,13.27,2.31,0.998,11.32
+Casablanca,Tanger Med,280.0,18.71,Container,10.02,2.33,0.75,8.71
+Dakar,Casablanca,1300.0,13.26,Container,19.7,1.9,0.362,5.06
+Dakar,Tanger Med,1450.0,13.53,Ro-Ro,10.68,2.04,0.444,5.72
+Casablanca,Dakar,1300.0,18.5,Tanker,20.02,1.8,0.736,7.95
+Casablanca,Dakar,1300.0,13.18,Ro-Ro,19.95,0.57,0.215,2.12
+Casablanca,Tanger Med,280.0,13.36,Container,10.04,2.24,0.713,8.63
+Tanger Med,Casablanca,280.0,15.47,Ro-Ro,27.18,2.2,0.891,11.28
+Dakar,Tanger Med,1450.0,17.09,Tanker,7.85,2.19,0.139,2.59
+Casablanca,Tanger Med,280.0,17.54,Tanker,8.19,2.86,0.552,7.35
+Casablanca,Dakar,1300.0,19.19,Ro-Ro,15.8,0.45,0.823,8.13
+Tanger Med,Dakar,1450.0,18.42,Tanker,6.51,2.17,0.345,4.83
+Dakar,Tanger Med,1450.0,16.33,Container,8.34,2.03,0.124,2.05
+Tanger Med,Casablanca,280.0,13.62,Container,23.24,1.57,0.947,10.02
+Tanger Med,Casablanca,280.0,18.35,Container,17.23,1.41,0.303,2.97
+Dakar,Tanger Med,1450.0,18.41,Ro-Ro,9.16,1.22,0.171,1.17
+Casablanca,Tanger Med,280.0,12.81,Container,5.85,3.1,0.265,5.11
+Tanger Med,Casablanca,280.0,18.39,Ro-Ro,6.76,1.81,0.29,3.72
+Dakar,Casablanca,1300.0,16.54,Tanker,15.53,1.62,0.416,4.25
+Casablanca,Tanger Med,280.0,18.07,Tanker,13.12,2.98,0.734,10.02
+Tanger Med,Casablanca,280.0,17.62,Ro-Ro,1.29,1.42,0.267,3.06
+Tanger Med,Dakar,1450.0,12.51,Container,33.05,1.26,0.418,6.92
+Casablanca,Dakar,1300.0,19.63,Container,13.99,0.84,0.499,4.99
+Casablanca,Dakar,1300.0,12.9,Container,11.07,2.35,0.241,3.91
+Casablanca,Dakar,1300.0,20.82,Ro-Ro,16.74,1.29,0.537,5.04
+Tanger Med,Casablanca,280.0,20.82,Container,16.09,0.45,0.366,3.29
+Tanger Med,Casablanca,280.0,14.89,Ro-Ro,24.08,1.14,0.55,6.49
+Dakar,Tanger Med,1450.0,21.75,Container,6.81,2.68,0.339,5.59
+Tanger Med,Casablanca,280.0,12.4,Ro-Ro,12.98,3.03,0.804,10.76
+Dakar,Casablanca,1300.0,18.06,Container,10.9,1.73,0.613,7.01
+Dakar,Casablanca,1300.0,15.36,Ro-Ro,38.84,2.27,0.709,10.26
+Casablanca,Dakar,1300.0,15.68,Container,7.7,0.1,0.584,6.19
+Dakar,Tanger Med,1450.0,16.75,Ro-Ro,5.69,3.17,0.776,10.07
+Dakar,Tanger Med,1450.0,12.51,Ro-Ro,8.32,1.92,0.721,8.29
+Dakar,Tanger Med,1450.0,17.73,Container,10.27,1.64,0.441,4.41
+Casablanca,Tanger Med,280.0,18.91,Tanker,6.32,2.54,0.921,11.06
+Tanger Med,Dakar,1450.0,14.07,Ro-Ro,8.64,1.26,0.525,6.02
+Casablanca,Tanger Med,280.0,21.12,Tanker,13.9,2.43,0.772,8.93
+Dakar,Casablanca,1300.0,16.84,Ro-Ro,6.7,2.42,0.298,4.29
+Casablanca,Dakar,1300.0,14.07,Ro-Ro,16.05,1.13,0.349,4.37
+Casablanca,Dakar,1300.0,17.73,Container,12.23,0.16,0.395,3.77
+Casablanca,Tanger Med,280.0,12.42,Tanker,21.12,1.71,0.924,9.79
+Tanger Med,Dakar,1450.0,14.71,Ro-Ro,6.98,1.21,0.109,1.25
+Dakar,Tanger Med,1450.0,12.51,Container,22.74,1.48,0.233,3.35
+Casablanca,Tanger Med,280.0,19.71,Ro-Ro,22.22,2.81,0.929,11.4
+Casablanca,Dakar,1300.0,18.51,Tanker,18.24,1.14,0.285,3.41
+Dakar,Tanger Med,1450.0,19.39,Ro-Ro,22.97,1.93,0.921,10.09
+Casablanca,Tanger Med,280.0,21.97,Container,10.54,2.36,0.937,11.35
+Tanger Med,Dakar,1450.0,17.68,Tanker,13.7,3.58,0.285,6.41
+Dakar,Casablanca,1300.0,20.51,Container,12.87,1.9,0.113,1.89
+Casablanca,Tanger Med,280.0,19.37,Container,25.56,2.06,0.757,8.58
+Tanger Med,Casablanca,280.0,17.15,Tanker,28.18,2.42,0.185,4.38
+Tanger Med,Dakar,1450.0,15.84,Tanker,23.47,1.2,0.33,3.98
+Dakar,Tanger Med,1450.0,18.54,Tanker,16.99,1.53,0.118,1.1
+Dakar,Casablanca,1300.0,13.17,Ro-Ro,25.64,2.38,0.615,8.3
+Tanger Med,Dakar,1450.0,13.53,Tanker,17.84,0.71,0.416,4.14
+Dakar,Tanger Med,1450.0,18.8,Container,15.25,0.64,0.526,4.91
+Dakar,Casablanca,1300.0,21.17,Container,29.45,2.77,0.903,12.07
+Tanger Med,Casablanca,280.0,16.42,Ro-Ro,27.48,1.26,0.489,5.41
+Dakar,Casablanca,1300.0,16.53,Container,9.19,1.73,0.058,0.4
+Dakar,Tanger Med,1450.0,14.54,Tanker,21.4,2.36,0.073,2.38
+Casablanca,Dakar,1300.0,12.64,Ro-Ro,36.67,1.73,0.069,3.52
+Casablanca,Tanger Med,280.0,19.66,Container,17.18,2.94,0.42,6.15
+Casablanca,Dakar,1300.0,15.76,Tanker,13.17,0.73,0.539,5.38
+Tanger Med,Casablanca,280.0,13.27,Ro-Ro,11.92,3.3,0.756,10.37
+Casablanca,Dakar,1300.0,19.19,Ro-Ro,11.06,2.16,0.23,3.03
+Tanger Med,Dakar,1450.0,20.09,Container,19.14,0.61,0.884,9.13
+Tanger Med,Dakar,1450.0,12.67,Container,10.77,1.32,0.672,7.33
+Tanger Med,Casablanca,280.0,14.34,Tanker,13.69,2.13,0.056,2.42
+Dakar,Casablanca,1300.0,20.16,Container,17.19,1.1,0.598,5.84
+Casablanca,Tanger Med,280.0,17.21,Ro-Ro,11.78,1.25,0.557,5.78
+Dakar,Tanger Med,1450.0,18.79,Ro-Ro,15.67,1.71,0.344,3.52
+Dakar,Casablanca,1300.0,16.16,Ro-Ro,11.86,2.26,0.754,9.03
+Casablanca,Tanger Med,280.0,15.01,Container,14.19,0.4,0.915,8.54
+Dakar,Tanger Med,1450.0,14.43,Tanker,9.99,2.13,0.922,10.87
+Casablanca,Tanger Med,280.0,19.25,Ro-Ro,20.31,2.39,0.674,7.46
+Tanger Med,Dakar,1450.0,14.09,Tanker,8.2,2.37,0.909,10.46
+Tanger Med,Dakar,1450.0,13.17,Ro-Ro,27.13,1.8,0.243,3.9
+Tanger Med,Casablanca,280.0,15.81,Tanker,14.7,1.06,0.262,2.73
+Dakar,Casablanca,1300.0,12.99,Tanker,26.95,1.69,0.84,10.19
+Casablanca,Tanger Med,280.0,20.64,Ro-Ro,14.05,1.79,0.553,5.87
+Dakar,Casablanca,1300.0,13.52,Tanker,14.24,2.49,0.833,9.56
+Dakar,Casablanca,1300.0,19.63,Tanker,18.05,0.52,0.74,7.44
+Casablanca,Tanger Med,280.0,19.95,Ro-Ro,24.2,2.92,0.488,7.75
+Dakar,Tanger Med,1450.0,12.34,Ro-Ro,13.01,2.9,0.668,8.4
+Tanger Med,Casablanca,280.0,20.43,Container,19.46,3.05,0.009,1.92
+Dakar,Casablanca,1300.0,16.88,Ro-Ro,17.72,2.81,0.012,2.06
+Dakar,Casablanca,1300.0,21.77,Ro-Ro,32.57,1.96,0.674,9.16
+Tanger Med,Dakar,1450.0,13.49,Ro-Ro,1.53,2.15,0.815,9.82
+Casablanca,Dakar,1300.0,15.73,Container,9.43,2.37,0.99,11.38
+Tanger Med,Dakar,1450.0,16.05,Container,30.0,1.15,0.637,8.0
+Dakar,Tanger Med,1450.0,17.0,Container,5.18,2.37,0.566,7.06
+Dakar,Tanger Med,1450.0,14.11,Container,15.21,2.93,0.476,6.53
+Tanger Med,Dakar,1450.0,21.26,Ro-Ro,26.31,1.19,0.033,1.36
+Tanger Med,Dakar,1450.0,20.21,Ro-Ro,14.99,2.41,0.564,6.79
+Dakar,Casablanca,1300.0,20.97,Ro-Ro,11.4,2.97,0.14,4.02
+Dakar,Casablanca,1300.0,12.98,Container,17.07,1.84,0.605,7.07
+Dakar,Casablanca,1300.0,12.3,Tanker,14.34,4.28,0.491,8.74
+Casablanca,Tanger Med,280.0,17.86,Ro-Ro,32.99,0.8,0.295,4.93
+Tanger Med,Dakar,1450.0,14.68,Container,7.79,2.76,0.154,3.32
+Tanger Med,Dakar,1450.0,16.45,Tanker,22.84,1.83,0.087,1.63
+Casablanca,Dakar,1300.0,17.55,Ro-Ro,16.45,1.9,0.354,4.53
+Casablanca,Dakar,1300.0,14.92,Container,23.96,1.54,0.901,9.88
+Tanger Med,Dakar,1450.0,15.81,Ro-Ro,22.35,2.32,0.493,6.88
+Casablanca,Dakar,1300.0,19.83,Tanker,21.31,0.56,0.721,8.01
+Casablanca,Tanger Med,280.0,13.07,Tanker,11.43,3.64,0.332,6.25
+Casablanca,Dakar,1300.0,16.31,Tanker,8.1,2.32,0.594,6.77
+Casablanca,Dakar,1300.0,21.47,Ro-Ro,20.11,2.46,0.965,11.29
+Dakar,Casablanca,1300.0,19.82,Ro-Ro,16.7,1.5,0.786,8.11
+Casablanca,Tanger Med,280.0,14.0,Ro-Ro,23.04,1.79,0.768,9.33
+Dakar,Tanger Med,1450.0,19.98,Tanker,20.17,1.95,0.848,9.01
+Casablanca,Dakar,1300.0,18.33,Container,18.59,2.97,0.715,9.24
+Dakar,Casablanca,1300.0,16.01,Ro-Ro,14.96,0.1,0.692,7.05
+Dakar,Tanger Med,1450.0,19.02,Tanker,22.1,0.81,0.914,9.6
+Dakar,Casablanca,1300.0,18.47,Container,21.83,4.01,0.677,10.78
+Casablanca,Dakar,1300.0,13.06,Tanker,22.61,2.13,0.747,8.56
+Tanger Med,Casablanca,280.0,15.91,Tanker,13.65,1.95,0.5,5.34
+Casablanca,Tanger Med,280.0,13.05,Tanker,0.35,2.83,0.116,3.6
+Casablanca,Dakar,1300.0,19.84,Tanker,16.39,1.07,0.098,0.94
+Dakar,Casablanca,1300.0,12.67,Tanker,30.11,2.15,0.023,2.69
+Tanger Med,Dakar,1450.0,13.74,Ro-Ro,21.21,2.35,0.958,11.63
+Tanger Med,Casablanca,280.0,13.84,Ro-Ro,12.59,1.14,0.029,0.45
+Dakar,Casablanca,1300.0,12.04,Tanker,14.51,1.94,0.704,8.41
+Tanger Med,Dakar,1450.0,13.87,Ro-Ro,13.93,2.59,0.262,4.76
+Dakar,Casablanca,1300.0,15.89,Ro-Ro,10.55,1.49,0.352,3.8
+Casablanca,Tanger Med,280.0,19.06,Ro-Ro,14.76,2.86,0.085,2.87
+Casablanca,Tanger Med,280.0,15.73,Container,20.99,2.3,0.596,7.65
+Dakar,Casablanca,1300.0,13.86,Tanker,9.89,0.87,0.645,7.23
+Casablanca,Dakar,1300.0,13.87,Container,17.99,2.41,0.866,9.86
+Tanger Med,Casablanca,280.0,13.95,Container,10.34,2.48,0.653,7.88
+Dakar,Casablanca,1300.0,13.67,Tanker,23.03,0.49,0.221,2.67
+Tanger Med,Casablanca,280.0,17.38,Container,22.35,2.57,0.743,9.3
+Tanger Med,Dakar,1450.0,19.75,Tanker,7.94,2.14,0.823,8.83
+Tanger Med,Casablanca,280.0,14.19,Ro-Ro,6.36,2.39,0.654,8.1
+Tanger Med,Casablanca,280.0,15.49,Tanker,34.31,2.15,0.994,12.42
+Tanger Med,Dakar,1450.0,17.88,Ro-Ro,10.55,2.82,0.633,8.28
+Tanger Med,Dakar,1450.0,17.7,Container,21.78,0.74,0.168,1.82
+Dakar,Casablanca,1300.0,17.73,Tanker,27.19,1.52,0.9,9.99
+Casablanca,Tanger Med,280.0,20.67,Tanker,14.04,2.92,0.25,4.99
+Dakar,Casablanca,1300.0,19.61,Container,13.85,0.97,0.577,5.73
+Casablanca,Tanger Med,280.0,19.95,Ro-Ro,26.22,1.9,0.75,8.45
+Dakar,Casablanca,1300.0,21.5,Tanker,17.74,1.85,0.774,8.17
+Casablanca,Dakar,1300.0,19.96,Container,5.11,0.12,0.825,8.8
+Casablanca,Dakar,1300.0,20.28,Tanker,12.5,2.7,0.566,7.02
+Dakar,Tanger Med,1450.0,13.0,Container,18.68,1.99,0.124,1.95
+Tanger Med,Casablanca,280.0,12.01,Tanker,23.19,1.66,0.689,8.32
+Tanger Med,Casablanca,280.0,18.55,Container,26.55,1.8,0.904,10.58
+Tanger Med,Dakar,1450.0,18.26,Tanker,15.98,0.47,0.429,4.42
+Tanger Med,Casablanca,280.0,13.33,Container,19.94,1.98,0.009,1.66
+Dakar,Casablanca,1300.0,21.88,Container,14.24,2.0,0.071,0.99
+Tanger Med,Dakar,1450.0,15.68,Tanker,26.69,1.56,0.813,9.53
+Tanger Med,Dakar,1450.0,17.31,Container,29.58,1.86,0.44,6.02
+Tanger Med,Casablanca,280.0,18.87,Ro-Ro,6.92,2.02,0.1,1.61
+Tanger Med,Casablanca,280.0,21.63,Tanker,16.27,2.2,0.277,4.13
+Dakar,Casablanca,1300.0,12.27,Ro-Ro,23.13,2.74,0.205,4.03
+Dakar,Tanger Med,1450.0,15.92,Ro-Ro,9.5,0.69,0.794,8.13
+Tanger Med,Casablanca,280.0,17.94,Ro-Ro,25.88,0.1,0.987,10.41
+Casablanca,Tanger Med,280.0,20.61,Tanker,11.06,1.48,0.683,6.9
+Tanger Med,Dakar,1450.0,12.68,Ro-Ro,0.0,1.78,0.06,1.52
+Casablanca,Dakar,1300.0,19.13,Ro-Ro,18.9,0.97,0.402,3.74
+Tanger Med,Casablanca,280.0,15.1,Container,10.32,1.26,0.808,8.3
+Dakar,Casablanca,1300.0,17.86,Tanker,18.96,0.65,0.643,6.3
+Tanger Med,Dakar,1450.0,12.86,Container,25.98,0.99,0.609,7.37
+Casablanca,Tanger Med,280.0,12.13,Container,18.79,1.89,0.496,5.73
+Dakar,Casablanca,1300.0,15.72,Container,25.93,1.8,0.733,7.93
+Tanger Med,Dakar,1450.0,20.07,Tanker,17.6,2.09,0.712,7.82
+Casablanca,Dakar,1300.0,17.0,Container,16.52,1.1,0.255,2.49
+Tanger Med,Dakar,1450.0,19.41,Container,33.82,1.83,0.012,2.56
+Tanger Med,Dakar,1450.0,17.53,Container,20.17,2.93,0.419,5.95
+Casablanca,Tanger Med,280.0,21.16,Tanker,11.64,3.15,0.572,8.41
+Tanger Med,Dakar,1450.0,20.04,Container,26.16,3.77,0.069,4.51
+Casablanca,Dakar,1300.0,15.27,Tanker,17.04,1.77,0.201,2.33
+Dakar,Tanger Med,1450.0,15.68,Tanker,15.34,4.55,0.776,12.0
+Dakar,Tanger Med,1450.0,12.06,Container,13.08,2.11,0.346,5.17
+Casablanca,Tanger Med,280.0,15.76,Ro-Ro,4.14,1.75,0.205,2.28
+Tanger Med,Casablanca,280.0,21.61,Tanker,22.37,1.72,0.28,3.64
+Dakar,Casablanca,1300.0,20.96,Ro-Ro,19.58,0.52,0.581,5.96
+Dakar,Tanger Med,1450.0,20.2,Ro-Ro,27.24,2.27,0.435,6.55
+Casablanca,Dakar,1300.0,19.01,Tanker,16.69,1.74,0.272,2.75
+Tanger Med,Dakar,1450.0,19.8,Container,13.99,1.56,0.164,1.37
+Dakar,Casablanca,1300.0,16.52,Container,19.73,0.28,0.09,1.17
+Dakar,Casablanca,1300.0,18.97,Ro-Ro,32.72,2.18,0.328,5.98
+Casablanca,Dakar,1300.0,12.49,Ro-Ro,21.28,1.35,0.174,2.95
+Casablanca,Dakar,1300.0,19.48,Ro-Ro,18.01,2.69,0.804,9.74
+Tanger Med,Dakar,1450.0,20.24,Container,18.96,1.02,0.645,6.81
+Dakar,Casablanca,1300.0,12.22,Container,33.86,2.48,0.443,8.45
+Casablanca,Tanger Med,280.0,21.42,Container,30.56,3.53,0.433,8.69
+Dakar,Casablanca,1300.0,12.29,Tanker,15.99,1.35,0.215,2.72
+Tanger Med,Dakar,1450.0,18.19,Ro-Ro,23.98,1.82,0.412,5.34
+Dakar,Casablanca,1300.0,12.88,Container,11.81,2.36,0.643,8.12
+Dakar,Tanger Med,1450.0,19.82,Tanker,12.21,1.16,0.485,5.19
+Dakar,Casablanca,1300.0,14.7,Tanker,28.64,1.98,0.029,2.37
+Casablanca,Dakar,1300.0,22.0,Ro-Ro,11.97,2.16,0.657,7.47
+Casablanca,Tanger Med,280.0,17.76,Container,25.89,1.71,0.935,10.59
+Tanger Med,Casablanca,280.0,18.98,Ro-Ro,17.74,1.96,0.701,7.61
+Dakar,Tanger Med,1450.0,21.48,Ro-Ro,25.56,0.55,0.97,10.16
+Tanger Med,Dakar,1450.0,14.33,Container,16.7,1.99,0.001,1.41
+Dakar,Tanger Med,1450.0,15.41,Container,24.34,3.09,0.868,11.82
+Dakar,Tanger Med,1450.0,20.46,Container,19.65,3.1,0.374,5.3
+Dakar,Casablanca,1300.0,13.01,Ro-Ro,16.62,2.21,0.158,3.56
+Casablanca,Dakar,1300.0,19.07,Container,13.51,0.25,0.614,5.86
+Casablanca,Tanger Med,280.0,17.89,Ro-Ro,21.1,2.41,0.688,8.69
+Dakar,Casablanca,1300.0,12.32,Ro-Ro,27.27,0.36,0.968,10.53
+Tanger Med,Dakar,1450.0,13.41,Tanker,17.83,1.21,0.982,10.55
+Tanger Med,Casablanca,280.0,12.11,Tanker,32.48,2.11,0.35,6.84
+Tanger Med,Dakar,1450.0,15.86,Container,15.7,0.1,0.885,8.68
+Dakar,Casablanca,1300.0,20.29,Container,18.34,2.05,0.758,7.9
+Tanger Med,Dakar,1450.0,12.74,Tanker,21.79,1.25,0.319,3.96
+Tanger Med,Casablanca,280.0,19.32,Container,17.06,0.16,0.093,0.71
+Dakar,Casablanca,1300.0,12.31,Ro-Ro,22.49,1.63,0.89,9.93
+Tanger Med,Dakar,1450.0,18.97,Tanker,21.08,1.57,0.265,2.32
+Casablanca,Dakar,1300.0,12.96,Container,10.1,2.43,0.491,6.64
+Tanger Med,Casablanca,280.0,18.25,Ro-Ro,18.23,1.44,0.207,2.09
+Dakar,Casablanca,1300.0,16.74,Container,28.49,2.73,0.471,7.77
+Dakar,Casablanca,1300.0,15.71,Container,14.15,1.42,0.045,0.79
+Casablanca,Dakar,1300.0,14.26,Tanker,17.67,2.08,0.752,8.56
+Casablanca,Dakar,1300.0,14.28,Ro-Ro,15.06,2.53,0.523,7.1
+Dakar,Casablanca,1300.0,20.82,Ro-Ro,14.79,1.85,0.903,9.43
+Dakar,Tanger Med,1450.0,21.49,Container,8.79,0.1,0.167,1.94
+Tanger Med,Dakar,1450.0,12.43,Container,28.69,2.37,0.202,4.81
+Dakar,Casablanca,1300.0,21.11,Tanker,13.94,2.06,0.388,4.6
+Casablanca,Dakar,1300.0,17.2,Tanker,19.09,1.74,0.7,6.88
+Tanger Med,Casablanca,280.0,13.48,Container,10.7,0.65,0.94,9.45
+Tanger Med,Dakar,1450.0,20.67,Tanker,29.97,0.68,0.264,3.58
+Casablanca,Tanger Med,280.0,14.75,Container,9.39,2.48,0.694,8.95
+Tanger Med,Casablanca,280.0,18.91,Tanker,26.65,2.08,0.269,4.08
+Casablanca,Dakar,1300.0,20.43,Tanker,23.22,2.56,0.972,11.18
+Tanger Med,Dakar,1450.0,21.74,Tanker,3.99,2.32,0.269,3.4
+Tanger Med,Casablanca,280.0,21.13,Container,23.75,1.03,0.517,5.84
+Casablanca,Tanger Med,280.0,19.91,Ro-Ro,29.53,2.3,0.403,6.37
+Dakar,Tanger Med,1450.0,13.93,Container,8.43,2.56,0.249,3.72
+Casablanca,Tanger Med,280.0,19.05,Tanker,15.76,3.27,0.505,7.41
+Tanger Med,Dakar,1450.0,16.89,Tanker,14.91,0.1,0.475,5.13
+Dakar,Casablanca,1300.0,13.64,Tanker,28.48,0.98,0.689,8.18
+Tanger Med,Dakar,1450.0,18.47,Container,25.72,1.52,0.41,4.57
+Tanger Med,Dakar,1450.0,21.12,Tanker,11.48,0.93,0.008,0.07
+Casablanca,Dakar,1300.0,20.95,Tanker,32.47,2.33,0.218,4.53
+Casablanca,Dakar,1300.0,13.02,Ro-Ro,6.24,1.71,0.843,8.77
+Dakar,Casablanca,1300.0,18.84,Tanker,26.21,1.08,0.276,3.54
+Casablanca,Dakar,1300.0,18.56,Tanker,29.1,1.46,0.188,2.71
+Tanger Med,Casablanca,280.0,15.2,Ro-Ro,17.36,1.92,0.497,5.84
+Casablanca,Dakar,1300.0,16.05,Tanker,17.12,0.75,0.995,10.24
+Dakar,Tanger Med,1450.0,17.35,Ro-Ro,11.29,2.18,0.672,6.98
+Dakar,Casablanca,1300.0,20.41,Container,21.61,1.45,0.098,1.36
+Dakar,Tanger Med,1450.0,21.0,Ro-Ro,22.46,1.48,0.223,2.32
+Casablanca,Dakar,1300.0,15.72,Tanker,10.33,1.34,0.118,1.83
+Dakar,Tanger Med,1450.0,20.89,Tanker,21.76,0.19,0.382,4.03
+Casablanca,Dakar,1300.0,20.71,Container,32.58,3.83,0.343,8.94
+Casablanca,Tanger Med,280.0,20.62,Tanker,16.64,1.94,0.333,4.08
+Tanger Med,Casablanca,280.0,12.58,Ro-Ro,12.76,1.96,0.774,8.64
+Tanger Med,Dakar,1450.0,16.34,Ro-Ro,15.83,1.03,0.477,5.06
+Tanger Med,Dakar,1450.0,13.99,Ro-Ro,17.06,1.9,0.322,4.21
+Dakar,Tanger Med,1450.0,19.34,Ro-Ro,13.49,2.04,0.312,4.58
+Tanger Med,Casablanca,280.0,17.89,Ro-Ro,25.43,3.09,0.298,5.72
+Dakar,Casablanca,1300.0,20.88,Tanker,30.48,2.53,0.901,11.7
+Casablanca,Tanger Med,280.0,21.48,Container,25.08,1.4,0.228,2.86
+Dakar,Tanger Med,1450.0,17.05,Ro-Ro,13.8,2.7,0.792,10.06
+Casablanca,Dakar,1300.0,18.23,Ro-Ro,15.92,1.66,0.108,1.36
+Tanger Med,Casablanca,280.0,15.8,Tanker,15.84,0.93,0.153,1.59
+Dakar,Tanger Med,1450.0,16.21,Tanker,25.81,2.37,0.623,8.18
+Tanger Med,Dakar,1450.0,13.14,Tanker,10.06,2.22,0.2,3.54
+Casablanca,Tanger Med,280.0,19.03,Tanker,17.36,2.02,0.496,5.9
+Casablanca,Tanger Med,280.0,12.13,Container,35.95,2.13,0.574,9.1
+Casablanca,Tanger Med,280.0,19.8,Container,29.43,2.38,0.905,11.18
+Casablanca,Dakar,1300.0,12.5,Tanker,11.04,2.43,0.852,9.6
+Casablanca,Dakar,1300.0,19.39,Tanker,29.15,2.56,0.046,3.35
+Tanger Med,Casablanca,280.0,20.95,Tanker,8.54,2.41,0.733,8.53
+Casablanca,Dakar,1300.0,13.14,Container,10.84,2.32,0.836,9.75
+Casablanca,Tanger Med,280.0,13.33,Container,9.52,1.47,0.844,7.84
+Tanger Med,Casablanca,280.0,16.83,Ro-Ro,10.2,1.44,0.611,6.29
+Dakar,Tanger Med,1450.0,21.2,Tanker,7.19,2.42,0.046,1.98
+Casablanca,Dakar,1300.0,19.05,Container,12.02,0.57,0.577,4.88
+Dakar,Casablanca,1300.0,17.23,Ro-Ro,9.23,1.69,0.662,6.8
+Tanger Med,Casablanca,280.0,18.64,Tanker,15.14,1.45,0.826,8.64
+Tanger Med,Dakar,1450.0,20.49,Ro-Ro,11.08,2.76,0.075,1.95
+Casablanca,Dakar,1300.0,15.31,Container,16.33,2.74,0.55,6.98
+Tanger Med,Casablanca,280.0,20.01,Tanker,28.19,0.31,0.447,5.67
+Tanger Med,Casablanca,280.0,18.53,Ro-Ro,24.59,2.3,0.557,7.39
+Dakar,Casablanca,1300.0,17.62,Ro-Ro,18.0,1.3,0.341,3.12
+Tanger Med,Dakar,1450.0,15.32,Tanker,19.18,0.72,0.717,7.13
+Tanger Med,Dakar,1450.0,15.41,Container,24.65,2.79,0.292,4.7
+Dakar,Casablanca,1300.0,13.06,Ro-Ro,25.43,1.24,0.822,9.25
+Casablanca,Tanger Med,280.0,13.21,Container,9.8,2.13,0.825,9.32
+Tanger Med,Casablanca,280.0,19.57,Container,28.85,2.13,0.672,9.19
+Casablanca,Tanger Med,280.0,12.04,Tanker,29.79,1.71,0.433,5.83
+Dakar,Casablanca,1300.0,19.81,Ro-Ro,28.37,1.14,0.174,2.81
+Dakar,Casablanca,1300.0,20.81,Ro-Ro,14.57,0.84,0.693,7.16
+Tanger Med,Casablanca,280.0,21.64,Tanker,26.64,1.64,0.133,1.86
+Dakar,Casablanca,1300.0,17.48,Ro-Ro,24.47,1.29,0.554,6.64
+Tanger Med,Dakar,1450.0,18.24,Container,16.14,2.51,0.672,8.64
+Tanger Med,Casablanca,280.0,13.15,Ro-Ro,16.64,1.25,0.571,6.42
+Dakar,Casablanca,1300.0,19.48,Ro-Ro,21.57,1.25,0.847,8.81
+Tanger Med,Casablanca,280.0,12.53,Container,8.92,2.39,0.786,9.64
+Casablanca,Dakar,1300.0,20.39,Container,15.56,1.18,0.754,8.17
+Tanger Med,Dakar,1450.0,18.47,Ro-Ro,20.96,1.07,0.797,8.35
+Dakar,Casablanca,1300.0,18.64,Ro-Ro,25.09,1.45,0.957,10.48
+Dakar,Tanger Med,1450.0,19.44,Container,16.95,2.27,0.86,10.35
+Casablanca,Tanger Med,280.0,19.05,Ro-Ro,9.95,0.73,0.547,4.99
+Tanger Med,Casablanca,280.0,13.77,Tanker,9.63,1.59,0.174,2.0
+Dakar,Tanger Med,1450.0,12.41,Tanker,16.86,2.42,0.161,3.37
+Casablanca,Tanger Med,280.0,13.54,Container,17.3,1.69,0.932,10.04
+Dakar,Casablanca,1300.0,19.9,Tanker,15.04,1.7,0.708,6.49
+Dakar,Tanger Med,1450.0,13.59,Ro-Ro,14.81,1.02,0.349,3.75
+Tanger Med,Casablanca,280.0,15.61,Tanker,20.63,3.11,0.53,8.47
+Dakar,Tanger Med,1450.0,18.69,Container,17.68,0.17,0.614,6.39
+Dakar,Tanger Med,1450.0,18.83,Container,10.33,3.41,0.945,11.8
+Casablanca,Tanger Med,280.0,20.22,Ro-Ro,24.55,0.78,0.446,5.45
+Tanger Med,Casablanca,280.0,13.93,Ro-Ro,0.0,1.63,0.167,2.6
+Tanger Med,Dakar,1450.0,18.7,Container,15.3,2.04,0.424,4.3
+Tanger Med,Dakar,1450.0,20.29,Ro-Ro,27.51,0.89,0.435,5.31
+Dakar,Tanger Med,1450.0,16.59,Container,15.17,1.63,0.054,0.97
+Casablanca,Tanger Med,280.0,20.22,Ro-Ro,24.94,1.37,0.451,4.85
+Casablanca,Tanger Med,280.0,12.06,Ro-Ro,21.94,1.75,0.746,8.39
+Tanger Med,Dakar,1450.0,21.28,Tanker,29.05,2.67,0.301,6.24
+Casablanca,Dakar,1300.0,20.22,Tanker,25.04,2.26,0.22,3.91
+Dakar,Casablanca,1300.0,14.95,Ro-Ro,13.52,1.3,0.887,9.8
+Dakar,Casablanca,1300.0,17.54,Container,14.53,1.41,0.005,0.03
+Dakar,Casablanca,1300.0,17.48,Ro-Ro,22.73,2.08,0.741,8.55
+Dakar,Tanger Med,1450.0,13.84,Container,12.54,1.35,0.115,1.3
+Dakar,Tanger Med,1450.0,16.61,Ro-Ro,11.69,1.6,0.067,1.38
+Casablanca,Dakar,1300.0,13.28,Tanker,25.44,1.59,0.62,7.22
+Tanger Med,Casablanca,280.0,16.51,Tanker,12.91,1.34,0.584,5.65
+Casablanca,Dakar,1300.0,12.05,Container,14.95,1.81,0.74,8.56
+Casablanca,Dakar,1300.0,13.34,Tanker,16.25,0.17,0.463,4.81
+Dakar,Tanger Med,1450.0,18.46,Container,23.3,2.37,0.826,10.01
+Dakar,Tanger Med,1450.0,19.34,Tanker,8.97,0.88,0.892,9.21
+Dakar,Casablanca,1300.0,14.13,Ro-Ro,8.84,2.41,0.894,10.59
+Dakar,Casablanca,1300.0,19.75,Ro-Ro,14.22,2.22,0.772,8.7
+Casablanca,Tanger Med,280.0,15.64,Tanker,11.4,2.39,0.964,11.09
+Dakar,Tanger Med,1450.0,13.4,Ro-Ro,23.58,2.67,0.566,8.23
+Dakar,Casablanca,1300.0,12.4,Tanker,14.76,1.84,0.264,3.31
+Tanger Med,Dakar,1450.0,14.07,Ro-Ro,24.34,1.39,0.47,5.43
+Dakar,Casablanca,1300.0,19.04,Container,18.69,0.31,0.835,8.26
+Casablanca,Tanger Med,280.0,18.54,Tanker,10.28,2.67,0.835,9.65
+Tanger Med,Casablanca,280.0,20.17,Tanker,17.19,1.0,0.887,9.38
+Tanger Med,Dakar,1450.0,13.66,Tanker,28.17,2.34,0.212,4.75
+Dakar,Tanger Med,1450.0,14.3,Ro-Ro,25.0,2.28,0.482,6.29
+Casablanca,Dakar,1300.0,17.91,Container,13.05,1.14,0.244,2.77
+Tanger Med,Dakar,1450.0,13.47,Ro-Ro,25.71,2.71,0.517,8.6
+Casablanca,Tanger Med,280.0,19.28,Ro-Ro,26.41,0.1,0.217,2.63
+Casablanca,Tanger Med,280.0,20.3,Container,12.4,0.65,0.82,7.83
+Tanger Med,Casablanca,280.0,19.24,Container,13.16,2.53,0.591,7.4
+Tanger Med,Dakar,1450.0,17.23,Container,25.83,2.82,0.827,10.59
+Dakar,Tanger Med,1450.0,16.76,Container,16.3,1.65,0.784,7.97
+Casablanca,Tanger Med,280.0,17.39,Ro-Ro,17.92,3.69,0.679,9.91
+Casablanca,Dakar,1300.0,20.75,Tanker,15.26,1.0,0.938,8.78
+Casablanca,Tanger Med,280.0,13.34,Tanker,19.53,1.22,0.859,9.0
+Casablanca,Dakar,1300.0,13.89,Tanker,14.42,0.43,0.578,6.14
+Dakar,Tanger Med,1450.0,20.04,Ro-Ro,18.65,1.48,0.426,4.35
+Dakar,Casablanca,1300.0,20.55,Tanker,11.23,2.15,0.276,3.42
+Casablanca,Dakar,1300.0,15.7,Container,5.84,1.22,0.307,3.16
+Casablanca,Dakar,1300.0,13.38,Ro-Ro,20.64,1.5,0.23,2.92
+Tanger Med,Dakar,1450.0,16.01,Ro-Ro,0.0,1.27,0.697,7.51
+Dakar,Tanger Med,1450.0,15.89,Container,8.5,0.71,0.823,7.93
+Tanger Med,Dakar,1450.0,14.22,Tanker,19.92,1.99,0.384,4.88
+Casablanca,Dakar,1300.0,21.64,Ro-Ro,30.9,2.29,0.175,4.11
+Dakar,Casablanca,1300.0,12.34,Container,18.04,1.02,0.232,2.53
+Tanger Med,Dakar,1450.0,14.39,Tanker,22.68,1.8,0.997,11.06
+Casablanca,Dakar,1300.0,14.0,Ro-Ro,10.66,3.04,0.919,11.72
+Dakar,Casablanca,1300.0,20.3,Ro-Ro,24.37,1.42,0.963,10.08
+Tanger Med,Casablanca,280.0,17.75,Tanker,28.77,1.74,0.106,2.83
+Tanger Med,Casablanca,280.0,21.47,Tanker,24.55,0.1,0.876,9.48
+Dakar,Casablanca,1300.0,17.63,Tanker,8.35,1.97,0.961,9.71
+Casablanca,Dakar,1300.0,20.62,Ro-Ro,11.86,1.87,0.383,4.41
+Dakar,Tanger Med,1450.0,16.12,Tanker,12.52,1.2,0.701,7.51
+Casablanca,Tanger Med,280.0,12.93,Tanker,11.15,0.48,0.076,1.53
+Casablanca,Tanger Med,280.0,14.69,Ro-Ro,14.2,2.95,0.91,11.22
+Casablanca,Tanger Med,280.0,19.35,Container,21.8,1.41,0.203,2.25
+Tanger Med,Dakar,1450.0,21.2,Container,29.11,1.27,0.614,6.77
+Dakar,Tanger Med,1450.0,15.71,Tanker,11.17,3.37,0.881,11.36
+Tanger Med,Casablanca,280.0,14.22,Tanker,15.11,1.56,0.799,8.32
+Casablanca,Tanger Med,280.0,15.47,Ro-Ro,26.85,0.74,0.457,5.9
+Casablanca,Tanger Med,280.0,18.74,Container,24.63,1.53,0.362,4.33
+Casablanca,Tanger Med,280.0,14.63,Ro-Ro,15.54,3.8,0.343,7.07
+Casablanca,Dakar,1300.0,20.54,Tanker,25.69,1.71,0.131,2.5
+Dakar,Tanger Med,1450.0,19.21,Container,21.4,0.84,0.856,8.94
+Dakar,Tanger Med,1450.0,20.06,Tanker,31.54,2.22,0.996,12.72
+Dakar,Casablanca,1300.0,15.0,Tanker,8.42,1.41,0.398,4.18
+Casablanca,Dakar,1300.0,12.96,Ro-Ro,15.38,1.78,0.36,4.12
+Dakar,Casablanca,1300.0,12.2,Tanker,29.64,2.91,0.963,13.37
+Dakar,Tanger Med,1450.0,15.55,Tanker,27.94,1.37,0.737,8.16
+Tanger Med,Casablanca,280.0,14.87,Ro-Ro,14.97,1.47,0.168,2.04
+Dakar,Casablanca,1300.0,12.79,Container,11.21,1.41,0.653,7.2
+Dakar,Casablanca,1300.0,18.45,Ro-Ro,16.84,2.66,0.863,9.95
+Casablanca,Dakar,1300.0,13.84,Container,26.06,3.08,0.662,9.97
+Dakar,Tanger Med,1450.0,13.67,Container,20.32,1.98,0.879,9.77
+Casablanca,Tanger Med,280.0,14.62,Container,17.45,2.45,0.885,10.87
+Casablanca,Tanger Med,280.0,19.38,Container,14.1,1.95,0.527,5.94
+Casablanca,Dakar,1300.0,16.67,Tanker,19.88,3.09,0.549,7.23
+Tanger Med,Dakar,1450.0,17.98,Ro-Ro,10.27,0.97,0.564,5.15
+Casablanca,Dakar,1300.0,17.4,Tanker,16.32,2.09,0.366,4.18
+Casablanca,Tanger Med,280.0,12.11,Tanker,4.66,1.6,0.136,1.87
+Dakar,Casablanca,1300.0,15.0,Tanker,27.64,1.94,0.597,7.12
+Tanger Med,Casablanca,280.0,16.12,Container,10.56,1.5,0.163,1.75
+Casablanca,Tanger Med,280.0,12.79,Tanker,10.08,1.12,0.8,8.12
+Dakar,Casablanca,1300.0,18.48,Tanker,11.8,1.67,0.188,2.29
+Tanger Med,Casablanca,280.0,16.53,Ro-Ro,19.81,1.51,0.321,2.95
+Tanger Med,Dakar,1450.0,12.22,Ro-Ro,24.42,1.69,0.125,2.47
+Tanger Med,Dakar,1450.0,16.94,Container,18.39,1.42,0.799,8.33
+Casablanca,Dakar,1300.0,19.91,Ro-Ro,10.56,3.15,0.952,12.4
+Tanger Med,Casablanca,280.0,13.92,Container,22.77,2.6,0.828,9.94
+Tanger Med,Dakar,1450.0,19.71,Tanker,5.74,2.26,0.034,0.82
+Dakar,Tanger Med,1450.0,15.89,Tanker,21.35,3.62,0.159,4.69
+Dakar,Tanger Med,1450.0,21.37,Ro-Ro,11.94,1.72,0.639,6.93
+Dakar,Tanger Med,1450.0,14.36,Container,33.86,1.67,0.794,10.16
+Dakar,Tanger Med,1450.0,19.89,Tanker,20.34,1.81,0.783,7.84
+Casablanca,Tanger Med,280.0,13.58,Container,19.67,2.73,0.931,11.65
+Dakar,Tanger Med,1450.0,15.56,Container,23.63,2.62,0.107,2.96
+Dakar,Casablanca,1300.0,19.33,Tanker,18.53,2.57,0.724,8.78
+Casablanca,Tanger Med,280.0,19.07,Tanker,8.67,1.44,0.49,4.5
+Casablanca,Dakar,1300.0,20.68,Tanker,13.92,0.51,0.16,1.2
+Dakar,Tanger Med,1450.0,14.96,Tanker,17.36,2.56,0.001,1.52
+Tanger Med,Dakar,1450.0,20.57,Ro-Ro,12.04,1.9,0.721,7.51
+Dakar,Casablanca,1300.0,17.24,Container,7.87,1.82,0.613,6.42
+Tanger Med,Dakar,1450.0,18.59,Ro-Ro,28.28,3.61,0.179,5.96
+Tanger Med,Dakar,1450.0,16.85,Container,26.47,2.41,0.836,10.27
+Dakar,Casablanca,1300.0,15.66,Container,9.82,1.56,0.93,9.49
+Tanger Med,Casablanca,280.0,16.68,Container,13.13,1.22,0.743,8.04
+Dakar,Tanger Med,1450.0,14.66,Ro-Ro,8.56,2.1,0.304,4.18
+Tanger Med,Dakar,1450.0,19.25,Container,12.92,1.7,0.526,5.54
+Tanger Med,Casablanca,280.0,13.06,Ro-Ro,29.21,1.31,0.459,5.84
+Dakar,Casablanca,1300.0,13.67,Container,21.43,2.53,0.338,6.03
+Casablanca,Dakar,1300.0,17.5,Tanker,42.1,3.34,0.412,9.37
+Dakar,Casablanca,1300.0,15.23,Ro-Ro,18.59,2.8,0.375,5.24
+Casablanca,Dakar,1300.0,21.6,Tanker,13.9,2.01,0.284,3.55
+Tanger Med,Dakar,1450.0,12.07,Tanker,23.54,1.75,0.315,4.51
+Casablanca,Tanger Med,280.0,12.38,Container,0.0,1.53,0.367,4.31
+Dakar,Tanger Med,1450.0,14.56,Container,14.77,2.79,0.569,7.8
+Casablanca,Dakar,1300.0,16.88,Container,21.14,2.8,0.82,9.92
+Tanger Med,Casablanca,280.0,19.31,Container,15.13,1.65,0.056,0.81
+Casablanca,Dakar,1300.0,20.7,Container,10.67,1.97,0.602,7.18
+Tanger Med,Casablanca,280.0,15.05,Container,27.64,2.06,0.15,3.19
+Tanger Med,Casablanca,280.0,19.53,Tanker,17.91,1.49,0.432,4.25
+Casablanca,Tanger Med,280.0,15.36,Container,4.92,2.0,0.548,6.36
+Casablanca,Tanger Med,280.0,16.81,Container,26.04,2.06,0.571,7.65
+Dakar,Tanger Med,1450.0,12.72,Container,19.18,1.1,0.924,10.1
+Casablanca,Dakar,1300.0,13.9,Tanker,24.37,1.15,0.77,8.98
+Tanger Med,Casablanca,280.0,20.22,Ro-Ro,21.64,0.74,0.44,4.82
+Dakar,Casablanca,1300.0,19.58,Container,15.33,2.04,0.055,1.17
+Dakar,Tanger Med,1450.0,12.14,Tanker,16.66,1.44,0.45,5.21
+Dakar,Tanger Med,1450.0,17.46,Container,18.78,1.8,0.623,6.25
+Tanger Med,Dakar,1450.0,17.83,Tanker,16.77,1.6,0.17,1.72
+Dakar,Casablanca,1300.0,16.65,Container,31.8,2.08,0.66,8.89
+Dakar,Casablanca,1300.0,12.19,Container,25.79,0.94,0.231,2.77
+Tanger Med,Casablanca,280.0,20.67,Tanker,32.94,1.3,0.501,6.52
+Casablanca,Tanger Med,280.0,14.47,Container,10.92,1.67,0.393,4.63
+Casablanca,Dakar,1300.0,15.02,Ro-Ro,24.16,4.02,0.276,7.0
+Tanger Med,Casablanca,280.0,20.9,Tanker,18.78,1.62,0.555,5.68
+Casablanca,Tanger Med,280.0,19.3,Container,22.51,0.61,0.873,8.96
+Dakar,Tanger Med,1450.0,14.4,Tanker,30.19,3.54,0.91,13.26
+Tanger Med,Dakar,1450.0,17.41,Ro-Ro,26.79,2.29,0.309,4.39
+Dakar,Tanger Med,1450.0,21.96,Tanker,22.43,1.73,0.933,10.21
+Dakar,Tanger Med,1450.0,15.18,Container,14.52,2.74,0.765,9.22
+Casablanca,Dakar,1300.0,16.43,Tanker,33.51,1.11,0.933,10.99
+Tanger Med,Dakar,1450.0,12.26,Container,31.75,2.9,0.606,9.85
+Dakar,Tanger Med,1450.0,14.32,Ro-Ro,15.11,1.1,0.688,6.77
+Dakar,Casablanca,1300.0,18.5,Ro-Ro,19.38,2.12,0.474,5.93
+Tanger Med,Dakar,1450.0,12.32,Container,18.13,1.66,0.27,2.89
+Tanger Med,Dakar,1450.0,13.77,Container,24.85,2.63,0.617,8.57
+Dakar,Casablanca,1300.0,20.88,Tanker,5.57,2.41,0.608,7.61
+Casablanca,Tanger Med,280.0,13.09,Ro-Ro,6.6,0.22,0.878,9.36
+Tanger Med,Casablanca,280.0,12.39,Ro-Ro,7.65,2.69,0.963,11.88
+Casablanca,Dakar,1300.0,13.66,Tanker,26.0,1.31,0.69,8.72
+Tanger Med,Casablanca,280.0,16.52,Ro-Ro,17.33,1.41,0.779,8.41
+Tanger Med,Casablanca,280.0,15.23,Tanker,13.3,2.67,0.897,10.89
+Tanger Med,Casablanca,280.0,14.5,Container,11.75,0.17,0.796,8.2
+Tanger Med,Casablanca,280.0,15.63,Ro-Ro,13.97,1.02,0.791,8.05
+Dakar,Tanger Med,1450.0,17.5,Tanker,22.71,1.93,0.335,4.8
+Tanger Med,Dakar,1450.0,19.69,Container,6.47,2.45,0.73,8.73
+Casablanca,Dakar,1300.0,13.81,Ro-Ro,34.34,0.59,0.004,2.1
+Casablanca,Dakar,1300.0,20.07,Ro-Ro,16.75,1.07,0.217,1.91
+Dakar,Casablanca,1300.0,16.1,Tanker,27.51,2.32,0.245,4.19
+Dakar,Tanger Med,1450.0,13.85,Container,14.74,2.5,0.145,3.29
+Tanger Med,Casablanca,280.0,21.2,Tanker,25.92,2.05,0.178,3.03
+Dakar,Tanger Med,1450.0,19.49,Tanker,8.3,1.66,0.769,7.99
+Casablanca,Dakar,1300.0,20.2,Tanker,18.82,0.26,0.065,0.47
+Casablanca,Dakar,1300.0,16.14,Ro-Ro,18.74,1.94,0.058,1.58
+Dakar,Tanger Med,1450.0,19.24,Tanker,6.85,0.94,0.707,6.46
+Casablanca,Dakar,1300.0,18.14,Container,24.87,0.51,0.498,5.58
+Tanger Med,Dakar,1450.0,14.9,Ro-Ro,19.39,2.18,0.465,6.02
+Tanger Med,Casablanca,280.0,12.45,Tanker,5.48,0.95,0.212,3.08
+Dakar,Tanger Med,1450.0,14.82,Ro-Ro,19.71,1.14,0.507,5.31
+Dakar,Casablanca,1300.0,15.96,Tanker,18.79,0.1,0.832,8.11
+Tanger Med,Casablanca,280.0,21.22,Tanker,9.0,1.92,0.036,1.08
+Casablanca,Dakar,1300.0,19.84,Tanker,21.5,0.67,0.835,8.83
+Casablanca,Dakar,1300.0,17.36,Ro-Ro,21.15,2.98,0.8,10.51
+Tanger Med,Casablanca,280.0,15.39,Container,13.17,1.1,0.166,2.17
+Dakar,Casablanca,1300.0,17.95,Container,26.8,0.8,0.705,7.84
+Casablanca,Tanger Med,280.0,20.77,Tanker,19.86,0.76,0.303,3.51
+Dakar,Casablanca,1300.0,13.12,Container,21.02,0.45,0.913,9.57
+Casablanca,Tanger Med,280.0,15.4,Container,18.62,0.18,0.31,3.38
+Casablanca,Tanger Med,280.0,20.22,Container,29.12,1.34,0.133,2.36
+Dakar,Tanger Med,1450.0,15.11,Container,9.24,3.29,0.872,11.64
+Casablanca,Dakar,1300.0,13.03,Container,19.34,0.48,0.022,0.64
+Tanger Med,Casablanca,280.0,13.93,Container,6.6,1.68,0.441,5.29
+Tanger Med,Casablanca,280.0,13.57,Container,33.17,3.13,0.56,10.17
+Dakar,Casablanca,1300.0,13.42,Tanker,24.0,1.62,0.245,3.19
+Tanger Med,Casablanca,280.0,20.92,Ro-Ro,15.5,1.73,0.029,0.7
+Casablanca,Tanger Med,280.0,16.26,Container,16.53,2.26,0.593,7.56
+Dakar,Casablanca,1300.0,15.56,Ro-Ro,15.37,2.26,0.758,8.89
+Casablanca,Tanger Med,280.0,20.13,Container,14.99,2.59,0.456,5.9
+Dakar,Casablanca,1300.0,14.32,Tanker,20.61,3.37,0.617,9.45
+Dakar,Casablanca,1300.0,16.53,Tanker,13.85,2.69,0.351,5.37
+Casablanca,Tanger Med,280.0,19.68,Tanker,14.69,1.55,0.103,1.36
+Casablanca,Tanger Med,280.0,17.33,Tanker,4.99,1.13,0.621,6.47
+Dakar,Tanger Med,1450.0,15.84,Tanker,10.08,3.04,0.591,8.32
+Casablanca,Tanger Med,280.0,18.63,Container,9.64,3.43,0.574,8.82
+Casablanca,Tanger Med,280.0,17.96,Ro-Ro,16.35,2.12,0.445,5.19
+Dakar,Tanger Med,1450.0,20.14,Ro-Ro,25.63,1.9,0.494,5.84
+Dakar,Tanger Med,1450.0,14.18,Container,24.78,2.61,0.755,10.2
+Dakar,Tanger Med,1450.0,17.31,Tanker,5.48,0.99,0.196,2.31
+Dakar,Casablanca,1300.0,17.7,Tanker,23.83,1.45,0.943,9.0
+Casablanca,Tanger Med,280.0,12.08,Ro-Ro,27.08,2.61,0.128,4.13
+Casablanca,Tanger Med,280.0,21.01,Tanker,18.32,1.79,0.56,6.17
+Casablanca,Tanger Med,280.0,16.32,Container,17.49,0.85,0.712,6.99
+Casablanca,Dakar,1300.0,17.45,Tanker,13.26,1.03,0.188,1.33
+Casablanca,Tanger Med,280.0,21.97,Tanker,30.06,1.59,0.072,1.89
+Tanger Med,Dakar,1450.0,20.85,Ro-Ro,6.12,0.1,0.136,1.77
+Casablanca,Dakar,1300.0,13.8,Ro-Ro,29.0,0.79,0.45,5.89
+Casablanca,Tanger Med,280.0,16.25,Container,27.38,1.84,0.731,8.75
+Dakar,Casablanca,1300.0,21.78,Container,11.84,0.66,0.113,0.9
+Casablanca,Tanger Med,280.0,19.3,Container,2.37,1.54,0.751,7.49
+Dakar,Tanger Med,1450.0,16.72,Container,27.49,1.69,0.078,1.16
+Dakar,Casablanca,1300.0,12.53,Ro-Ro,10.3,2.96,0.469,6.78
+Dakar,Casablanca,1300.0,15.53,Tanker,17.28,2.46,0.168,3.18
+Dakar,Casablanca,1300.0,19.85,Ro-Ro,17.26,2.92,0.578,7.31
+Casablanca,Tanger Med,280.0,16.85,Tanker,12.83,2.02,0.784,8.76
+Casablanca,Tanger Med,280.0,14.81,Ro-Ro,18.85,1.69,0.112,1.85
+Tanger Med,Casablanca,280.0,20.08,Tanker,27.53,1.71,0.485,6.59
+Dakar,Tanger Med,1450.0,21.84,Tanker,28.54,1.58,0.822,9.66
+Casablanca,Dakar,1300.0,18.61,Container,6.6,1.73,0.578,5.89
+Casablanca,Tanger Med,280.0,14.64,Ro-Ro,19.11,1.56,0.464,4.6
+Dakar,Tanger Med,1450.0,18.84,Tanker,19.35,1.32,0.53,5.47
+Casablanca,Tanger Med,280.0,21.27,Tanker,6.57,2.18,0.962,10.53
+Dakar,Casablanca,1300.0,18.1,Tanker,15.89,1.43,0.27,2.47
+Tanger Med,Casablanca,280.0,17.84,Ro-Ro,6.36,2.09,0.242,2.98
+Dakar,Casablanca,1300.0,18.9,Ro-Ro,5.89,2.23,0.673,8.15
+Tanger Med,Dakar,1450.0,12.98,Tanker,24.91,2.33,0.219,4.3
+Tanger Med,Dakar,1450.0,21.39,Container,23.13,0.96,0.95,9.32
+Dakar,Tanger Med,1450.0,21.58,Ro-Ro,27.33,2.36,0.376,5.89
+Tanger Med,Dakar,1450.0,13.84,Ro-Ro,6.48,1.48,0.076,1.59
+Casablanca,Dakar,1300.0,18.92,Tanker,11.21,0.61,0.257,2.62
+Tanger Med,Casablanca,280.0,15.33,Tanker,11.67,3.66,0.265,6.21
+Casablanca,Tanger Med,280.0,21.79,Tanker,20.44,2.56,0.645,8.33
+Casablanca,Tanger Med,280.0,18.43,Ro-Ro,24.28,2.88,0.103,3.19
+Tanger Med,Dakar,1450.0,19.28,Ro-Ro,18.27,1.65,0.498,5.18
+Tanger Med,Casablanca,280.0,13.52,Tanker,17.73,1.42,0.004,0.7
+Dakar,Casablanca,1300.0,16.36,Tanker,25.77,0.64,0.785,8.65
+Dakar,Casablanca,1300.0,17.67,Container,17.84,2.49,0.682,8.1
+Casablanca,Tanger Med,280.0,21.97,Ro-Ro,13.4,1.19,0.853,8.17
+Casablanca,Tanger Med,280.0,17.54,Container,30.95,2.95,0.299,6.27
+Casablanca,Tanger Med,280.0,18.89,Ro-Ro,1.41,1.94,0.438,5.03
+Tanger Med,Dakar,1450.0,15.89,Tanker,20.0,2.1,0.5,5.52
+Casablanca,Tanger Med,280.0,15.39,Container,11.31,2.89,0.406,6.34
+Dakar,Casablanca,1300.0,20.7,Ro-Ro,29.32,0.52,0.233,3.32
+Tanger Med,Dakar,1450.0,13.42,Ro-Ro,12.87,1.06,0.918,10.07
+Tanger Med,Dakar,1450.0,18.33,Container,21.53,3.03,0.097,2.93
+Dakar,Tanger Med,1450.0,12.64,Ro-Ro,19.62,1.44,0.595,6.28
+Tanger Med,Casablanca,280.0,20.12,Tanker,16.08,3.0,0.324,5.28
+Dakar,Tanger Med,1450.0,20.36,Tanker,21.64,0.49,0.593,6.04
+Tanger Med,Casablanca,280.0,18.96,Container,21.49,0.99,0.926,9.31
+Tanger Med,Dakar,1450.0,19.91,Container,12.76,1.23,0.158,1.68
+Tanger Med,Dakar,1450.0,19.07,Container,15.75,1.26,0.694,6.78
+Casablanca,Tanger Med,280.0,13.43,Container,16.85,2.67,0.239,4.64
+Dakar,Tanger Med,1450.0,17.0,Ro-Ro,28.92,2.87,0.783,10.75
+Casablanca,Dakar,1300.0,17.58,Container,26.39,3.99,0.977,13.54
+Dakar,Tanger Med,1450.0,19.7,Tanker,7.17,1.45,0.194,1.7
+Tanger Med,Casablanca,280.0,13.76,Tanker,16.86,1.59,0.645,6.83
+Casablanca,Dakar,1300.0,13.04,Container,26.34,2.74,0.158,4.61
+Tanger Med,Casablanca,280.0,13.16,Ro-Ro,28.11,1.02,0.593,7.18
+Dakar,Casablanca,1300.0,19.79,Container,22.73,1.63,0.738,8.03
+Tanger Med,Casablanca,280.0,12.74,Container,15.7,1.66,0.436,5.11
+Tanger Med,Casablanca,280.0,13.36,Tanker,28.72,1.59,0.976,10.82
+Tanger Med,Casablanca,280.0,12.32,Container,12.1,1.53,0.111,1.25
+Casablanca,Tanger Med,280.0,18.04,Tanker,19.79,2.08,0.612,6.45
+Tanger Med,Dakar,1450.0,16.12,Container,2.22,1.58,0.216,2.04
+Tanger Med,Casablanca,280.0,20.73,Ro-Ro,19.48,1.81,0.222,3.03
+Dakar,Tanger Med,1450.0,20.98,Ro-Ro,15.91,1.92,0.991,10.46
+Casablanca,Dakar,1300.0,20.1,Tanker,8.57,1.68,0.495,5.05
+Tanger Med,Dakar,1450.0,19.32,Ro-Ro,22.06,1.67,0.296,3.35
+Casablanca,Dakar,1300.0,19.03,Container,15.21,2.63,0.024,1.37
+Casablanca,Dakar,1300.0,20.74,Container,6.29,2.59,0.37,4.74
+Dakar,Tanger Med,1450.0,20.93,Tanker,20.52,1.7,0.426,4.68
+Casablanca,Tanger Med,280.0,12.81,Ro-Ro,27.56,0.91,0.055,2.37
+Tanger Med,Dakar,1450.0,15.66,Tanker,13.96,1.24,0.175,1.71
+Dakar,Tanger Med,1450.0,19.09,Ro-Ro,24.33,3.97,0.239,6.67
+Dakar,Tanger Med,1450.0,19.61,Ro-Ro,23.97,1.07,0.504,6.19
+Casablanca,Dakar,1300.0,12.63,Container,12.8,2.56,0.527,7.58
+Dakar,Casablanca,1300.0,18.21,Tanker,26.77,2.39,0.809,9.35
+Tanger Med,Dakar,1450.0,12.87,Tanker,14.12,2.12,0.958,11.04
+Tanger Med,Dakar,1450.0,13.5,Tanker,20.23,2.36,0.023,2.65
+Casablanca,Tanger Med,280.0,15.47,Tanker,7.2,2.2,0.292,4.76
+Tanger Med,Casablanca,280.0,17.79,Tanker,24.25,1.01,0.486,4.88
+Dakar,Casablanca,1300.0,15.04,Tanker,27.54,2.84,0.172,4.71
+Casablanca,Tanger Med,280.0,15.53,Container,27.19,1.34,0.924,10.36
+Dakar,Casablanca,1300.0,21.73,Container,24.54,0.76,0.666,7.35
+Tanger Med,Casablanca,280.0,13.26,Ro-Ro,22.85,1.77,0.562,6.94
+Tanger Med,Casablanca,280.0,13.48,Tanker,0.0,2.49,0.534,7.14
+Casablanca,Tanger Med,280.0,21.28,Tanker,19.24,2.98,0.546,8.3
+Dakar,Casablanca,1300.0,19.05,Ro-Ro,11.47,1.91,0.944,10.47
+Tanger Med,Casablanca,280.0,18.89,Tanker,16.74,1.6,0.139,0.78
+Dakar,Tanger Med,1450.0,12.25,Tanker,13.83,1.42,0.357,3.81
+Tanger Med,Dakar,1450.0,13.96,Tanker,27.71,3.15,0.677,10.67
+Tanger Med,Casablanca,280.0,16.9,Container,10.37,1.22,0.056,0.47
+Dakar,Casablanca,1300.0,15.86,Tanker,11.02,2.53,0.308,4.72
+Casablanca,Tanger Med,280.0,19.28,Container,0.0,2.66,0.804,9.51
+Casablanca,Dakar,1300.0,20.36,Container,32.06,1.44,0.303,4.36
+Dakar,Casablanca,1300.0,21.33,Container,11.46,1.38,0.007,0.0
+Tanger Med,Casablanca,280.0,17.68,Ro-Ro,13.1,2.26,0.832,9.29
+Casablanca,Dakar,1300.0,20.23,Container,14.59,2.81,0.494,6.76
+Tanger Med,Dakar,1450.0,15.0,Tanker,12.31,1.08,0.124,1.1
+Dakar,Casablanca,1300.0,13.79,Tanker,27.59,1.16,0.028,1.57
+Tanger Med,Casablanca,280.0,16.8,Ro-Ro,8.71,1.23,0.686,7.06
+Dakar,Tanger Med,1450.0,17.13,Tanker,4.24,1.1,0.163,1.99
+Dakar,Tanger Med,1450.0,13.63,Tanker,20.52,1.68,0.912,10.15
+Casablanca,Tanger Med,280.0,14.92,Tanker,15.94,1.55,0.194,1.84
+Dakar,Tanger Med,1450.0,15.23,Ro-Ro,8.2,1.18,0.8,8.84
+Casablanca,Dakar,1300.0,17.34,Container,15.34,2.16,0.137,2.23
+Casablanca,Dakar,1300.0,13.02,Container,31.63,2.12,0.188,4.75
+Dakar,Tanger Med,1450.0,16.6,Tanker,31.12,2.48,0.923,11.75
+Casablanca,Tanger Med,280.0,20.9,Tanker,18.89,0.69,0.342,3.08
+Dakar,Casablanca,1300.0,19.44,Container,21.09,2.08,0.694,7.77
+Tanger Med,Dakar,1450.0,16.25,Container,11.66,1.83,0.019,0.62
+Casablanca,Dakar,1300.0,13.96,Container,29.5,2.04,0.593,7.4
+Tanger Med,Dakar,1450.0,18.68,Tanker,21.38,1.84,0.92,9.23
+Tanger Med,Dakar,1450.0,18.71,Container,22.41,1.88,0.746,8.2
+Casablanca,Tanger Med,280.0,19.81,Ro-Ro,28.38,1.08,0.068,1.42
+Dakar,Tanger Med,1450.0,14.17,Ro-Ro,20.34,2.41,0.902,9.72
+Tanger Med,Dakar,1450.0,20.51,Ro-Ro,13.01,0.58,0.185,1.94
+Dakar,Tanger Med,1450.0,20.35,Container,26.35,1.7,0.514,5.69
+Casablanca,Tanger Med,280.0,13.1,Tanker,25.43,2.69,0.705,10.21
+Dakar,Tanger Med,1450.0,15.28,Container,22.88,2.23,0.6,7.22
+Casablanca,Tanger Med,280.0,16.07,Ro-Ro,38.23,2.64,0.857,12.47
+Casablanca,Dakar,1300.0,12.13,Container,12.52,0.74,0.396,3.91
+Tanger Med,Dakar,1450.0,16.01,Tanker,16.29,1.49,0.925,9.32
+Tanger Med,Dakar,1450.0,21.75,Tanker,12.32,2.71,0.991,12.08
+Dakar,Casablanca,1300.0,19.65,Tanker,28.64,1.91,0.756,8.7
+Dakar,Casablanca,1300.0,16.76,Tanker,11.51,1.31,0.485,4.84
+Tanger Med,Dakar,1450.0,16.89,Tanker,31.45,2.03,0.03,3.33
+Dakar,Tanger Med,1450.0,16.98,Container,22.96,1.88,0.605,6.88
+Dakar,Tanger Med,1450.0,18.61,Container,24.02,0.88,0.466,5.09
+Casablanca,Dakar,1300.0,17.05,Tanker,3.95,1.42,0.541,6.08
+Casablanca,Tanger Med,280.0,16.5,Tanker,19.51,2.32,0.036,1.33
+Tanger Med,Casablanca,280.0,13.64,Ro-Ro,11.72,2.09,0.389,5.1
+Casablanca,Dakar,1300.0,17.62,Tanker,7.66,1.95,0.263,3.39
+Dakar,Casablanca,1300.0,18.76,Ro-Ro,18.68,1.15,0.061,0.46
+Casablanca,Dakar,1300.0,17.84,Ro-Ro,15.74,1.91,0.381,3.91
+Casablanca,Dakar,1300.0,16.12,Tanker,23.61,2.01,0.235,3.59
+Dakar,Tanger Med,1450.0,13.14,Tanker,21.12,2.28,0.037,2.37
+Dakar,Casablanca,1300.0,17.15,Ro-Ro,16.57,1.88,0.47,5.6
+Dakar,Casablanca,1300.0,17.73,Tanker,18.97,1.93,0.675,7.22
+Casablanca,Dakar,1300.0,20.11,Ro-Ro,15.6,1.38,0.3,3.23
+Dakar,Tanger Med,1450.0,14.14,Ro-Ro,16.97,1.74,0.574,6.68
+Tanger Med,Dakar,1450.0,20.44,Ro-Ro,24.0,2.21,0.067,2.27
+Tanger Med,Casablanca,280.0,18.52,Container,9.38,1.34,0.433,4.93
+Dakar,Casablanca,1300.0,16.14,Container,17.92,2.76,0.672,7.94
+Dakar,Tanger Med,1450.0,16.99,Ro-Ro,13.14,1.01,0.938,8.91
+Casablanca,Dakar,1300.0,19.27,Ro-Ro,22.98,2.0,0.462,5.71
+Casablanca,Dakar,1300.0,15.19,Tanker,31.23,1.94,0.204,4.12
+Casablanca,Dakar,1300.0,18.46,Tanker,17.56,2.88,0.406,6.16
+Tanger Med,Casablanca,280.0,16.85,Tanker,21.42,2.64,0.906,10.9
+Tanger Med,Dakar,1450.0,13.36,Tanker,17.24,3.24,0.659,9.7
+Dakar,Casablanca,1300.0,12.55,Container,31.99,2.35,0.298,5.86
+Tanger Med,Casablanca,280.0,18.72,Tanker,24.06,1.27,0.84,9.03
+Dakar,Tanger Med,1450.0,18.64,Ro-Ro,13.1,0.59,0.525,4.96
+Casablanca,Tanger Med,280.0,18.0,Container,19.01,1.11,0.832,8.27
+Dakar,Tanger Med,1450.0,14.18,Tanker,3.56,2.23,0.275,4.23
+Casablanca,Dakar,1300.0,12.56,Ro-Ro,5.87,1.54,0.113,1.24
+Tanger Med,Casablanca,280.0,15.63,Container,15.43,1.48,0.021,0.0
+Dakar,Tanger Med,1450.0,18.62,Ro-Ro,29.42,1.35,0.789,9.05
+Casablanca,Dakar,1300.0,13.22,Ro-Ro,28.13,2.86,0.388,6.63
+Casablanca,Dakar,1300.0,12.9,Tanker,20.59,1.27,0.21,3.18
+Dakar,Casablanca,1300.0,16.06,Ro-Ro,6.67,3.37,0.823,11.15
+Casablanca,Dakar,1300.0,16.13,Ro-Ro,24.89,0.73,0.877,9.79
+Dakar,Casablanca,1300.0,12.66,Ro-Ro,4.51,0.66,0.548,6.18
+Casablanca,Dakar,1300.0,12.27,Ro-Ro,28.85,2.17,0.63,8.81
+Casablanca,Tanger Med,280.0,15.06,Ro-Ro,13.82,1.46,0.25,2.66
+Dakar,Tanger Med,1450.0,18.86,Ro-Ro,19.86,1.12,0.478,4.75
+Dakar,Casablanca,1300.0,13.99,Tanker,11.81,1.36,0.876,9.19
+Dakar,Tanger Med,1450.0,21.48,Container,28.23,1.26,0.627,8.05
+Tanger Med,Casablanca,280.0,20.52,Ro-Ro,6.05,2.86,0.6,8.05
+Tanger Med,Dakar,1450.0,13.7,Tanker,16.77,1.74,0.526,6.06
+Dakar,Casablanca,1300.0,14.24,Container,0.0,2.36,0.813,10.44
+Casablanca,Dakar,1300.0,16.94,Ro-Ro,28.77,2.95,0.6,9.45
+Dakar,Tanger Med,1450.0,13.8,Tanker,17.8,1.85,0.976,10.5
+Tanger Med,Casablanca,280.0,15.7,Container,14.45,0.99,0.01,0.49
+Dakar,Casablanca,1300.0,14.12,Ro-Ro,23.25,1.18,0.597,6.92
+Tanger Med,Dakar,1450.0,12.59,Ro-Ro,15.09,2.31,0.908,11.48
+Dakar,Tanger Med,1450.0,14.54,Container,17.61,1.3,0.395,4.02
+Casablanca,Tanger Med,280.0,12.41,Ro-Ro,20.1,2.24,0.493,6.22
+Tanger Med,Casablanca,280.0,17.3,Ro-Ro,25.61,2.05,0.044,2.07
+Tanger Med,Casablanca,280.0,19.48,Tanker,23.84,1.51,0.877,8.8
+Casablanca,Dakar,1300.0,20.93,Tanker,9.17,0.77,0.764,8.68
+Tanger Med,Casablanca,280.0,13.89,Container,22.79,1.97,0.47,6.22
+Tanger Med,Casablanca,280.0,16.42,Container,25.68,2.82,0.458,7.2
+Tanger Med,Dakar,1450.0,15.5,Container,19.87,2.43,0.835,9.85
+Dakar,Tanger Med,1450.0,21.98,Ro-Ro,3.12,3.16,0.181,4.15
+Tanger Med,Dakar,1450.0,18.77,Tanker,19.39,1.68,0.681,6.91
+Dakar,Tanger Med,1450.0,13.54,Tanker,10.74,3.12,0.66,9.55
+Casablanca,Dakar,1300.0,18.58,Ro-Ro,16.85,2.01,0.622,6.12
+Dakar,Tanger Med,1450.0,20.63,Container,23.64,2.01,0.798,8.86
+Dakar,Tanger Med,1450.0,21.52,Ro-Ro,12.07,2.35,0.178,3.65
+Tanger Med,Dakar,1450.0,13.63,Container,14.51,1.92,0.753,8.19
+Dakar,Tanger Med,1450.0,14.99,Container,22.12,0.56,0.922,10.11
+Casablanca,Tanger Med,280.0,17.13,Tanker,11.81,0.14,0.476,4.88
+Dakar,Casablanca,1300.0,19.56,Container,22.13,0.78,0.434,4.51
+Casablanca,Dakar,1300.0,14.24,Ro-Ro,19.03,1.62,0.495,5.23
+Dakar,Tanger Med,1450.0,16.68,Tanker,30.64,2.49,0.3,6.3
+Casablanca,Tanger Med,280.0,16.28,Ro-Ro,16.79,0.88,0.917,9.12
+Dakar,Tanger Med,1450.0,16.25,Ro-Ro,27.75,2.46,0.568,8.09
+Tanger Med,Dakar,1450.0,19.41,Container,24.14,0.43,0.843,9.07
+Tanger Med,Dakar,1450.0,20.77,Tanker,14.86,2.82,0.455,6.16
+Casablanca,Dakar,1300.0,14.11,Container,8.19,3.8,0.259,6.59
+Dakar,Tanger Med,1450.0,17.34,Tanker,21.98,1.81,0.172,1.91
+Dakar,Casablanca,1300.0,18.18,Tanker,19.76,2.55,0.674,8.16
+Dakar,Casablanca,1300.0,12.88,Tanker,21.44,2.19,0.816,9.63
+Tanger Med,Dakar,1450.0,18.49,Tanker,13.13,1.3,0.626,5.96
+Dakar,Tanger Med,1450.0,15.01,Container,9.17,2.01,0.022,1.27
+Dakar,Casablanca,1300.0,16.71,Tanker,21.98,2.48,0.201,3.36
+Dakar,Casablanca,1300.0,15.34,Container,30.4,2.73,0.432,7.15
+Dakar,Casablanca,1300.0,16.87,Container,22.73,0.73,0.611,6.57
+Dakar,Casablanca,1300.0,19.14,Container,9.76,1.65,0.316,4.05
+Casablanca,Dakar,1300.0,16.95,Container,24.57,2.48,0.698,8.86
+Tanger Med,Dakar,1450.0,19.26,Tanker,9.57,1.96,0.508,5.27
+Dakar,Casablanca,1300.0,20.83,Container,11.64,1.67,0.417,4.06
+Dakar,Casablanca,1300.0,20.0,Tanker,24.24,0.88,0.282,3.33
+Tanger Med,Dakar,1450.0,13.56,Container,6.14,0.38,0.943,9.82
+Casablanca,Dakar,1300.0,14.09,Container,19.46,1.84,0.881,9.47
+Dakar,Tanger Med,1450.0,15.38,Container,21.68,2.23,0.562,7.22
+Casablanca,Dakar,1300.0,19.85,Tanker,19.67,0.44,0.557,6.12
+Dakar,Tanger Med,1450.0,12.5,Ro-Ro,8.49,3.15,0.963,12.17
+Tanger Med,Dakar,1450.0,18.1,Ro-Ro,20.33,1.51,0.562,5.46
+Tanger Med,Dakar,1450.0,13.57,Tanker,17.78,1.57,0.506,5.88
+Dakar,Tanger Med,1450.0,18.47,Container,15.79,2.18,0.849,9.11
+Tanger Med,Dakar,1450.0,15.41,Tanker,21.1,1.46,0.372,4.05
+Casablanca,Dakar,1300.0,18.65,Ro-Ro,25.76,2.89,0.422,6.94
+Casablanca,Dakar,1300.0,21.52,Tanker,32.26,0.59,0.944,10.86
+Casablanca,Tanger Med,280.0,19.18,Container,14.98,1.77,0.338,3.27
+Casablanca,Tanger Med,280.0,19.59,Tanker,25.97,1.19,0.903,9.32
+Tanger Med,Casablanca,280.0,16.02,Tanker,13.72,0.88,0.304,3.16
+Tanger Med,Casablanca,280.0,18.1,Ro-Ro,0.49,2.29,0.644,7.83
+Dakar,Casablanca,1300.0,15.45,Ro-Ro,22.38,0.73,0.775,8.35
+Dakar,Casablanca,1300.0,19.25,Tanker,15.72,1.77,0.992,10.12
+Casablanca,Tanger Med,280.0,17.12,Container,15.22,2.48,0.636,8.53
+Dakar,Casablanca,1300.0,20.32,Container,20.47,1.52,0.505,5.48
+Dakar,Tanger Med,1450.0,14.6,Tanker,13.89,1.78,0.757,8.59
+Dakar,Tanger Med,1450.0,15.39,Tanker,14.85,1.92,0.582,7.19
+Dakar,Tanger Med,1450.0,14.99,Tanker,10.67,0.53,0.573,6.19
+Dakar,Tanger Med,1450.0,15.28,Container,24.0,0.51,0.361,3.99
+Tanger Med,Dakar,1450.0,16.26,Ro-Ro,15.0,1.98,0.425,5.23
+Tanger Med,Casablanca,280.0,17.26,Ro-Ro,22.06,0.98,0.395,4.03
+Casablanca,Dakar,1300.0,16.23,Ro-Ro,0.79,2.48,0.49,7.06
+Tanger Med,Dakar,1450.0,19.11,Tanker,15.51,2.66,0.863,10.65
+Tanger Med,Dakar,1450.0,16.73,Tanker,17.58,0.1,0.369,4.24
+Casablanca,Tanger Med,280.0,15.7,Container,14.76,1.56,0.118,1.86
+Casablanca,Dakar,1300.0,14.94,Tanker,22.37,1.88,0.784,8.18
+Casablanca,Dakar,1300.0,13.83,Container,26.88,1.8,0.548,7.04
+Tanger Med,Dakar,1450.0,16.81,Tanker,14.78,2.62,0.338,4.57
+Dakar,Tanger Med,1450.0,17.05,Container,28.57,0.95,0.449,5.69
+Dakar,Casablanca,1300.0,20.0,Container,13.8,1.09,0.233,1.98
+Dakar,Casablanca,1300.0,14.77,Ro-Ro,24.1,2.21,0.025,2.11
+Dakar,Casablanca,1300.0,18.45,Ro-Ro,15.91,1.53,0.955,9.02
+Dakar,Tanger Med,1450.0,17.03,Tanker,14.5,2.96,0.532,7.5
+Tanger Med,Casablanca,280.0,14.45,Container,13.4,0.19,0.444,4.89
+Casablanca,Tanger Med,280.0,20.62,Tanker,7.76,2.65,0.415,5.81
+Dakar,Casablanca,1300.0,14.57,Tanker,20.75,2.04,0.168,2.97
+Tanger Med,Dakar,1450.0,21.52,Tanker,22.83,1.68,0.961,10.09
+Tanger Med,Dakar,1450.0,12.59,Ro-Ro,12.59,2.25,0.413,5.46
+Tanger Med,Dakar,1450.0,14.4,Container,24.93,1.32,0.509,5.82
+Dakar,Casablanca,1300.0,14.69,Container,13.77,2.72,0.065,3.11
+Tanger Med,Casablanca,280.0,21.63,Ro-Ro,20.05,1.53,0.555,5.36
+Tanger Med,Casablanca,280.0,16.07,Ro-Ro,27.83,2.37,0.203,4.67
+Tanger Med,Dakar,1450.0,21.53,Ro-Ro,16.45,2.79,0.042,2.12
+Casablanca,Dakar,1300.0,21.72,Ro-Ro,36.63,1.81,0.482,6.7
+Casablanca,Dakar,1300.0,14.13,Ro-Ro,9.17,2.15,0.161,2.59
+Dakar,Tanger Med,1450.0,12.9,Tanker,13.2,0.37,0.725,8.38
+Tanger Med,Casablanca,280.0,21.45,Ro-Ro,17.88,0.33,0.708,6.35
+Casablanca,Tanger Med,280.0,21.83,Ro-Ro,13.17,2.54,0.6,7.99
+Dakar,Tanger Med,1450.0,16.77,Ro-Ro,19.22,2.77,0.413,5.7
+Dakar,Casablanca,1300.0,17.38,Tanker,20.69,0.67,0.078,1.56
+Dakar,Casablanca,1300.0,13.23,Ro-Ro,20.92,2.57,0.601,7.94
+Casablanca,Tanger Med,280.0,21.84,Ro-Ro,23.45,2.34,0.193,4.1
+Casablanca,Dakar,1300.0,12.9,Container,18.78,1.29,0.718,7.39
+Tanger Med,Casablanca,280.0,12.37,Tanker,5.53,1.86,0.606,8.02
+Dakar,Casablanca,1300.0,20.7,Container,19.03,0.95,0.552,5.35
+Dakar,Tanger Med,1450.0,17.88,Container,17.89,1.38,0.934,9.79
+Dakar,Casablanca,1300.0,20.48,Container,4.99,3.89,0.678,10.26
+Dakar,Casablanca,1300.0,17.6,Ro-Ro,0.0,2.34,0.641,7.72
+Casablanca,Dakar,1300.0,14.74,Tanker,17.09,1.42,0.361,3.52
+Tanger Med,Dakar,1450.0,14.78,Container,10.35,2.22,0.005,1.36
+Dakar,Tanger Med,1450.0,14.26,Ro-Ro,21.11,1.05,0.917,8.78
+Tanger Med,Dakar,1450.0,15.11,Tanker,15.46,1.54,0.48,5.25
+Dakar,Casablanca,1300.0,14.47,Tanker,7.99,0.1,0.833,8.76
+Casablanca,Tanger Med,280.0,19.76,Container,8.06,0.87,0.625,6.12
+Tanger Med,Dakar,1450.0,15.13,Tanker,16.39,1.97,0.128,2.06
+Casablanca,Tanger Med,280.0,18.11,Tanker,14.63,1.95,0.056,1.84
+Casablanca,Tanger Med,280.0,19.52,Ro-Ro,23.02,1.91,0.66,8.01
+Tanger Med,Casablanca,280.0,16.64,Tanker,7.98,2.29,0.101,1.92
+Tanger Med,Casablanca,280.0,15.28,Ro-Ro,8.25,1.93,0.595,6.92
+Tanger Med,Dakar,1450.0,13.26,Ro-Ro,10.51,1.76,0.481,5.39
+Tanger Med,Dakar,1450.0,13.28,Container,14.47,0.97,0.652,6.68
+Casablanca,Dakar,1300.0,20.85,Ro-Ro,18.72,1.35,0.309,2.9
+Tanger Med,Dakar,1450.0,14.37,Container,24.4,2.23,0.055,1.98
+Casablanca,Tanger Med,280.0,18.41,Container,18.91,2.09,0.189,2.19
+Casablanca,Dakar,1300.0,17.66,Ro-Ro,19.86,1.45,0.329,3.57
+Tanger Med,Casablanca,280.0,16.96,Container,28.0,1.25,0.693,7.74
+Casablanca,Dakar,1300.0,15.76,Ro-Ro,19.16,0.59,0.007,0.63
+Tanger Med,Dakar,1450.0,12.3,Tanker,22.97,2.24,0.194,3.28
+Tanger Med,Dakar,1450.0,13.98,Container,11.01,2.56,0.719,9.64
+Casablanca,Tanger Med,280.0,13.96,Container,20.79,2.36,0.101,2.73
+Dakar,Tanger Med,1450.0,21.36,Tanker,14.21,1.6,0.809,8.47
+Dakar,Tanger Med,1450.0,21.77,Ro-Ro,34.53,1.78,0.878,11.09
+Tanger Med,Dakar,1450.0,17.33,Container,19.78,1.56,0.43,4.15
+Dakar,Tanger Med,1450.0,19.63,Container,4.6,0.98,0.294,3.1
+Dakar,Casablanca,1300.0,20.52,Container,22.84,3.43,0.209,4.99
+Tanger Med,Casablanca,280.0,18.15,Ro-Ro,21.93,2.49,0.882,10.44
+Dakar,Casablanca,1300.0,15.22,Container,10.25,0.93,0.716,7.77
+Casablanca,Dakar,1300.0,17.81,Tanker,8.85,0.72,0.65,6.71
+Casablanca,Tanger Med,280.0,14.19,Tanker,34.37,1.11,0.157,3.75
+Casablanca,Dakar,1300.0,12.85,Ro-Ro,18.07,1.13,0.519,5.61
+Dakar,Casablanca,1300.0,16.51,Tanker,20.3,1.1,0.498,5.27
+Casablanca,Dakar,1300.0,13.8,Container,19.17,2.95,0.359,6.54
+Dakar,Tanger Med,1450.0,21.27,Tanker,25.62,2.05,0.038,1.9
+Tanger Med,Casablanca,280.0,18.75,Container,18.0,3.12,0.768,10.08
+Dakar,Tanger Med,1450.0,19.4,Ro-Ro,13.7,1.89,0.299,3.51
+Casablanca,Dakar,1300.0,20.22,Tanker,18.06,1.68,0.654,7.65
+Casablanca,Tanger Med,280.0,19.23,Container,16.67,1.95,0.587,6.75
+Dakar,Casablanca,1300.0,20.14,Ro-Ro,16.17,2.09,0.846,8.53
+Casablanca,Tanger Med,280.0,16.5,Tanker,26.26,1.08,0.578,6.53
+Tanger Med,Casablanca,280.0,12.1,Ro-Ro,23.62,0.39,0.34,3.84
+Casablanca,Dakar,1300.0,17.87,Tanker,23.92,1.61,0.139,1.99
+Casablanca,Dakar,1300.0,14.04,Tanker,10.35,2.43,0.188,3.85
+Casablanca,Dakar,1300.0,13.71,Container,24.55,1.57,0.826,9.05
+Dakar,Casablanca,1300.0,13.87,Container,36.61,2.67,0.284,6.86
+Tanger Med,Casablanca,280.0,15.69,Container,29.68,2.51,0.91,11.88
+Casablanca,Tanger Med,280.0,13.29,Container,6.51,2.45,0.389,5.79
+Tanger Med,Casablanca,280.0,20.18,Tanker,14.9,1.56,0.575,5.66
+Casablanca,Tanger Med,280.0,19.17,Ro-Ro,12.81,1.94,0.991,9.91
+Dakar,Tanger Med,1450.0,15.29,Ro-Ro,22.99,0.96,0.463,5.03
+Tanger Med,Dakar,1450.0,18.46,Tanker,24.44,1.44,0.843,9.05
+Tanger Med,Casablanca,280.0,13.8,Container,10.31,1.17,0.385,3.94
+Dakar,Tanger Med,1450.0,17.69,Ro-Ro,2.85,3.0,0.24,4.72
+Dakar,Casablanca,1300.0,21.16,Ro-Ro,13.35,1.39,0.217,1.64
+Casablanca,Dakar,1300.0,13.21,Ro-Ro,8.89,2.79,0.504,7.3
+Tanger Med,Casablanca,280.0,17.06,Container,9.92,1.5,0.694,7.05
+Dakar,Casablanca,1300.0,15.44,Tanker,13.76,2.11,0.038,1.44
+Tanger Med,Casablanca,280.0,19.49,Ro-Ro,30.57,1.5,0.548,6.76
+Tanger Med,Casablanca,280.0,16.71,Container,17.14,2.27,0.838,9.39
+Tanger Med,Casablanca,280.0,12.78,Container,14.89,1.9,0.153,1.98
+Casablanca,Tanger Med,280.0,19.14,Container,25.7,1.18,0.442,5.58
+Dakar,Tanger Med,1450.0,18.9,Tanker,21.36,0.79,0.049,0.82
+Casablanca,Tanger Med,280.0,15.75,Container,18.25,2.15,0.422,5.63
+Tanger Med,Dakar,1450.0,21.59,Container,17.51,3.05,0.664,9.19
+Dakar,Tanger Med,1450.0,16.16,Container,23.55,2.25,0.562,7.33
+Dakar,Casablanca,1300.0,13.21,Tanker,23.06,1.97,0.174,3.47
+Casablanca,Dakar,1300.0,15.89,Container,15.14,1.88,0.815,8.65
+Tanger Med,Dakar,1450.0,15.02,Tanker,11.79,0.1,0.102,0.68
+Dakar,Tanger Med,1450.0,21.59,Tanker,0.0,0.47,0.696,6.55
+Dakar,Tanger Med,1450.0,13.75,Tanker,0.0,1.89,0.978,10.13
+Dakar,Casablanca,1300.0,15.35,Container,9.76,1.13,0.382,3.87
+Dakar,Tanger Med,1450.0,12.21,Container,13.5,1.82,0.236,3.09
+Casablanca,Tanger Med,280.0,12.79,Ro-Ro,24.1,2.52,0.202,4.0
+Tanger Med,Casablanca,280.0,20.77,Ro-Ro,26.07,2.26,0.787,9.89
+Tanger Med,Casablanca,280.0,20.13,Ro-Ro,18.02,1.22,0.733,7.2
+Tanger Med,Dakar,1450.0,18.96,Ro-Ro,22.54,2.08,0.521,7.03
+Tanger Med,Casablanca,280.0,12.06,Ro-Ro,20.08,1.58,0.192,2.39
+Tanger Med,Dakar,1450.0,13.74,Container,14.7,0.44,0.204,2.19
+Dakar,Tanger Med,1450.0,19.25,Tanker,13.18,2.99,0.245,4.65
+Casablanca,Dakar,1300.0,14.01,Ro-Ro,23.42,2.39,0.951,11.18
+Casablanca,Dakar,1300.0,13.68,Tanker,9.15,2.14,0.735,8.63
+Casablanca,Tanger Med,280.0,16.27,Tanker,3.23,3.31,0.3,6.05
+Dakar,Tanger Med,1450.0,19.27,Ro-Ro,17.59,2.69,0.454,5.87
+Tanger Med,Casablanca,280.0,19.15,Container,25.71,2.4,0.004,2.72
+Dakar,Casablanca,1300.0,16.05,Tanker,11.08,2.2,0.742,8.33
+Dakar,Tanger Med,1450.0,20.85,Tanker,22.57,2.21,0.932,10.61
+Tanger Med,Dakar,1450.0,21.57,Tanker,19.78,0.48,0.349,3.36
+Casablanca,Tanger Med,280.0,15.85,Ro-Ro,7.01,1.27,0.478,5.07
+Casablanca,Tanger Med,280.0,18.66,Ro-Ro,24.53,2.67,0.944,11.78
+Dakar,Tanger Med,1450.0,13.17,Container,22.82,2.86,0.384,6.77
+Dakar,Tanger Med,1450.0,21.1,Ro-Ro,21.43,1.46,0.427,4.29
+Dakar,Casablanca,1300.0,15.08,Ro-Ro,9.19,0.41,0.728,7.89
+Tanger Med,Dakar,1450.0,17.73,Ro-Ro,22.32,0.4,0.269,3.14
+Dakar,Casablanca,1300.0,21.87,Container,30.86,1.82,0.07,2.43
+Dakar,Casablanca,1300.0,16.17,Ro-Ro,15.97,2.62,0.176,3.55
+Casablanca,Tanger Med,280.0,21.48,Ro-Ro,21.96,0.4,0.186,2.29
+Tanger Med,Dakar,1450.0,14.59,Container,24.7,1.33,0.627,6.61
+Tanger Med,Dakar,1450.0,12.86,Tanker,6.65,2.01,0.03,1.52
+Tanger Med,Casablanca,280.0,18.73,Tanker,20.29,1.97,0.752,8.67
+Tanger Med,Dakar,1450.0,17.22,Container,18.48,2.89,0.987,11.9
+Casablanca,Dakar,1300.0,19.57,Tanker,12.26,1.36,0.682,6.65
+Tanger Med,Casablanca,280.0,15.98,Ro-Ro,23.8,0.13,0.873,8.74
+Tanger Med,Dakar,1450.0,20.71,Tanker,5.6,2.68,0.925,11.08
+Dakar,Casablanca,1300.0,19.51,Ro-Ro,18.66,1.81,0.686,7.68
+Casablanca,Dakar,1300.0,13.88,Ro-Ro,38.03,1.63,0.813,11.13
+Tanger Med,Casablanca,280.0,16.44,Ro-Ro,18.79,1.17,0.613,6.03
+Tanger Med,Casablanca,280.0,21.39,Tanker,26.49,1.47,0.658,7.31
+Casablanca,Dakar,1300.0,13.95,Ro-Ro,14.5,2.4,0.572,7.64
+Dakar,Tanger Med,1450.0,16.98,Container,30.91,2.59,0.996,13.27
+Casablanca,Tanger Med,280.0,18.63,Tanker,17.28,1.83,0.753,8.23
+Dakar,Tanger Med,1450.0,16.35,Container,16.99,1.34,0.929,9.91
+Tanger Med,Casablanca,280.0,16.76,Ro-Ro,10.17,2.13,0.136,2.23
+Dakar,Casablanca,1300.0,19.96,Container,15.17,2.29,0.576,6.98
+Casablanca,Dakar,1300.0,19.43,Ro-Ro,16.65,1.62,0.785,7.51
+Casablanca,Tanger Med,280.0,14.59,Container,17.01,2.18,0.34,4.44
+Tanger Med,Casablanca,280.0,20.53,Container,15.17,2.81,0.002,1.72
+Tanger Med,Dakar,1450.0,21.8,Tanker,14.77,2.49,0.679,8.3
+Dakar,Tanger Med,1450.0,15.95,Container,8.72,0.94,0.145,1.52
+Casablanca,Tanger Med,280.0,18.8,Tanker,21.92,2.32,0.747,9.23
+Tanger Med,Casablanca,280.0,17.02,Tanker,5.81,1.56,0.848,8.38
+Dakar,Casablanca,1300.0,20.29,Ro-Ro,5.52,1.84,0.377,4.56
+Dakar,Tanger Med,1450.0,21.34,Ro-Ro,17.15,2.0,0.923,10.49
+Tanger Med,Casablanca,280.0,15.92,Ro-Ro,29.68,1.69,0.849,10.52
+Casablanca,Dakar,1300.0,16.73,Ro-Ro,17.43,1.34,0.072,1.11
+Dakar,Casablanca,1300.0,18.96,Tanker,23.33,3.28,0.394,7.23
+Dakar,Tanger Med,1450.0,15.04,Ro-Ro,27.79,1.21,0.442,5.21
+Casablanca,Dakar,1300.0,14.1,Container,19.77,1.3,0.651,6.38
+Tanger Med,Dakar,1450.0,21.5,Tanker,30.0,0.42,0.926,10.76
+Tanger Med,Casablanca,280.0,13.8,Tanker,39.21,2.53,0.65,9.81
+Dakar,Casablanca,1300.0,12.34,Container,6.28,1.85,0.688,8.23
+Tanger Med,Casablanca,280.0,21.91,Ro-Ro,16.34,1.5,0.464,4.78
+Dakar,Casablanca,1300.0,12.12,Tanker,10.86,2.1,0.641,7.84
+Dakar,Tanger Med,1450.0,17.87,Container,27.11,1.73,0.694,8.51
+Casablanca,Dakar,1300.0,19.03,Ro-Ro,24.0,1.68,0.325,4.15
+Dakar,Tanger Med,1450.0,20.13,Tanker,28.12,1.93,0.536,7.09
+Dakar,Tanger Med,1450.0,21.66,Container,9.43,2.2,0.599,6.84
+Tanger Med,Dakar,1450.0,16.47,Ro-Ro,17.11,2.01,0.575,6.5
+Casablanca,Tanger Med,280.0,21.8,Container,15.19,1.04,0.544,5.43
+Casablanca,Tanger Med,280.0,15.01,Container,27.14,1.48,0.783,8.72
+Dakar,Casablanca,1300.0,15.13,Ro-Ro,10.7,4.1,0.606,9.3
+Dakar,Tanger Med,1450.0,12.99,Ro-Ro,20.5,1.27,0.188,2.14
+Tanger Med,Dakar,1450.0,15.59,Ro-Ro,32.39,2.57,0.074,4.27
+Casablanca,Dakar,1300.0,18.5,Tanker,22.57,2.56,0.945,10.87
+Tanger Med,Dakar,1450.0,18.3,Container,1.0,1.66,0.646,7.18
+Dakar,Casablanca,1300.0,18.57,Ro-Ro,22.67,0.81,0.42,5.14
+Casablanca,Dakar,1300.0,21.64,Container,38.55,1.81,0.531,8.25
+Dakar,Casablanca,1300.0,15.29,Container,32.86,2.73,0.778,11.64
+Casablanca,Tanger Med,280.0,15.77,Container,29.38,2.57,0.105,3.79
+Tanger Med,Dakar,1450.0,19.28,Ro-Ro,12.83,3.19,0.49,6.73
+Casablanca,Dakar,1300.0,12.99,Ro-Ro,15.75,2.47,0.752,9.37
+Tanger Med,Casablanca,280.0,18.78,Ro-Ro,20.44,0.82,0.882,8.49
+Casablanca,Tanger Med,280.0,17.14,Ro-Ro,24.15,2.03,0.379,5.25
+Dakar,Casablanca,1300.0,21.18,Container,13.07,1.21,0.778,7.62
+Casablanca,Tanger Med,280.0,21.86,Tanker,10.51,2.08,0.276,3.18
+Casablanca,Tanger Med,280.0,18.36,Tanker,23.84,2.15,0.771,9.36
+Tanger Med,Dakar,1450.0,13.65,Container,8.62,3.03,0.554,8.23
+Casablanca,Tanger Med,280.0,18.77,Tanker,21.95,1.62,0.498,5.17
+Dakar,Tanger Med,1450.0,12.14,Tanker,6.96,2.35,0.007,2.34
+Casablanca,Dakar,1300.0,21.94,Container,8.47,0.27,0.999,10.49
+Tanger Med,Casablanca,280.0,18.75,Container,13.88,2.52,0.225,3.39
+Tanger Med,Casablanca,280.0,17.14,Container,26.02,1.55,0.379,4.53
+Dakar,Tanger Med,1450.0,20.51,Ro-Ro,20.8,2.22,0.483,5.71
+Casablanca,Tanger Med,280.0,19.38,Container,12.91,1.57,0.305,3.61
+Tanger Med,Casablanca,280.0,20.48,Ro-Ro,13.32,1.88,0.46,5.15
+Casablanca,Dakar,1300.0,12.05,Container,21.96,1.47,0.355,4.59
+Tanger Med,Dakar,1450.0,13.24,Tanker,23.54,1.34,0.657,7.39
+Tanger Med,Casablanca,280.0,15.74,Tanker,6.87,3.07,0.536,7.61
+Dakar,Casablanca,1300.0,13.4,Container,41.94,1.8,0.884,12.22
+Dakar,Tanger Med,1450.0,13.9,Container,25.76,2.0,0.744,9.33
+Tanger Med,Casablanca,280.0,21.83,Ro-Ro,15.24,2.48,0.496,6.61
+Dakar,Tanger Med,1450.0,19.51,Tanker,19.53,1.01,0.726,7.23
+Tanger Med,Dakar,1450.0,19.93,Container,3.07,2.32,0.014,1.52
+Dakar,Tanger Med,1450.0,18.78,Container,6.02,3.63,0.737,10.09
+Casablanca,Tanger Med,280.0,14.48,Tanker,20.65,2.35,0.249,4.38
+Tanger Med,Casablanca,280.0,14.47,Ro-Ro,20.28,1.32,0.706,7.58
+Dakar,Tanger Med,1450.0,21.93,Container,6.44,0.85,0.229,2.02
+Tanger Med,Casablanca,280.0,14.74,Container,19.6,2.22,0.018,1.67
+Casablanca,Dakar,1300.0,15.06,Ro-Ro,33.2,1.41,0.336,4.99
+Casablanca,Tanger Med,280.0,16.27,Ro-Ro,21.66,1.92,0.364,5.08
+Tanger Med,Casablanca,280.0,13.82,Container,13.58,2.98,0.322,5.63
+Casablanca,Dakar,1300.0,21.08,Tanker,22.12,2.1,0.948,10.38
+Tanger Med,Dakar,1450.0,17.52,Ro-Ro,23.15,2.26,0.741,8.65
+Casablanca,Dakar,1300.0,18.5,Container,19.96,2.56,0.887,10.75
+Tanger Med,Dakar,1450.0,21.68,Ro-Ro,27.64,2.9,0.193,4.38
+Casablanca,Tanger Med,280.0,21.42,Container,13.03,1.34,0.474,4.77
+Tanger Med,Dakar,1450.0,13.92,Container,8.14,1.22,0.877,9.01
+Dakar,Casablanca,1300.0,16.48,Tanker,14.41,0.1,0.068,0.09
+Dakar,Tanger Med,1450.0,17.99,Container,27.02,1.66,0.045,1.34
+Dakar,Tanger Med,1450.0,13.9,Ro-Ro,21.69,0.94,0.532,5.71
+Casablanca,Dakar,1300.0,19.79,Ro-Ro,17.73,1.28,0.184,2.0
+Tanger Med,Dakar,1450.0,18.97,Ro-Ro,28.26,0.83,0.455,5.43
+Casablanca,Tanger Med,280.0,19.08,Tanker,8.58,1.34,0.046,0.39
+Tanger Med,Casablanca,280.0,18.4,Container,24.03,1.57,0.133,1.99
+Tanger Med,Dakar,1450.0,13.16,Ro-Ro,16.14,1.13,0.972,9.71
+Casablanca,Tanger Med,280.0,20.84,Ro-Ro,17.62,2.23,0.898,9.72
+Dakar,Tanger Med,1450.0,14.19,Tanker,40.32,2.29,0.972,13.52
+Dakar,Tanger Med,1450.0,19.46,Ro-Ro,9.41,2.59,0.87,9.93
+Casablanca,Tanger Med,280.0,14.69,Tanker,10.44,0.53,0.753,7.48
+Tanger Med,Casablanca,280.0,19.3,Container,13.85,1.98,0.479,5.07
+Tanger Med,Dakar,1450.0,16.91,Ro-Ro,18.23,1.65,0.021,0.01
+Tanger Med,Dakar,1450.0,18.87,Tanker,19.7,2.21,0.426,4.77
+Casablanca,Tanger Med,280.0,17.27,Ro-Ro,21.21,1.59,0.603,5.73
+Casablanca,Dakar,1300.0,13.1,Container,33.02,1.93,0.935,12.31
+Casablanca,Tanger Med,280.0,18.0,Ro-Ro,28.13,1.83,0.792,9.31
+Dakar,Casablanca,1300.0,12.85,Ro-Ro,26.66,2.84,0.892,12.13
+Casablanca,Tanger Med,280.0,12.56,Container,11.72,1.4,0.123,1.21
+Tanger Med,Dakar,1450.0,14.97,Ro-Ro,2.82,1.69,0.142,1.99
+Casablanca,Dakar,1300.0,15.53,Container,17.08,1.39,0.684,7.81
+Dakar,Tanger Med,1450.0,13.7,Tanker,20.85,2.04,0.956,10.46
+Tanger Med,Casablanca,280.0,20.96,Container,26.64,1.4,0.53,5.96
+Dakar,Tanger Med,1450.0,16.25,Ro-Ro,27.55,1.04,0.625,7.13
+Casablanca,Dakar,1300.0,15.69,Ro-Ro,33.89,1.63,0.799,10.78
+Tanger Med,Dakar,1450.0,13.47,Ro-Ro,23.21,2.5,0.797,10.75
+Tanger Med,Casablanca,280.0,14.78,Ro-Ro,15.82,3.99,0.182,6.17
+Casablanca,Dakar,1300.0,16.94,Tanker,0.0,2.05,0.602,6.75
+Dakar,Tanger Med,1450.0,16.19,Tanker,14.7,0.81,0.532,5.47
+Tanger Med,Casablanca,280.0,17.81,Container,8.73,2.3,0.693,8.06
+Tanger Med,Casablanca,280.0,14.03,Container,5.53,2.25,0.474,5.84
+Tanger Med,Dakar,1450.0,21.11,Container,8.01,2.99,0.779,10.13
+Dakar,Casablanca,1300.0,14.11,Container,24.82,2.01,0.117,3.35
+Dakar,Tanger Med,1450.0,19.33,Tanker,15.21,1.01,0.054,0.9
+Casablanca,Tanger Med,280.0,13.47,Container,24.53,2.18,0.012,2.18
+Casablanca,Tanger Med,280.0,16.7,Container,24.24,2.56,0.949,11.04
+Casablanca,Tanger Med,280.0,13.11,Tanker,20.39,2.87,0.604,8.58
+Tanger Med,Dakar,1450.0,15.96,Container,0.73,2.7,0.454,6.32
+Dakar,Casablanca,1300.0,14.27,Ro-Ro,12.0,2.38,0.092,2.33
+Casablanca,Tanger Med,280.0,14.12,Ro-Ro,13.88,1.42,0.184,2.14
+Tanger Med,Casablanca,280.0,15.13,Tanker,7.76,0.86,0.165,1.37
+Casablanca,Dakar,1300.0,14.7,Container,24.02,2.26,0.779,9.47
+Tanger Med,Dakar,1450.0,14.12,Container,23.09,3.55,0.188,5.48
+Tanger Med,Dakar,1450.0,14.69,Container,28.21,1.65,0.564,7.13
+Casablanca,Tanger Med,280.0,12.08,Tanker,15.63,1.4,0.398,4.68
+Tanger Med,Casablanca,280.0,19.26,Tanker,30.29,1.6,0.097,1.86
+Tanger Med,Dakar,1450.0,17.87,Container,25.24,1.02,0.852,9.47
+Casablanca,Tanger Med,280.0,18.82,Container,27.87,2.33,0.953,11.66
+Dakar,Tanger Med,1450.0,13.61,Ro-Ro,23.54,2.74,0.729,9.71
+Dakar,Casablanca,1300.0,19.85,Tanker,13.99,2.44,0.856,9.21
+Dakar,Casablanca,1300.0,14.09,Container,25.08,1.56,0.152,2.44
+Dakar,Casablanca,1300.0,20.05,Container,28.1,3.06,0.547,9.22
+Tanger Med,Casablanca,280.0,16.55,Container,15.3,2.12,0.068,1.92
+Dakar,Casablanca,1300.0,12.89,Tanker,23.92,3.04,0.258,5.35
+Casablanca,Tanger Med,280.0,21.72,Container,19.03,1.04,0.287,2.89
+Casablanca,Tanger Med,280.0,15.67,Tanker,29.07,0.17,0.374,4.84
+Casablanca,Tanger Med,280.0,21.77,Ro-Ro,9.35,3.12,0.7,9.49
+Dakar,Tanger Med,1450.0,20.53,Container,16.81,2.25,0.399,5.35
+Casablanca,Tanger Med,280.0,16.66,Tanker,21.51,0.73,0.465,4.35
+Tanger Med,Dakar,1450.0,13.08,Ro-Ro,25.79,1.6,0.433,5.45
+Casablanca,Dakar,1300.0,19.02,Container,19.69,1.16,0.038,0.42
+Tanger Med,Casablanca,280.0,18.4,Container,17.14,1.98,0.601,6.08
+Casablanca,Dakar,1300.0,14.13,Tanker,30.83,1.84,0.759,9.75
+Casablanca,Dakar,1300.0,18.36,Tanker,20.62,1.95,0.405,4.59
+Casablanca,Tanger Med,280.0,20.93,Ro-Ro,30.05,1.91,0.895,10.84
+Casablanca,Dakar,1300.0,13.65,Tanker,13.13,2.48,0.475,6.39
+Dakar,Casablanca,1300.0,21.13,Tanker,13.61,0.45,0.561,5.33
+Dakar,Tanger Med,1450.0,19.23,Container,14.06,1.59,0.664,7.02
+Dakar,Casablanca,1300.0,13.51,Container,6.34,1.36,0.864,9.05
+Tanger Med,Casablanca,280.0,17.21,Tanker,26.75,1.82,0.833,9.92
+Dakar,Tanger Med,1450.0,14.19,Container,24.21,2.63,0.546,7.8
+Tanger Med,Casablanca,280.0,15.48,Container,38.42,1.17,0.577,8.82
+Tanger Med,Casablanca,280.0,17.02,Tanker,19.32,2.64,0.649,7.76
+Casablanca,Dakar,1300.0,15.52,Tanker,21.98,1.06,0.974,9.77
+Casablanca,Dakar,1300.0,13.77,Tanker,33.68,0.97,0.382,5.55
+Dakar,Casablanca,1300.0,14.83,Ro-Ro,4.75,0.55,0.857,9.46
+Tanger Med,Dakar,1450.0,12.16,Ro-Ro,17.58,2.14,0.75,8.8
+Dakar,Tanger Med,1450.0,16.44,Ro-Ro,16.2,1.7,0.29,3.09
+Casablanca,Dakar,1300.0,13.96,Container,20.72,1.4,0.968,10.12
+Casablanca,Dakar,1300.0,19.04,Ro-Ro,17.95,1.7,0.375,4.08
+Dakar,Casablanca,1300.0,20.38,Tanker,24.45,2.03,0.242,3.35
+Casablanca,Tanger Med,280.0,12.26,Container,21.86,0.32,0.519,5.86
+Tanger Med,Casablanca,280.0,17.56,Container,11.02,0.94,0.393,4.27
+Tanger Med,Casablanca,280.0,21.39,Container,8.03,2.62,0.403,5.51
+Tanger Med,Dakar,1450.0,20.01,Ro-Ro,22.28,0.67,0.784,8.1
+Dakar,Casablanca,1300.0,13.59,Ro-Ro,16.44,2.12,0.026,2.08
+Tanger Med,Dakar,1450.0,19.08,Ro-Ro,18.99,2.08,0.382,4.56
+Dakar,Tanger Med,1450.0,18.34,Tanker,18.89,1.29,0.653,6.57
+Tanger Med,Casablanca,280.0,18.59,Tanker,23.17,1.51,0.627,7.47
+Dakar,Tanger Med,1450.0,16.59,Container,14.86,1.58,0.282,3.17
+Casablanca,Dakar,1300.0,15.91,Container,15.83,1.63,0.074,1.09
+Dakar,Tanger Med,1450.0,18.87,Container,13.08,2.29,0.908,10.27
+Tanger Med,Dakar,1450.0,17.67,Ro-Ro,13.3,1.64,0.976,9.93
+Casablanca,Dakar,1300.0,18.0,Ro-Ro,27.71,1.83,0.255,4.28
+Dakar,Tanger Med,1450.0,17.12,Ro-Ro,25.55,2.73,0.115,4.18
+Tanger Med,Dakar,1450.0,13.39,Tanker,28.62,2.41,0.127,3.91
+Tanger Med,Casablanca,280.0,17.51,Ro-Ro,23.27,1.44,0.496,5.95
+Dakar,Casablanca,1300.0,14.5,Container,22.98,3.27,0.717,10.44
+Dakar,Casablanca,1300.0,19.94,Container,17.12,2.69,0.883,10.38
+Casablanca,Dakar,1300.0,18.23,Tanker,11.38,1.27,0.567,5.32
+Tanger Med,Casablanca,280.0,20.89,Container,26.06,2.39,0.41,6.0
+Dakar,Casablanca,1300.0,12.3,Tanker,21.01,2.44,0.791,9.72
+Dakar,Casablanca,1300.0,13.45,Tanker,20.42,1.76,0.688,7.7
+Dakar,Casablanca,1300.0,16.65,Container,22.8,0.16,0.562,5.71
+Dakar,Tanger Med,1450.0,17.61,Container,25.15,1.39,0.807,7.89
+Dakar,Tanger Med,1450.0,20.93,Ro-Ro,6.15,2.43,0.318,4.38
+Casablanca,Dakar,1300.0,21.9,Container,22.79,1.44,0.171,2.13
+Casablanca,Dakar,1300.0,17.76,Container,15.49,2.92,0.856,11.34
+Casablanca,Tanger Med,280.0,12.37,Tanker,16.67,0.84,0.337,3.73
+Tanger Med,Dakar,1450.0,12.95,Tanker,22.15,0.59,0.275,3.42
+Dakar,Casablanca,1300.0,18.12,Tanker,9.91,0.83,0.455,4.89
+Dakar,Tanger Med,1450.0,21.38,Tanker,22.55,2.14,0.825,10.17
+Dakar,Casablanca,1300.0,13.7,Container,37.45,2.42,0.369,8.12
+Dakar,Tanger Med,1450.0,20.68,Ro-Ro,17.15,3.2,0.111,3.62
+Casablanca,Dakar,1300.0,18.99,Tanker,16.97,2.74,0.12,2.73
+Casablanca,Tanger Med,280.0,20.88,Ro-Ro,26.07,1.62,0.447,5.67
+Dakar,Casablanca,1300.0,16.9,Ro-Ro,24.81,1.54,0.483,6.14
+Tanger Med,Casablanca,280.0,19.11,Tanker,8.83,3.01,0.242,4.12
+Dakar,Tanger Med,1450.0,21.72,Container,5.43,1.92,0.216,2.77
+Casablanca,Tanger Med,280.0,13.05,Tanker,20.75,2.83,0.528,8.0
+Casablanca,Dakar,1300.0,13.54,Ro-Ro,7.5,0.1,0.219,2.52
+Casablanca,Dakar,1300.0,20.68,Tanker,4.13,1.68,0.188,2.1
+Casablanca,Tanger Med,280.0,16.61,Container,22.72,2.1,0.017,1.55
+Casablanca,Tanger Med,280.0,12.29,Tanker,13.38,1.05,0.266,3.25
+Casablanca,Tanger Med,280.0,15.97,Container,16.51,1.15,0.441,4.71
+Casablanca,Tanger Med,280.0,18.49,Container,17.05,0.97,0.294,2.56
+Dakar,Casablanca,1300.0,16.34,Ro-Ro,24.17,1.32,0.959,9.77
+Tanger Med,Dakar,1450.0,20.95,Container,12.74,1.53,0.532,5.25
+Dakar,Casablanca,1300.0,15.93,Tanker,34.35,2.08,0.692,10.26
+Casablanca,Tanger Med,280.0,19.86,Container,14.2,2.34,0.596,7.12
+Dakar,Casablanca,1300.0,15.05,Ro-Ro,14.46,2.29,0.315,4.35
+Tanger Med,Dakar,1450.0,15.32,Container,0.0,2.37,0.666,8.03
+Casablanca,Tanger Med,280.0,18.79,Container,18.72,2.45,0.97,10.66
+Dakar,Tanger Med,1450.0,20.73,Tanker,15.6,1.84,0.017,0.52
+Tanger Med,Dakar,1450.0,19.75,Container,12.0,2.97,0.336,5.79
+Casablanca,Dakar,1300.0,14.57,Ro-Ro,10.41,1.86,0.014,0.59
+Dakar,Casablanca,1300.0,14.7,Container,28.06,0.67,0.148,2.65
+Casablanca,Tanger Med,280.0,21.94,Ro-Ro,16.75,1.96,0.578,6.3
+Tanger Med,Dakar,1450.0,21.21,Container,10.0,1.52,0.274,2.88
+Dakar,Casablanca,1300.0,13.75,Ro-Ro,24.26,1.4,0.331,3.45
+Casablanca,Dakar,1300.0,12.41,Container,7.75,1.07,0.612,6.53
+Casablanca,Dakar,1300.0,21.68,Ro-Ro,19.74,1.16,0.969,9.16
+Casablanca,Tanger Med,280.0,21.67,Ro-Ro,18.08,0.96,0.304,2.68
+Casablanca,Tanger Med,280.0,12.16,Tanker,24.31,1.97,0.593,7.85
+Casablanca,Dakar,1300.0,20.34,Ro-Ro,20.24,2.21,0.879,9.87
+Dakar,Tanger Med,1450.0,19.13,Container,26.12,2.82,0.432,7.16
+Tanger Med,Casablanca,280.0,14.49,Tanker,14.74,1.46,0.399,3.96
+Tanger Med,Casablanca,280.0,17.97,Tanker,21.97,2.56,0.876,10.55
+Tanger Med,Casablanca,280.0,16.16,Container,13.87,2.01,0.297,4.11
+Dakar,Casablanca,1300.0,13.83,Ro-Ro,21.06,0.32,0.096,0.89
+Dakar,Casablanca,1300.0,15.54,Tanker,15.95,0.1,0.461,4.99
+Dakar,Tanger Med,1450.0,12.88,Tanker,29.06,3.15,0.787,11.38
+Dakar,Casablanca,1300.0,19.55,Container,14.26,1.17,0.006,0.28
+Dakar,Casablanca,1300.0,12.85,Container,15.04,4.12,0.107,4.61
+Dakar,Casablanca,1300.0,15.31,Ro-Ro,9.7,3.02,0.674,9.3
+Dakar,Tanger Med,1450.0,14.05,Ro-Ro,26.11,2.83,0.495,7.95
+Tanger Med,Casablanca,280.0,15.11,Ro-Ro,29.84,1.89,0.485,6.81
+Dakar,Tanger Med,1450.0,12.67,Container,27.43,3.15,0.52,8.83
+Tanger Med,Casablanca,280.0,12.56,Tanker,21.74,2.39,0.983,11.97
+Tanger Med,Casablanca,280.0,18.81,Ro-Ro,25.03,0.94,0.432,4.78
+Dakar,Tanger Med,1450.0,17.12,Container,14.14,1.63,0.48,4.83
+Casablanca,Tanger Med,280.0,16.93,Ro-Ro,14.06,1.11,0.698,7.35
+Casablanca,Tanger Med,280.0,14.83,Container,23.19,2.38,0.581,7.92
+Tanger Med,Casablanca,280.0,21.08,Container,15.32,2.15,0.882,9.68
+Tanger Med,Casablanca,280.0,20.56,Ro-Ro,18.28,1.06,0.706,7.05
+Casablanca,Tanger Med,280.0,18.56,Container,10.38,2.82,0.339,5.1
+Casablanca,Dakar,1300.0,12.68,Tanker,4.27,2.29,0.963,10.82
+Dakar,Tanger Med,1450.0,19.09,Ro-Ro,6.28,1.75,0.259,2.79
+Dakar,Casablanca,1300.0,18.17,Ro-Ro,7.9,1.6,0.852,8.72
+Tanger Med,Dakar,1450.0,18.65,Container,5.93,1.8,0.324,3.73
+Dakar,Tanger Med,1450.0,21.0,Container,31.66,2.58,0.756,11.13
+Casablanca,Tanger Med,280.0,18.12,Container,29.66,2.82,0.073,3.78
+Tanger Med,Dakar,1450.0,13.08,Tanker,7.11,1.39,0.637,6.82
+Dakar,Tanger Med,1450.0,14.52,Container,11.93,2.05,0.201,3.4
+Tanger Med,Dakar,1450.0,12.24,Ro-Ro,30.49,2.15,0.033,2.92
+Tanger Med,Dakar,1450.0,19.74,Tanker,3.46,1.13,0.341,3.05
+Dakar,Casablanca,1300.0,20.32,Container,0.0,0.98,0.352,3.35
+Dakar,Tanger Med,1450.0,16.39,Container,6.52,0.65,0.569,6.11
+Tanger Med,Dakar,1450.0,14.31,Tanker,24.92,1.22,0.224,2.94
+Casablanca,Dakar,1300.0,19.03,Tanker,32.75,2.47,0.968,12.98
+Dakar,Casablanca,1300.0,18.19,Tanker,22.74,0.18,0.583,5.95
+Casablanca,Tanger Med,280.0,15.38,Container,17.51,2.52,0.765,9.57
+Dakar,Casablanca,1300.0,21.12,Ro-Ro,25.73,2.66,0.806,10.53
+Dakar,Tanger Med,1450.0,21.81,Tanker,28.27,1.47,0.612,7.5
+Tanger Med,Casablanca,280.0,12.42,Ro-Ro,22.91,2.73,0.65,9.11
+Casablanca,Dakar,1300.0,19.82,Tanker,22.1,1.4,0.931,10.16
+Tanger Med,Casablanca,280.0,18.84,Ro-Ro,20.3,2.71,0.387,5.65
+Casablanca,Tanger Med,280.0,19.01,Tanker,14.23,1.68,0.118,0.87
+Casablanca,Tanger Med,280.0,16.37,Tanker,6.5,2.34,0.589,7.29
+Tanger Med,Casablanca,280.0,19.53,Ro-Ro,21.52,0.87,0.046,0.87
+Tanger Med,Dakar,1450.0,12.57,Container,2.59,1.2,0.314,3.68
+Dakar,Tanger Med,1450.0,13.3,Tanker,8.62,2.5,0.657,9.08
+Tanger Med,Casablanca,280.0,19.35,Ro-Ro,26.72,0.69,0.22,3.61
+Dakar,Casablanca,1300.0,19.8,Tanker,14.91,2.92,0.527,7.2
+Dakar,Tanger Med,1450.0,15.47,Container,30.3,0.14,0.486,6.75
+Tanger Med,Dakar,1450.0,20.41,Container,11.24,1.71,0.553,6.23
+Tanger Med,Dakar,1450.0,18.98,Container,26.96,1.28,0.114,1.66
+Casablanca,Tanger Med,280.0,14.78,Tanker,6.81,2.8,0.084,2.83
+Casablanca,Tanger Med,280.0,15.85,Tanker,28.79,2.32,0.184,4.28
+Casablanca,Tanger Med,280.0,15.05,Ro-Ro,10.85,1.61,0.026,0.08
+Casablanca,Tanger Med,280.0,15.41,Container,7.32,2.21,0.428,5.15
+Dakar,Tanger Med,1450.0,17.53,Container,35.75,1.25,0.287,5.23
+Casablanca,Dakar,1300.0,21.6,Container,17.43,0.1,0.238,2.6
+Tanger Med,Casablanca,280.0,21.51,Ro-Ro,23.21,2.11,0.543,6.49
+Dakar,Casablanca,1300.0,14.69,Tanker,24.83,1.8,0.772,9.49
+Tanger Med,Dakar,1450.0,17.68,Tanker,15.29,2.37,0.179,2.67
+Casablanca,Tanger Med,280.0,16.8,Tanker,20.0,2.11,0.059,1.34
+Tanger Med,Casablanca,280.0,17.51,Ro-Ro,26.25,1.55,0.258,3.5
+Casablanca,Tanger Med,280.0,18.3,Container,11.96,2.47,0.05,2.25
+Tanger Med,Dakar,1450.0,18.84,Container,24.74,0.99,0.042,0.96
+Dakar,Casablanca,1300.0,12.16,Tanker,15.23,2.67,0.54,6.94
+Tanger Med,Dakar,1450.0,13.09,Tanker,14.08,1.78,0.077,1.68
+Dakar,Casablanca,1300.0,18.42,Container,27.97,2.12,0.327,4.96
+Casablanca,Dakar,1300.0,20.97,Tanker,4.51,3.15,0.294,5.58
+Casablanca,Tanger Med,280.0,12.26,Ro-Ro,19.49,0.67,0.511,5.17
+Dakar,Casablanca,1300.0,15.79,Container,7.84,1.22,0.15,1.72
+Tanger Med,Dakar,1450.0,17.03,Ro-Ro,6.46,0.9,0.418,4.06
+Dakar,Tanger Med,1450.0,19.98,Ro-Ro,8.82,1.07,0.52,5.11
+Dakar,Casablanca,1300.0,15.29,Container,22.81,2.47,0.231,3.3
+Casablanca,Tanger Med,280.0,14.41,Ro-Ro,16.22,0.16,0.362,3.66
+Casablanca,Dakar,1300.0,14.3,Ro-Ro,25.61,1.93,0.828,9.6
+Tanger Med,Dakar,1450.0,18.74,Tanker,12.5,0.86,0.796,7.86
+Casablanca,Dakar,1300.0,21.83,Ro-Ro,21.36,0.79,0.773,7.67
+Tanger Med,Casablanca,280.0,13.67,Container,6.12,2.47,0.711,8.66
+Tanger Med,Casablanca,280.0,18.9,Container,18.69,2.23,0.867,9.68
+Casablanca,Dakar,1300.0,13.27,Tanker,16.05,1.24,0.293,2.97
+Casablanca,Tanger Med,280.0,12.45,Ro-Ro,30.76,1.75,0.449,6.25
+Casablanca,Dakar,1300.0,20.35,Ro-Ro,15.77,2.68,0.135,3.24
+Dakar,Tanger Med,1450.0,20.96,Container,30.46,1.16,0.649,7.56
+Casablanca,Dakar,1300.0,13.77,Tanker,16.89,1.16,0.773,8.11
+Tanger Med,Casablanca,280.0,15.23,Tanker,27.27,1.59,0.143,2.85
+Dakar,Tanger Med,1450.0,17.19,Tanker,8.15,1.3,0.099,1.02
+Casablanca,Dakar,1300.0,14.24,Tanker,21.92,2.72,0.259,5.55
+Dakar,Tanger Med,1450.0,18.66,Container,21.45,2.22,0.839,9.57
+Tanger Med,Dakar,1450.0,16.88,Container,16.12,2.14,0.282,3.5
+Dakar,Casablanca,1300.0,16.45,Ro-Ro,24.18,2.43,0.918,10.94
+Tanger Med,Casablanca,280.0,16.93,Tanker,0.46,2.17,0.278,3.9
+Dakar,Tanger Med,1450.0,20.04,Tanker,17.8,1.23,0.074,0.91
+Casablanca,Tanger Med,280.0,18.88,Ro-Ro,24.02,1.97,0.1,2.08
+Dakar,Casablanca,1300.0,20.41,Container,9.31,0.41,0.036,0.33
+Tanger Med,Casablanca,280.0,18.73,Container,17.24,1.76,0.814,8.7
+Dakar,Casablanca,1300.0,13.32,Tanker,15.72,1.54,0.516,5.55
+Casablanca,Tanger Med,280.0,17.58,Tanker,12.52,1.93,0.418,5.03
+Casablanca,Dakar,1300.0,17.84,Ro-Ro,12.03,1.1,0.657,6.71
+Tanger Med,Casablanca,280.0,16.85,Ro-Ro,24.12,2.03,0.357,4.56
+Casablanca,Dakar,1300.0,14.19,Container,34.59,1.41,0.764,9.36
+Tanger Med,Casablanca,280.0,13.76,Container,22.22,2.93,0.348,5.95
+Casablanca,Tanger Med,280.0,20.4,Tanker,25.12,0.98,0.687,7.76
+Tanger Med,Casablanca,280.0,17.62,Container,19.14,1.27,0.411,4.61
+Casablanca,Dakar,1300.0,14.61,Tanker,26.68,2.11,0.219,4.05
+Casablanca,Dakar,1300.0,17.73,Container,16.15,2.07,0.625,7.28
+Dakar,Casablanca,1300.0,18.05,Container,30.7,1.96,0.802,10.41
+Casablanca,Tanger Med,280.0,12.49,Ro-Ro,24.71,2.04,0.985,12.03
+Dakar,Casablanca,1300.0,14.29,Ro-Ro,23.57,0.13,0.332,4.17
+Tanger Med,Dakar,1450.0,19.55,Container,30.7,0.87,0.791,9.13
+Tanger Med,Dakar,1450.0,15.01,Tanker,19.72,3.17,0.247,5.02
+Casablanca,Dakar,1300.0,20.18,Container,22.07,2.94,0.077,2.55
+Dakar,Casablanca,1300.0,12.15,Container,23.27,0.85,0.152,2.33
+Tanger Med,Casablanca,280.0,16.25,Tanker,3.87,1.77,0.459,4.81
+Tanger Med,Casablanca,280.0,17.76,Ro-Ro,11.95,2.39,0.222,3.25
+Casablanca,Tanger Med,280.0,12.17,Tanker,21.59,1.0,0.373,4.39
+Dakar,Tanger Med,1450.0,14.24,Tanker,25.95,1.68,0.232,3.28
+Dakar,Casablanca,1300.0,13.44,Tanker,25.51,1.57,0.561,6.63
+Tanger Med,Casablanca,280.0,14.5,Ro-Ro,24.99,2.66,0.474,7.17
+Tanger Med,Dakar,1450.0,14.52,Tanker,7.8,1.53,0.151,2.12
+Casablanca,Dakar,1300.0,14.68,Container,20.61,2.79,0.489,6.15
+Tanger Med,Casablanca,280.0,19.09,Tanker,18.02,0.22,0.993,9.87
+Tanger Med,Dakar,1450.0,18.99,Tanker,8.45,2.75,0.162,3.37
+Casablanca,Tanger Med,280.0,20.86,Container,13.18,0.68,0.525,5.26
+Tanger Med,Casablanca,280.0,12.09,Tanker,37.54,3.58,0.72,12.89
+Casablanca,Dakar,1300.0,18.5,Ro-Ro,13.65,2.41,0.204,3.64
+Dakar,Casablanca,1300.0,18.05,Ro-Ro,12.58,1.9,0.33,3.84
+Tanger Med,Dakar,1450.0,19.15,Ro-Ro,0.0,1.11,0.179,1.84
+Casablanca,Tanger Med,280.0,15.12,Container,22.7,2.94,0.538,7.89
+Casablanca,Tanger Med,280.0,15.5,Container,20.48,1.27,0.629,6.46
+Tanger Med,Casablanca,280.0,20.21,Tanker,25.16,1.02,0.306,3.43
+Casablanca,Tanger Med,280.0,17.93,Container,12.27,2.25,0.178,2.98
+Dakar,Tanger Med,1450.0,19.97,Container,6.37,1.09,0.33,3.36
+Casablanca,Dakar,1300.0,13.68,Container,7.39,2.3,0.091,1.35
+Dakar,Tanger Med,1450.0,13.65,Container,22.99,1.3,0.896,10.06
+Casablanca,Dakar,1300.0,16.72,Ro-Ro,21.09,1.36,0.241,3.2
+Casablanca,Dakar,1300.0,19.06,Tanker,8.64,3.01,0.317,5.7
+Tanger Med,Dakar,1450.0,20.34,Ro-Ro,23.15,1.43,0.56,5.33
+Casablanca,Dakar,1300.0,13.2,Ro-Ro,27.39,1.12,0.178,3.51
+Dakar,Casablanca,1300.0,16.24,Ro-Ro,6.27,0.59,0.921,8.87
+Tanger Med,Casablanca,280.0,13.79,Tanker,17.98,1.68,0.442,4.97
+Casablanca,Dakar,1300.0,21.11,Container,17.86,2.62,0.013,1.49
+Casablanca,Tanger Med,280.0,14.75,Ro-Ro,15.62,1.83,0.695,7.66
+Dakar,Tanger Med,1450.0,21.28,Ro-Ro,29.21,2.93,0.49,8.0
+Casablanca,Tanger Med,280.0,15.7,Container,8.41,0.98,0.706,7.55
+Tanger Med,Casablanca,280.0,12.56,Container,31.99,1.61,0.097,2.9
+Dakar,Casablanca,1300.0,18.55,Container,17.43,1.08,0.672,7.32
+Tanger Med,Casablanca,280.0,12.14,Ro-Ro,7.93,1.38,0.668,6.84
+Tanger Med,Dakar,1450.0,20.25,Container,5.07,1.79,0.084,0.98
+Tanger Med,Casablanca,280.0,18.35,Container,20.24,2.84,0.311,4.32
+Dakar,Casablanca,1300.0,15.41,Container,6.77,1.29,0.566,5.7
+Tanger Med,Dakar,1450.0,12.86,Ro-Ro,18.92,1.34,0.02,1.06
+Tanger Med,Dakar,1450.0,18.38,Container,2.12,2.2,0.943,10.22
+Tanger Med,Dakar,1450.0,12.53,Tanker,29.3,1.66,0.14,2.97
+Casablanca,Dakar,1300.0,20.35,Container,17.24,2.33,0.979,10.93
+Tanger Med,Casablanca,280.0,17.79,Tanker,26.59,1.13,0.45,5.72
+Dakar,Tanger Med,1450.0,21.5,Container,14.0,1.56,0.569,6.15
+Dakar,Casablanca,1300.0,15.42,Container,17.67,2.79,0.743,9.36
+Casablanca,Tanger Med,280.0,19.73,Ro-Ro,17.54,2.7,0.031,2.37
+Tanger Med,Casablanca,280.0,16.67,Container,25.77,1.34,0.658,7.78
+Tanger Med,Casablanca,280.0,13.05,Ro-Ro,7.13,3.13,0.159,3.95
+Tanger Med,Dakar,1450.0,15.06,Tanker,19.11,1.3,0.022,0.5
+Dakar,Casablanca,1300.0,17.76,Ro-Ro,10.59,2.12,0.834,9.22
+Casablanca,Dakar,1300.0,16.01,Ro-Ro,25.73,3.58,0.234,6.3
+Dakar,Tanger Med,1450.0,16.26,Tanker,16.73,2.84,0.593,8.05
+Casablanca,Tanger Med,280.0,19.52,Ro-Ro,22.14,2.29,0.96,11.19
+Tanger Med,Casablanca,280.0,20.01,Container,13.35,1.92,0.001,1.03
+Casablanca,Dakar,1300.0,13.85,Container,31.25,2.34,0.724,9.81
+Tanger Med,Casablanca,280.0,16.77,Container,12.94,2.55,0.687,8.19
+Dakar,Casablanca,1300.0,19.06,Tanker,1.23,1.83,0.129,1.6
+Tanger Med,Casablanca,280.0,20.98,Tanker,23.5,0.63,0.425,4.56
+Casablanca,Tanger Med,280.0,20.86,Container,19.91,2.06,0.362,4.63
+Dakar,Tanger Med,1450.0,17.99,Ro-Ro,15.43,1.99,0.23,2.88
+Casablanca,Dakar,1300.0,15.4,Container,18.0,1.32,0.285,2.75
+Casablanca,Dakar,1300.0,14.61,Container,22.83,1.66,0.398,4.65
+Tanger Med,Casablanca,280.0,19.33,Ro-Ro,17.59,1.35,0.807,7.77
+Tanger Med,Casablanca,280.0,17.75,Container,11.43,2.39,0.486,6.47
+Tanger Med,Casablanca,280.0,14.59,Tanker,15.98,1.08,0.802,7.94
+Casablanca,Dakar,1300.0,19.12,Tanker,29.92,0.1,0.112,2.47
+Casablanca,Tanger Med,280.0,12.07,Container,25.58,2.99,0.258,5.63
+Dakar,Casablanca,1300.0,12.49,Tanker,17.19,2.2,0.49,5.83
+Dakar,Casablanca,1300.0,16.26,Tanker,30.44,1.18,0.024,1.1
+Casablanca,Tanger Med,280.0,15.57,Tanker,25.05,1.88,0.636,7.42
+Tanger Med,Casablanca,280.0,13.75,Container,13.74,1.39,0.145,1.75
+Casablanca,Dakar,1300.0,15.45,Tanker,7.3,2.09,0.919,10.89
+Dakar,Casablanca,1300.0,12.77,Container,7.43,1.49,0.977,10.33
+Dakar,Tanger Med,1450.0,17.13,Tanker,16.88,1.08,0.637,6.33
+Tanger Med,Casablanca,280.0,18.53,Ro-Ro,25.67,2.93,0.433,6.57
+Tanger Med,Dakar,1450.0,14.61,Ro-Ro,14.85,2.71,0.854,10.53
+Casablanca,Dakar,1300.0,19.61,Container,32.32,0.58,0.778,9.48
+Casablanca,Tanger Med,280.0,15.99,Ro-Ro,20.74,2.4,0.005,1.72
+Dakar,Tanger Med,1450.0,14.67,Tanker,31.46,0.1,0.318,4.26
+Tanger Med,Dakar,1450.0,19.09,Container,19.99,2.88,0.728,8.91
+Casablanca,Dakar,1300.0,15.89,Ro-Ro,12.36,1.92,0.341,4.14
+Casablanca,Dakar,1300.0,16.62,Container,17.74,1.25,0.698,6.97
+Tanger Med,Dakar,1450.0,16.87,Ro-Ro,12.56,2.13,0.748,8.44
+Dakar,Casablanca,1300.0,14.92,Tanker,13.22,2.9,0.03,2.36
+Casablanca,Dakar,1300.0,21.96,Tanker,14.59,3.93,0.556,9.1
+Casablanca,Tanger Med,280.0,21.21,Tanker,25.4,2.61,0.85,10.9
+Tanger Med,Casablanca,280.0,20.65,Container,21.21,2.04,0.979,9.69
+Dakar,Casablanca,1300.0,19.51,Tanker,8.58,2.33,0.319,4.24
+Dakar,Casablanca,1300.0,17.36,Ro-Ro,20.86,0.57,0.495,5.54
+Casablanca,Dakar,1300.0,13.57,Tanker,23.66,1.22,0.003,1.11
+Dakar,Tanger Med,1450.0,21.07,Ro-Ro,6.1,0.93,0.974,10.08
+Casablanca,Tanger Med,280.0,12.29,Ro-Ro,19.77,2.88,0.503,7.82
+Casablanca,Tanger Med,280.0,18.1,Tanker,23.04,2.36,0.684,8.83
+Casablanca,Tanger Med,280.0,18.01,Ro-Ro,19.97,1.03,0.511,5.38
+Casablanca,Dakar,1300.0,20.75,Ro-Ro,34.57,2.65,0.921,13.3
+Casablanca,Tanger Med,280.0,12.65,Tanker,28.31,2.0,0.459,6.56
+Tanger Med,Dakar,1450.0,17.0,Tanker,10.08,2.63,0.331,5.28
+Tanger Med,Dakar,1450.0,19.22,Tanker,30.03,2.36,0.682,8.87
+Casablanca,Dakar,1300.0,19.83,Container,23.38,3.4,0.537,8.24
+Dakar,Tanger Med,1450.0,16.81,Tanker,17.0,1.14,0.398,4.34
+Casablanca,Dakar,1300.0,21.27,Ro-Ro,5.7,1.21,0.787,7.6
+Tanger Med,Dakar,1450.0,19.58,Tanker,5.58,1.12,0.722,6.88
+Tanger Med,Dakar,1450.0,14.1,Tanker,26.7,2.74,0.074,3.88
+Dakar,Casablanca,1300.0,19.57,Container,11.29,2.82,0.331,4.9
+Casablanca,Tanger Med,280.0,13.48,Container,19.9,1.66,0.371,4.54
+Casablanca,Dakar,1300.0,21.45,Tanker,24.18,2.75,0.475,6.73
+Dakar,Tanger Med,1450.0,18.07,Container,20.47,2.19,0.228,3.09
+Tanger Med,Casablanca,280.0,17.84,Container,17.24,3.08,0.745,10.03
+Dakar,Tanger Med,1450.0,18.44,Tanker,17.8,0.99,0.523,5.02
+Casablanca,Dakar,1300.0,13.69,Ro-Ro,13.09,1.72,0.897,10.47
+Casablanca,Tanger Med,280.0,14.06,Tanker,19.73,2.44,0.729,9.31
+Tanger Med,Dakar,1450.0,16.99,Tanker,7.65,1.32,0.012,0.19
+Dakar,Tanger Med,1450.0,14.03,Ro-Ro,3.22,1.39,0.099,1.0
+Casablanca,Tanger Med,280.0,17.53,Tanker,5.16,1.52,0.873,8.91
+Dakar,Tanger Med,1450.0,14.56,Container,17.5,1.72,0.651,6.56
+Tanger Med,Dakar,1450.0,19.17,Ro-Ro,27.81,3.8,0.266,6.72
+Dakar,Tanger Med,1450.0,17.23,Container,30.99,2.33,0.586,8.5
+Dakar,Casablanca,1300.0,12.98,Tanker,19.91,1.62,0.79,8.83
+Casablanca,Tanger Med,280.0,13.97,Tanker,22.04,1.26,0.487,5.37
+Dakar,Tanger Med,1450.0,16.3,Ro-Ro,28.56,1.08,0.443,5.3
+Dakar,Casablanca,1300.0,14.52,Container,9.67,1.27,0.631,6.74
+Casablanca,Dakar,1300.0,14.84,Ro-Ro,14.17,1.3,0.532,5.29
+Dakar,Casablanca,1300.0,16.4,Ro-Ro,28.12,3.71,0.488,8.96
+Casablanca,Dakar,1300.0,13.63,Tanker,25.8,2.14,0.305,5.33
+Dakar,Tanger Med,1450.0,19.79,Container,14.08,1.84,0.502,5.25
+Casablanca,Dakar,1300.0,18.85,Container,22.94,1.56,0.672,7.05
+Casablanca,Tanger Med,280.0,18.1,Container,22.67,2.9,0.981,12.82
+Dakar,Casablanca,1300.0,14.69,Ro-Ro,26.25,1.43,0.856,9.51
+Casablanca,Dakar,1300.0,15.15,Ro-Ro,22.23,1.43,0.763,8.55
+Tanger Med,Casablanca,280.0,21.69,Container,9.23,2.95,0.975,11.79
+Dakar,Tanger Med,1450.0,18.62,Container,16.42,1.74,0.024,1.24
+Casablanca,Dakar,1300.0,17.58,Tanker,17.01,0.37,0.618,5.95
+Tanger Med,Dakar,1450.0,15.25,Container,20.35,0.53,0.47,5.03
+Tanger Med,Casablanca,280.0,21.6,Ro-Ro,16.36,1.22,0.987,9.77
+Tanger Med,Casablanca,280.0,17.38,Tanker,16.56,1.19,0.472,4.88
+Dakar,Tanger Med,1450.0,21.77,Tanker,16.36,0.32,0.874,8.35
+Dakar,Tanger Med,1450.0,14.45,Tanker,12.41,0.58,0.261,2.63
+Dakar,Casablanca,1300.0,12.22,Ro-Ro,18.42,1.5,0.786,8.25
+Casablanca,Dakar,1300.0,20.85,Ro-Ro,11.26,2.16,0.461,5.89
+Casablanca,Tanger Med,280.0,21.71,Ro-Ro,17.38,2.89,0.933,11.6
+Casablanca,Dakar,1300.0,19.98,Tanker,26.85,1.94,0.99,11.23
+Casablanca,Tanger Med,280.0,16.37,Ro-Ro,27.28,1.99,0.798,9.77
+Dakar,Casablanca,1300.0,12.67,Ro-Ro,8.98,2.11,0.558,6.93
+Tanger Med,Dakar,1450.0,20.46,Ro-Ro,33.41,2.75,0.61,10.04
+Dakar,Casablanca,1300.0,16.66,Tanker,17.41,3.78,0.152,4.1
+Casablanca,Tanger Med,280.0,18.48,Container,12.76,2.63,0.693,8.67
+Tanger Med,Casablanca,280.0,14.94,Ro-Ro,10.3,1.23,0.009,0.09
+Casablanca,Dakar,1300.0,14.59,Container,20.03,2.98,0.327,5.12
+Dakar,Casablanca,1300.0,20.67,Ro-Ro,21.11,2.59,0.206,4.21
+Tanger Med,Dakar,1450.0,17.33,Container,20.13,1.72,0.127,1.57
+Casablanca,Tanger Med,280.0,14.09,Ro-Ro,20.47,1.53,0.271,3.47
+Tanger Med,Casablanca,280.0,13.37,Container,24.93,1.29,0.834,9.03
+Dakar,Tanger Med,1450.0,12.49,Tanker,24.12,1.31,0.771,8.73
+Dakar,Tanger Med,1450.0,21.69,Container,7.5,1.76,0.516,5.65
+Casablanca,Dakar,1300.0,21.95,Ro-Ro,22.69,1.33,0.091,1.36
+Dakar,Casablanca,1300.0,14.55,Tanker,24.74,2.37,0.007,2.25
+Tanger Med,Casablanca,280.0,21.46,Tanker,10.36,2.24,0.848,9.2
+Casablanca,Tanger Med,280.0,12.84,Ro-Ro,13.07,1.18,0.471,5.39
+Dakar,Casablanca,1300.0,13.41,Container,16.07,1.81,0.128,2.53
+Tanger Med,Dakar,1450.0,16.7,Ro-Ro,28.45,2.06,0.21,3.98
+Dakar,Casablanca,1300.0,16.19,Container,11.35,2.24,0.151,3.07
+Dakar,Tanger Med,1450.0,20.79,Tanker,21.68,2.1,0.498,5.85
+Casablanca,Dakar,1300.0,19.83,Container,28.52,0.98,0.034,2.0
+Tanger Med,Casablanca,280.0,17.39,Container,19.01,0.52,0.17,2.01
+Tanger Med,Dakar,1450.0,21.88,Tanker,22.36,2.49,0.983,11.76
+Dakar,Casablanca,1300.0,20.57,Container,18.11,1.77,0.476,5.36
+Casablanca,Dakar,1300.0,18.68,Ro-Ro,14.36,2.57,0.831,10.04
+Dakar,Tanger Med,1450.0,14.19,Container,31.1,3.19,0.226,6.4
+Casablanca,Dakar,1300.0,13.05,Ro-Ro,19.76,1.88,0.659,7.74
+Casablanca,Dakar,1300.0,17.91,Ro-Ro,0.0,1.55,0.267,3.0
+Casablanca,Tanger Med,280.0,19.36,Ro-Ro,13.79,2.59,0.8,9.06
+Dakar,Tanger Med,1450.0,21.8,Container,29.31,1.9,0.835,10.05
+Tanger Med,Casablanca,280.0,20.58,Tanker,26.02,2.42,0.971,12.37
+Casablanca,Dakar,1300.0,16.53,Container,17.31,2.66,0.745,8.96
+Casablanca,Dakar,1300.0,14.55,Container,10.03,2.12,0.549,6.26
+Dakar,Tanger Med,1450.0,20.56,Ro-Ro,18.52,1.18,0.782,7.75
+Dakar,Tanger Med,1450.0,14.27,Container,18.81,1.43,0.55,5.84
+Casablanca,Tanger Med,280.0,15.07,Tanker,0.0,2.7,0.083,3.02
+Casablanca,Tanger Med,280.0,20.4,Container,10.96,1.83,0.733,7.86
+Casablanca,Tanger Med,280.0,20.6,Ro-Ro,3.82,1.57,0.363,3.83
+Dakar,Tanger Med,1450.0,13.59,Tanker,37.25,1.32,0.859,10.56
+Tanger Med,Dakar,1450.0,21.42,Ro-Ro,5.79,0.79,0.278,3.61
+Casablanca,Dakar,1300.0,21.72,Ro-Ro,13.04,2.51,0.136,2.53
+Casablanca,Tanger Med,280.0,14.51,Container,11.51,1.56,0.923,8.92
+Tanger Med,Casablanca,280.0,13.44,Container,4.79,2.4,0.807,9.16
+Tanger Med,Casablanca,280.0,18.46,Container,13.94,2.13,0.834,10.04
+Casablanca,Tanger Med,280.0,13.23,Tanker,26.82,1.68,0.152,2.13
+Casablanca,Tanger Med,280.0,14.75,Ro-Ro,12.67,2.81,0.521,6.71
+Dakar,Casablanca,1300.0,18.6,Container,15.91,1.68,0.743,7.85
+Casablanca,Tanger Med,280.0,20.8,Container,18.34,0.52,0.875,8.85
+Casablanca,Tanger Med,280.0,16.67,Ro-Ro,17.28,0.39,0.691,6.65
+Casablanca,Dakar,1300.0,17.23,Container,29.02,2.49,0.96,12.3
+Dakar,Casablanca,1300.0,21.63,Ro-Ro,13.54,0.79,0.865,8.89
+Casablanca,Dakar,1300.0,18.4,Tanker,12.36,2.84,0.251,4.35
+Dakar,Casablanca,1300.0,17.86,Container,19.01,1.95,0.266,3.67
+Dakar,Casablanca,1300.0,18.07,Ro-Ro,7.99,1.36,0.87,8.65
+Tanger Med,Dakar,1450.0,12.95,Ro-Ro,15.96,2.38,0.58,7.38
+Dakar,Casablanca,1300.0,19.18,Tanker,29.19,2.09,0.44,5.65
+Tanger Med,Casablanca,280.0,19.44,Ro-Ro,21.9,0.21,0.216,2.71
+Tanger Med,Dakar,1450.0,21.46,Ro-Ro,32.65,2.85,0.802,11.34
+Casablanca,Dakar,1300.0,15.44,Ro-Ro,2.57,2.4,0.446,5.88
+Tanger Med,Casablanca,280.0,18.99,Tanker,8.94,0.77,0.161,0.96
+Dakar,Casablanca,1300.0,16.01,Ro-Ro,12.27,0.95,0.845,9.13
+Tanger Med,Casablanca,280.0,18.16,Tanker,17.03,0.28,0.228,2.36
+Dakar,Tanger Med,1450.0,16.06,Ro-Ro,14.75,0.98,0.757,7.38
+Tanger Med,Casablanca,280.0,16.85,Ro-Ro,13.54,2.53,0.361,5.26
+Tanger Med,Dakar,1450.0,17.82,Container,22.09,2.84,0.56,7.45
+Dakar,Tanger Med,1450.0,18.18,Tanker,21.15,1.96,0.712,8.35
+Casablanca,Tanger Med,280.0,15.4,Ro-Ro,11.97,1.54,0.385,4.26
+Dakar,Casablanca,1300.0,17.7,Ro-Ro,44.92,3.33,0.443,10.43
+Dakar,Casablanca,1300.0,16.94,Container,20.55,2.94,0.245,3.75
+Tanger Med,Casablanca,280.0,20.12,Ro-Ro,22.1,2.33,0.965,11.32
+Casablanca,Dakar,1300.0,17.51,Ro-Ro,10.83,1.05,0.848,8.37
+Dakar,Casablanca,1300.0,17.75,Ro-Ro,24.47,1.34,0.261,3.26
+Casablanca,Dakar,1300.0,15.65,Tanker,10.72,2.32,0.54,6.62
+Tanger Med,Dakar,1450.0,20.6,Tanker,24.0,1.75,0.538,6.89
+Dakar,Casablanca,1300.0,15.13,Ro-Ro,34.3,2.18,0.72,9.65
+Dakar,Tanger Med,1450.0,14.69,Tanker,22.6,1.04,0.438,4.85
+Tanger Med,Dakar,1450.0,16.48,Ro-Ro,16.42,0.8,0.477,4.29
+Dakar,Tanger Med,1450.0,18.82,Container,29.68,2.31,0.57,8.53
+Dakar,Casablanca,1300.0,19.04,Tanker,13.81,3.99,0.215,5.28
+Casablanca,Dakar,1300.0,18.97,Ro-Ro,16.04,2.35,0.798,8.81
+Dakar,Casablanca,1300.0,21.71,Container,17.59,3.07,0.587,8.26
+Tanger Med,Dakar,1450.0,16.14,Ro-Ro,20.79,2.25,0.98,11.25
+Tanger Med,Dakar,1450.0,21.29,Ro-Ro,0.0,1.7,0.094,0.91
+Casablanca,Dakar,1300.0,15.81,Tanker,2.69,2.05,0.183,2.69
+Casablanca,Dakar,1300.0,12.91,Tanker,22.63,1.76,0.351,4.83
+Dakar,Tanger Med,1450.0,16.52,Tanker,23.13,2.14,0.879,10.59
+Dakar,Casablanca,1300.0,13.69,Container,21.81,2.76,0.005,2.28
+Casablanca,Dakar,1300.0,20.0,Container,10.94,1.48,0.069,0.92
+Casablanca,Tanger Med,280.0,14.18,Ro-Ro,28.05,0.89,0.913,10.99
+Dakar,Casablanca,1300.0,13.77,Ro-Ro,3.59,2.36,0.772,8.62
+Casablanca,Tanger Med,280.0,12.39,Ro-Ro,17.32,0.1,0.941,9.65
+Casablanca,Dakar,1300.0,15.49,Container,22.1,2.68,0.9,10.63
+Dakar,Casablanca,1300.0,21.29,Tanker,18.16,1.04,0.448,4.38
+Tanger Med,Dakar,1450.0,14.46,Tanker,30.82,3.38,0.491,9.15
+Tanger Med,Casablanca,280.0,19.08,Ro-Ro,15.76,1.99,0.52,5.75
+Dakar,Casablanca,1300.0,17.63,Ro-Ro,15.13,0.87,0.757,7.42
+Tanger Med,Casablanca,280.0,14.93,Container,12.89,1.23,0.377,3.76
+Casablanca,Tanger Med,280.0,13.04,Tanker,7.83,1.39,0.306,4.06
+Dakar,Tanger Med,1450.0,20.31,Ro-Ro,17.33,1.93,0.892,9.66
+Dakar,Tanger Med,1450.0,15.14,Ro-Ro,19.82,1.86,0.967,10.16
+Dakar,Tanger Med,1450.0,20.74,Ro-Ro,22.93,1.73,0.178,2.03
+Casablanca,Tanger Med,280.0,12.99,Container,34.06,1.28,0.712,9.42
+Tanger Med,Dakar,1450.0,21.22,Container,20.39,2.13,0.924,10.68
+Tanger Med,Dakar,1450.0,20.14,Ro-Ro,29.28,0.1,0.987,11.14
+Casablanca,Tanger Med,280.0,13.42,Container,11.16,1.83,0.882,10.17
+Casablanca,Dakar,1300.0,21.4,Container,7.89,0.35,0.409,4.74
+Casablanca,Dakar,1300.0,20.17,Container,18.96,0.72,0.627,6.31
+Casablanca,Tanger Med,280.0,19.67,Ro-Ro,26.44,2.69,0.071,3.3
+Casablanca,Tanger Med,280.0,17.37,Container,21.1,2.45,0.955,11.56
+Dakar,Casablanca,1300.0,17.36,Tanker,15.75,2.81,0.108,3.44
+Tanger Med,Dakar,1450.0,20.46,Ro-Ro,28.15,2.09,0.036,2.57
+Casablanca,Tanger Med,280.0,14.29,Container,20.55,1.36,0.763,8.08
+Dakar,Casablanca,1300.0,19.38,Tanker,12.42,0.52,0.663,6.84
+Dakar,Tanger Med,1450.0,19.25,Container,19.3,1.84,0.153,2.17
+Tanger Med,Casablanca,280.0,14.01,Tanker,13.3,1.31,0.153,1.57
+Casablanca,Tanger Med,280.0,13.84,Container,22.02,2.9,0.439,7.02
+Tanger Med,Casablanca,280.0,13.61,Ro-Ro,15.81,1.13,0.111,1.37
+Tanger Med,Casablanca,280.0,17.34,Ro-Ro,14.41,1.47,0.933,9.25
+Tanger Med,Dakar,1450.0,15.81,Container,21.24,0.45,0.769,7.77
+Tanger Med,Dakar,1450.0,12.35,Ro-Ro,16.47,1.75,0.824,8.59
+Casablanca,Dakar,1300.0,18.16,Ro-Ro,19.54,0.54,0.683,7.01
+Dakar,Casablanca,1300.0,21.8,Tanker,12.03,1.11,0.899,8.3
+Tanger Med,Dakar,1450.0,18.37,Tanker,22.67,2.76,0.999,12.89
+Tanger Med,Casablanca,280.0,12.21,Ro-Ro,19.52,1.38,0.46,4.96
+Tanger Med,Casablanca,280.0,20.4,Container,8.31,0.65,0.421,4.88
+Casablanca,Dakar,1300.0,16.52,Ro-Ro,26.53,1.54,0.338,4.24
+Dakar,Tanger Med,1450.0,14.17,Container,14.31,1.99,0.874,9.95
+Dakar,Casablanca,1300.0,17.48,Tanker,18.72,0.98,0.644,6.53
+Tanger Med,Casablanca,280.0,21.05,Tanker,22.3,3.35,0.412,6.79
+Tanger Med,Dakar,1450.0,17.52,Tanker,22.36,2.46,0.518,7.01
+Dakar,Tanger Med,1450.0,17.67,Tanker,25.84,2.88,0.681,10.36
+Tanger Med,Casablanca,280.0,19.82,Ro-Ro,20.65,2.58,0.469,6.41
+Casablanca,Dakar,1300.0,21.33,Ro-Ro,14.88,0.81,0.876,8.39
+Dakar,Tanger Med,1450.0,12.86,Container,33.91,1.89,0.053,3.34
+Casablanca,Tanger Med,280.0,13.51,Ro-Ro,12.46,2.15,0.363,5.55
+Casablanca,Dakar,1300.0,15.39,Tanker,21.08,2.41,0.802,10.02
+Tanger Med,Casablanca,280.0,17.32,Container,31.91,1.45,0.552,6.86
+Casablanca,Dakar,1300.0,20.48,Ro-Ro,18.02,2.19,0.945,10.55
+Tanger Med,Dakar,1450.0,16.73,Tanker,16.05,0.45,0.586,6.05
+Casablanca,Dakar,1300.0,17.72,Ro-Ro,16.48,1.85,0.492,5.28
+Casablanca,Tanger Med,280.0,12.69,Tanker,11.53,2.25,0.394,5.64
+Tanger Med,Dakar,1450.0,13.97,Ro-Ro,13.58,1.3,0.793,8.33
+Casablanca,Tanger Med,280.0,20.91,Ro-Ro,10.71,1.38,0.851,8.62
+Tanger Med,Casablanca,280.0,21.04,Ro-Ro,24.93,1.9,0.167,2.5
+Casablanca,Dakar,1300.0,15.38,Tanker,7.98,1.43,0.657,7.91
+Dakar,Tanger Med,1450.0,17.51,Tanker,33.09,3.42,0.624,10.53
+Casablanca,Tanger Med,280.0,15.8,Tanker,16.43,2.96,0.697,9.31
+Casablanca,Dakar,1300.0,20.54,Ro-Ro,19.74,1.0,0.342,3.94
+Dakar,Tanger Med,1450.0,14.82,Tanker,13.52,2.56,0.672,8.65
+Dakar,Casablanca,1300.0,20.96,Ro-Ro,22.15,1.86,0.762,8.39
+Tanger Med,Dakar,1450.0,20.01,Ro-Ro,22.99,2.09,0.01,0.6
+Tanger Med,Casablanca,280.0,12.7,Ro-Ro,0.0,0.77,0.969,9.9
+Dakar,Tanger Med,1450.0,13.22,Ro-Ro,12.74,1.65,0.746,7.83
+Tanger Med,Dakar,1450.0,19.18,Container,25.15,2.26,0.686,8.68
+Casablanca,Dakar,1300.0,17.29,Ro-Ro,30.32,1.28,0.988,11.21
+Dakar,Tanger Med,1450.0,14.88,Tanker,10.84,0.37,0.061,0.88
+Tanger Med,Dakar,1450.0,13.44,Tanker,18.83,0.1,0.7,7.12
+Dakar,Tanger Med,1450.0,13.87,Container,7.22,4.04,0.162,5.2
+Dakar,Casablanca,1300.0,18.41,Ro-Ro,9.95,1.92,0.345,4.3
+Tanger Med,Dakar,1450.0,20.91,Ro-Ro,15.36,1.21,0.161,1.99
+Dakar,Tanger Med,1450.0,19.56,Ro-Ro,21.53,0.72,0.899,9.4
+Casablanca,Tanger Med,280.0,18.75,Ro-Ro,12.27,3.05,0.914,11.16
+Tanger Med,Casablanca,280.0,20.4,Ro-Ro,7.66,0.55,0.48,4.98
+Casablanca,Dakar,1300.0,15.13,Tanker,23.2,1.8,0.587,7.22
+Casablanca,Dakar,1300.0,21.23,Tanker,19.98,3.02,0.464,6.0
+Casablanca,Dakar,1300.0,13.42,Container,18.03,0.97,0.024,0.8
+Dakar,Tanger Med,1450.0,15.66,Tanker,23.36,0.45,0.905,9.9
+Tanger Med,Dakar,1450.0,12.95,Container,14.46,2.09,0.337,4.95
+Casablanca,Dakar,1300.0,13.9,Container,19.08,1.06,0.435,4.42
+Tanger Med,Casablanca,280.0,12.6,Ro-Ro,20.89,1.73,0.323,3.8
+Tanger Med,Casablanca,280.0,16.16,Container,18.96,2.48,0.159,3.13
+Dakar,Casablanca,1300.0,18.18,Ro-Ro,9.74,1.1,0.53,5.12
+Dakar,Tanger Med,1450.0,17.65,Tanker,24.5,1.65,0.37,4.49
+Tanger Med,Dakar,1450.0,18.88,Tanker,32.58,0.88,0.634,8.17
+Casablanca,Dakar,1300.0,19.94,Ro-Ro,12.74,1.25,0.965,8.94
+Dakar,Tanger Med,1450.0,17.93,Ro-Ro,19.21,3.28,0.489,7.32
+Dakar,Tanger Med,1450.0,19.5,Tanker,18.3,1.57,0.491,4.91
+Dakar,Casablanca,1300.0,16.49,Container,20.43,0.4,0.276,3.36
+Tanger Med,Casablanca,280.0,14.23,Container,30.15,2.55,0.621,9.21
+Dakar,Tanger Med,1450.0,21.57,Tanker,11.08,1.87,0.883,9.55
+Tanger Med,Dakar,1450.0,19.33,Tanker,31.88,1.75,0.799,9.54
+Casablanca,Tanger Med,280.0,16.23,Tanker,18.5,1.69,0.261,3.07
+Dakar,Casablanca,1300.0,15.69,Container,19.42,2.21,0.447,4.56
+Casablanca,Tanger Med,280.0,16.44,Ro-Ro,10.63,3.53,0.456,7.68
+Casablanca,Tanger Med,280.0,13.29,Ro-Ro,28.34,2.2,0.868,10.99
+Dakar,Casablanca,1300.0,13.42,Tanker,21.81,1.12,0.025,0.55
+Tanger Med,Casablanca,280.0,20.36,Ro-Ro,20.84,2.44,0.566,7.14
+Dakar,Tanger Med,1450.0,12.56,Ro-Ro,17.13,1.38,0.064,1.26
+Dakar,Tanger Med,1450.0,14.35,Ro-Ro,19.9,1.86,0.338,3.24
+Casablanca,Dakar,1300.0,16.92,Container,8.63,1.53,0.642,6.39
+Tanger Med,Dakar,1450.0,13.59,Tanker,20.82,1.93,0.227,2.62
+Tanger Med,Dakar,1450.0,18.43,Container,15.03,0.94,0.042,0.47
+Tanger Med,Casablanca,280.0,15.88,Tanker,0.0,1.27,0.51,5.01
+Casablanca,Dakar,1300.0,18.7,Container,14.7,0.84,0.04,0.2
+Dakar,Casablanca,1300.0,15.49,Container,15.08,3.25,0.509,8.09
+Tanger Med,Casablanca,280.0,13.52,Container,29.23,1.85,0.623,8.15
+Casablanca,Tanger Med,280.0,19.54,Container,25.71,1.78,0.898,10.29
+Casablanca,Tanger Med,280.0,14.85,Ro-Ro,28.7,2.0,0.651,8.15
+Tanger Med,Dakar,1450.0,15.87,Container,17.4,3.26,0.206,5.2
+Dakar,Casablanca,1300.0,18.74,Ro-Ro,29.18,0.84,0.361,5.17
+Dakar,Casablanca,1300.0,17.11,Container,21.76,1.59,0.181,2.45
+Casablanca,Tanger Med,280.0,21.47,Tanker,12.55,2.26,0.984,10.74
+Casablanca,Dakar,1300.0,17.97,Ro-Ro,15.13,2.13,0.938,9.77
+Tanger Med,Dakar,1450.0,20.53,Container,6.45,0.72,0.947,9.74
+Casablanca,Tanger Med,280.0,12.54,Container,15.11,1.91,0.423,5.46
+Casablanca,Tanger Med,280.0,16.17,Tanker,31.59,1.99,0.899,11.13
+Tanger Med,Dakar,1450.0,19.44,Ro-Ro,23.92,1.72,0.931,10.01
+Casablanca,Tanger Med,280.0,13.13,Container,16.61,0.93,0.886,9.15
+Tanger Med,Casablanca,280.0,19.31,Container,11.99,1.97,0.678,7.54
+Tanger Med,Dakar,1450.0,16.32,Tanker,13.15,1.91,0.013,1.25
+Casablanca,Dakar,1300.0,16.79,Ro-Ro,10.97,1.86,0.272,3.25
+Tanger Med,Dakar,1450.0,16.48,Ro-Ro,29.59,1.81,0.874,10.64
+Dakar,Casablanca,1300.0,19.16,Container,10.65,1.77,0.088,0.97
+Casablanca,Dakar,1300.0,17.45,Tanker,5.95,3.03,0.726,9.15
+Dakar,Casablanca,1300.0,13.74,Tanker,16.22,1.07,0.347,4.04
+Casablanca,Tanger Med,280.0,19.52,Ro-Ro,8.0,1.83,0.36,3.63
+Tanger Med,Casablanca,280.0,18.45,Tanker,22.52,0.85,0.68,7.24
+Tanger Med,Casablanca,280.0,21.18,Ro-Ro,22.45,1.75,0.342,3.68
+Dakar,Tanger Med,1450.0,20.25,Container,8.21,0.62,0.881,9.21
+Dakar,Tanger Med,1450.0,13.04,Ro-Ro,36.67,1.85,0.665,9.67
+Dakar,Casablanca,1300.0,13.17,Tanker,22.93,1.64,0.548,5.79
+Casablanca,Dakar,1300.0,17.77,Container,17.99,0.58,0.988,9.97
+Tanger Med,Dakar,1450.0,12.01,Ro-Ro,29.36,2.06,0.108,3.07
+Tanger Med,Dakar,1450.0,21.5,Ro-Ro,18.42,2.62,0.825,9.67
+Tanger Med,Dakar,1450.0,12.31,Container,17.06,2.17,0.776,9.31
+Tanger Med,Dakar,1450.0,16.53,Tanker,32.13,3.11,0.662,10.92
+Casablanca,Dakar,1300.0,14.08,Tanker,18.72,0.84,0.478,5.3
+Dakar,Tanger Med,1450.0,16.91,Ro-Ro,24.88,1.94,0.031,1.39
+Casablanca,Tanger Med,280.0,18.89,Tanker,2.86,1.26,0.971,9.49
+Casablanca,Tanger Med,280.0,12.39,Tanker,0.66,1.94,0.475,5.67
+Dakar,Tanger Med,1450.0,15.8,Tanker,17.1,1.23,0.469,5.27
+Casablanca,Dakar,1300.0,19.77,Ro-Ro,21.42,1.36,0.411,4.46
+Dakar,Tanger Med,1450.0,16.44,Ro-Ro,18.27,0.91,0.697,7.09
+Casablanca,Tanger Med,280.0,17.86,Tanker,15.03,0.92,0.902,8.98
+Casablanca,Dakar,1300.0,13.1,Tanker,22.59,2.66,0.199,4.87
+Casablanca,Tanger Med,280.0,15.87,Container,17.6,0.64,0.177,1.73
+Tanger Med,Casablanca,280.0,17.84,Ro-Ro,22.75,0.54,0.808,8.45
+Tanger Med,Dakar,1450.0,13.39,Container,16.83,0.1,0.563,5.69
+Dakar,Casablanca,1300.0,19.08,Container,20.9,2.41,0.543,6.61
+Casablanca,Dakar,1300.0,14.79,Container,10.16,1.5,0.065,0.84
+Casablanca,Dakar,1300.0,17.07,Tanker,37.43,1.88,0.138,4.88
+Tanger Med,Dakar,1450.0,17.7,Container,13.56,1.05,0.997,9.8
+Tanger Med,Dakar,1450.0,16.13,Ro-Ro,22.47,1.26,0.147,1.82
+Tanger Med,Casablanca,280.0,15.72,Container,16.75,1.79,0.525,5.8
+Casablanca,Tanger Med,280.0,21.21,Tanker,27.79,2.72,0.189,4.05
+Casablanca,Dakar,1300.0,14.14,Tanker,22.76,2.7,0.627,8.67
+Dakar,Tanger Med,1450.0,13.45,Ro-Ro,15.62,1.86,0.99,10.37
+Tanger Med,Dakar,1450.0,18.27,Container,8.4,2.38,0.938,10.78
+Casablanca,Tanger Med,280.0,19.81,Tanker,10.79,2.98,0.931,11.47
+Casablanca,Dakar,1300.0,20.36,Ro-Ro,20.76,3.52,0.479,8.11
+Casablanca,Tanger Med,280.0,17.99,Container,15.01,1.48,0.433,4.92
+Tanger Med,Casablanca,280.0,17.62,Container,14.09,0.47,0.773,8.03
+Casablanca,Dakar,1300.0,20.07,Ro-Ro,19.6,2.39,0.535,6.45
+Casablanca,Dakar,1300.0,17.11,Tanker,5.78,2.86,0.688,8.59
+Dakar,Tanger Med,1450.0,15.37,Tanker,0.93,1.02,0.533,4.65
+Dakar,Tanger Med,1450.0,18.29,Tanker,32.93,1.14,0.594,7.6
+Casablanca,Tanger Med,280.0,13.91,Ro-Ro,36.12,2.31,0.335,6.71
+Dakar,Casablanca,1300.0,14.64,Tanker,7.58,2.34,0.768,9.27
+Dakar,Casablanca,1300.0,18.87,Container,15.22,1.15,0.321,3.54
+Casablanca,Tanger Med,280.0,19.25,Container,26.13,1.0,0.206,2.96
+Tanger Med,Casablanca,280.0,14.46,Tanker,3.4,1.17,0.568,5.99
+Dakar,Casablanca,1300.0,14.55,Container,21.71,1.98,0.377,4.59
+Tanger Med,Dakar,1450.0,21.28,Tanker,15.5,0.1,0.584,6.14
+Casablanca,Dakar,1300.0,14.66,Container,29.18,1.67,0.49,6.8
+Casablanca,Tanger Med,280.0,13.81,Container,23.39,0.87,0.055,1.77
+Tanger Med,Casablanca,280.0,17.48,Container,16.38,3.19,0.926,11.58
+Dakar,Tanger Med,1450.0,13.11,Container,13.01,3.06,0.284,5.33
+Tanger Med,Dakar,1450.0,18.18,Container,12.31,1.53,0.553,5.68
+Dakar,Casablanca,1300.0,13.72,Container,14.14,2.57,0.542,7.19
+Tanger Med,Dakar,1450.0,17.71,Container,1.7,0.38,0.81,8.31
+Casablanca,Tanger Med,280.0,16.6,Container,22.24,2.05,0.22,3.54
+Tanger Med,Dakar,1450.0,18.71,Container,3.41,2.43,0.85,9.56
+Tanger Med,Casablanca,280.0,16.44,Ro-Ro,19.93,2.78,0.851,11.02
+Casablanca,Tanger Med,280.0,19.65,Ro-Ro,21.33,2.95,0.437,6.79
+Tanger Med,Casablanca,280.0,18.16,Ro-Ro,12.83,2.38,0.373,4.56
+Dakar,Tanger Med,1450.0,20.37,Ro-Ro,16.02,1.36,0.404,4.11
+Casablanca,Tanger Med,280.0,14.91,Ro-Ro,25.32,1.93,0.47,6.66
+Tanger Med,Dakar,1450.0,18.98,Ro-Ro,4.29,2.22,0.389,4.7
+Casablanca,Dakar,1300.0,16.45,Ro-Ro,24.48,1.04,0.348,4.31
+Casablanca,Dakar,1300.0,16.79,Tanker,25.68,3.17,0.645,9.05
+Tanger Med,Casablanca,280.0,12.48,Tanker,9.49,1.97,0.159,3.23
+Dakar,Tanger Med,1450.0,12.79,Tanker,26.0,1.44,0.293,4.25
+Tanger Med,Dakar,1450.0,15.12,Tanker,12.98,1.22,0.092,1.12
+Tanger Med,Dakar,1450.0,17.48,Tanker,33.87,1.19,0.236,4.15
+Dakar,Tanger Med,1450.0,19.73,Container,13.07,1.63,0.534,6.13
+Casablanca,Dakar,1300.0,13.79,Ro-Ro,12.97,1.69,0.787,8.37
+Casablanca,Tanger Med,280.0,17.05,Ro-Ro,22.37,2.2,0.048,1.89
+Tanger Med,Dakar,1450.0,20.62,Container,23.28,0.9,0.279,3.19
+Tanger Med,Dakar,1450.0,18.4,Container,22.96,1.81,0.377,4.43
+Tanger Med,Casablanca,280.0,17.29,Tanker,4.62,1.88,0.55,5.98
+Casablanca,Dakar,1300.0,17.77,Ro-Ro,1.42,2.23,0.251,3.25
+Casablanca,Tanger Med,280.0,20.58,Ro-Ro,19.53,1.96,0.073,2.05
+Tanger Med,Casablanca,280.0,15.76,Tanker,17.49,1.31,0.199,2.39
+Tanger Med,Dakar,1450.0,19.75,Tanker,18.02,0.93,0.59,5.91
+Casablanca,Dakar,1300.0,13.42,Container,13.62,3.2,0.253,4.83
+Casablanca,Dakar,1300.0,16.65,Ro-Ro,24.6,1.2,0.416,5.63
+Dakar,Tanger Med,1450.0,15.74,Tanker,24.16,0.76,0.887,10.17
+Casablanca,Tanger Med,280.0,14.94,Ro-Ro,22.38,0.89,0.041,1.61
+Tanger Med,Casablanca,280.0,13.93,Tanker,16.19,2.23,0.992,11.17
+Tanger Med,Casablanca,280.0,12.25,Container,19.9,2.75,0.024,1.94
+Casablanca,Dakar,1300.0,15.27,Ro-Ro,26.17,0.83,0.586,7.28
+Casablanca,Dakar,1300.0,19.64,Tanker,31.55,2.11,0.729,9.41
+Tanger Med,Casablanca,280.0,18.61,Tanker,16.79,0.61,0.267,2.88
+Tanger Med,Dakar,1450.0,18.17,Container,17.09,2.36,0.044,1.83
+Casablanca,Tanger Med,280.0,19.99,Tanker,18.32,2.43,0.568,6.73
+Tanger Med,Dakar,1450.0,13.63,Container,30.54,2.1,0.787,10.47
+Tanger Med,Casablanca,280.0,12.8,Container,35.43,0.14,0.617,8.63
+Casablanca,Dakar,1300.0,17.77,Tanker,1.56,1.29,0.742,7.23
+Tanger Med,Casablanca,280.0,19.78,Ro-Ro,12.77,1.84,0.434,5.46
+Casablanca,Dakar,1300.0,15.01,Ro-Ro,42.29,1.38,0.051,2.9
+Casablanca,Tanger Med,280.0,17.55,Container,10.16,2.11,0.956,10.25
+Casablanca,Tanger Med,280.0,18.97,Container,9.75,1.77,0.4,4.11
+Tanger Med,Dakar,1450.0,16.81,Ro-Ro,15.26,2.07,0.314,3.98
+Tanger Med,Casablanca,280.0,20.15,Tanker,23.14,2.55,0.031,2.32
+Tanger Med,Casablanca,280.0,21.28,Tanker,16.47,1.36,0.43,4.45
+Tanger Med,Casablanca,280.0,18.11,Container,20.4,2.21,0.327,4.21
+Tanger Med,Dakar,1450.0,12.08,Ro-Ro,20.33,0.9,0.092,1.33
+Dakar,Tanger Med,1450.0,12.02,Container,19.88,2.18,0.984,10.91
+Dakar,Casablanca,1300.0,17.72,Ro-Ro,27.04,3.44,0.33,7.07
+Tanger Med,Dakar,1450.0,18.14,Container,20.27,1.33,0.17,0.87
+Tanger Med,Casablanca,280.0,14.91,Ro-Ro,34.07,1.96,0.613,8.59
+Tanger Med,Dakar,1450.0,18.06,Tanker,17.28,2.95,0.7,9.42
+Dakar,Casablanca,1300.0,15.93,Container,24.2,1.55,0.473,5.65
+Casablanca,Dakar,1300.0,15.06,Ro-Ro,9.63,0.59,0.418,4.98
+Casablanca,Dakar,1300.0,14.41,Container,11.98,2.08,0.079,2.05
+Dakar,Tanger Med,1450.0,13.08,Container,13.68,1.94,0.073,1.81
+Dakar,Tanger Med,1450.0,16.82,Ro-Ro,5.89,0.24,0.668,7.21
+Dakar,Casablanca,1300.0,14.1,Ro-Ro,15.93,1.84,0.157,2.4
+Tanger Med,Casablanca,280.0,13.87,Tanker,20.76,0.63,0.397,4.4
+Dakar,Casablanca,1300.0,13.33,Tanker,8.3,3.65,0.422,7.3
+Dakar,Tanger Med,1450.0,20.69,Container,34.33,2.11,0.093,3.73
+Casablanca,Tanger Med,280.0,20.84,Container,18.68,2.89,0.957,11.98
+Casablanca,Tanger Med,280.0,18.32,Container,10.97,1.45,0.373,3.12
+Tanger Med,Dakar,1450.0,19.72,Tanker,23.27,1.7,0.148,1.86
+Dakar,Casablanca,1300.0,15.91,Ro-Ro,3.69,0.75,0.927,9.35
+Tanger Med,Casablanca,280.0,20.0,Ro-Ro,5.76,2.16,0.547,5.82
+Tanger Med,Casablanca,280.0,12.18,Tanker,14.76,0.1,0.063,0.61
+Casablanca,Dakar,1300.0,17.72,Ro-Ro,31.44,1.09,0.223,3.56
+Tanger Med,Dakar,1450.0,21.04,Ro-Ro,34.79,1.78,0.531,7.75
+Tanger Med,Dakar,1450.0,14.39,Tanker,20.5,1.8,0.076,1.67
+Dakar,Casablanca,1300.0,17.02,Container,8.65,3.16,0.64,8.62
+Casablanca,Tanger Med,280.0,21.89,Tanker,20.68,2.95,0.288,5.18
+Casablanca,Dakar,1300.0,17.45,Container,21.89,2.17,0.08,2.52
+Dakar,Tanger Med,1450.0,12.21,Tanker,27.12,2.77,0.258,5.39
+Casablanca,Tanger Med,280.0,14.04,Tanker,8.02,1.99,0.932,10.46
+Casablanca,Tanger Med,280.0,21.83,Container,28.95,0.68,0.003,1.14
+Casablanca,Tanger Med,280.0,19.65,Container,31.86,1.31,0.835,10.12
+Dakar,Casablanca,1300.0,13.22,Ro-Ro,14.82,1.24,0.083,1.29
+Casablanca,Tanger Med,280.0,21.45,Ro-Ro,10.75,1.53,0.62,5.48
+Tanger Med,Dakar,1450.0,13.46,Container,25.85,3.04,0.535,7.78
+Dakar,Casablanca,1300.0,15.4,Container,20.43,0.77,0.104,1.68
+Dakar,Casablanca,1300.0,13.68,Container,11.34,1.17,0.586,5.89
+Dakar,Tanger Med,1450.0,21.34,Ro-Ro,0.0,2.0,0.458,4.84
+Casablanca,Dakar,1300.0,21.0,Container,23.03,1.92,0.571,7.18
+Casablanca,Dakar,1300.0,19.5,Tanker,19.27,2.5,0.463,6.04
+Tanger Med,Dakar,1450.0,17.21,Ro-Ro,19.08,0.73,0.473,4.37
+Casablanca,Tanger Med,280.0,20.11,Ro-Ro,14.65,2.06,0.246,2.76
+Dakar,Casablanca,1300.0,12.39,Tanker,32.84,2.97,0.665,11.24
+Casablanca,Tanger Med,280.0,15.4,Tanker,17.88,1.53,0.531,5.63
+Tanger Med,Casablanca,280.0,19.39,Tanker,16.46,1.9,0.285,3.47
+Tanger Med,Dakar,1450.0,13.13,Tanker,21.24,3.15,0.318,5.93
+Tanger Med,Dakar,1450.0,14.12,Ro-Ro,19.81,1.25,0.277,3.32
+Dakar,Tanger Med,1450.0,17.49,Ro-Ro,9.51,0.72,0.297,2.76
+Dakar,Casablanca,1300.0,20.95,Container,18.03,1.57,0.919,8.84
+Casablanca,Tanger Med,280.0,12.69,Container,23.63,2.81,0.107,3.62
+Casablanca,Tanger Med,280.0,20.1,Tanker,14.84,2.01,0.159,2.99
+Tanger Med,Dakar,1450.0,13.68,Tanker,11.71,1.18,0.867,8.65
+Dakar,Tanger Med,1450.0,14.18,Tanker,16.73,1.33,0.957,10.15
+Casablanca,Tanger Med,280.0,17.23,Ro-Ro,10.79,1.59,0.776,8.56
+Tanger Med,Casablanca,280.0,14.38,Ro-Ro,8.03,2.27,0.388,5.38
+Tanger Med,Casablanca,280.0,16.12,Ro-Ro,12.07,1.24,0.616,6.18
+Tanger Med,Casablanca,280.0,18.48,Tanker,0.0,1.83,0.406,4.62
+Tanger Med,Dakar,1450.0,17.8,Ro-Ro,23.7,2.39,0.711,8.76
+Tanger Med,Dakar,1450.0,12.47,Ro-Ro,25.21,2.15,0.965,11.6
+Tanger Med,Dakar,1450.0,13.11,Ro-Ro,21.86,1.53,0.341,3.73
+Casablanca,Tanger Med,280.0,19.24,Container,21.58,0.23,0.325,3.0
+Dakar,Casablanca,1300.0,18.63,Tanker,24.22,2.08,0.389,5.06
+Tanger Med,Dakar,1450.0,16.89,Tanker,17.62,2.05,0.003,0.77
+Tanger Med,Casablanca,280.0,14.89,Ro-Ro,18.65,0.39,0.141,2.03
+Casablanca,Tanger Med,280.0,19.69,Tanker,4.62,2.03,0.065,1.11
+Tanger Med,Casablanca,280.0,18.88,Container,19.92,1.65,0.391,4.51
+Tanger Med,Casablanca,280.0,16.38,Container,27.32,2.84,0.645,8.57
+Dakar,Tanger Med,1450.0,14.68,Container,33.57,1.38,0.099,3.08
+Dakar,Casablanca,1300.0,16.04,Ro-Ro,36.53,2.57,0.107,4.92
+Tanger Med,Dakar,1450.0,16.97,Ro-Ro,14.38,1.35,0.02,0.25
+Dakar,Casablanca,1300.0,15.41,Ro-Ro,12.88,1.86,0.733,7.97
+Dakar,Casablanca,1300.0,13.99,Ro-Ro,9.73,0.55,0.602,6.73
+Dakar,Casablanca,1300.0,15.8,Container,6.08,0.61,0.325,3.63
+Tanger Med,Casablanca,280.0,14.28,Tanker,12.14,1.94,0.076,1.66
+Dakar,Tanger Med,1450.0,16.11,Container,26.64,2.04,0.535,7.04
+Dakar,Casablanca,1300.0,13.36,Ro-Ro,14.29,1.76,0.097,1.46
+Casablanca,Tanger Med,280.0,16.09,Ro-Ro,29.47,1.74,0.89,10.65
+Tanger Med,Dakar,1450.0,20.05,Container,15.79,2.05,0.629,6.64
+Tanger Med,Dakar,1450.0,18.89,Tanker,6.68,1.5,0.696,7.63
+Tanger Med,Casablanca,280.0,13.0,Tanker,18.61,1.22,0.576,6.15
+Tanger Med,Casablanca,280.0,15.49,Ro-Ro,12.54,2.49,0.696,8.7
+Dakar,Tanger Med,1450.0,14.75,Ro-Ro,18.61,2.02,0.737,8.54
+Dakar,Tanger Med,1450.0,20.27,Container,20.16,2.43,0.061,1.47
+Tanger Med,Dakar,1450.0,21.12,Ro-Ro,21.47,2.12,0.88,10.32
+Casablanca,Dakar,1300.0,18.88,Container,20.36,1.39,0.378,3.87
+Tanger Med,Casablanca,280.0,12.85,Container,19.88,1.97,0.415,5.33
+Casablanca,Tanger Med,280.0,20.13,Ro-Ro,17.02,2.76,0.555,6.94
+Dakar,Casablanca,1300.0,13.57,Tanker,0.44,2.79,0.567,7.82
+Casablanca,Dakar,1300.0,18.11,Container,19.79,1.18,0.26,2.73
+Tanger Med,Dakar,1450.0,14.96,Tanker,30.68,1.93,0.091,2.65
+Dakar,Tanger Med,1450.0,13.27,Ro-Ro,30.34,2.23,0.534,8.26
+Casablanca,Tanger Med,280.0,17.18,Container,9.99,1.24,0.126,1.26
+Tanger Med,Dakar,1450.0,17.39,Container,26.45,2.29,0.094,2.84
+Tanger Med,Dakar,1450.0,16.91,Tanker,28.07,2.03,0.79,9.53
+Dakar,Tanger Med,1450.0,13.48,Ro-Ro,10.17,2.1,0.634,8.06
+Casablanca,Tanger Med,280.0,14.76,Ro-Ro,24.52,1.91,0.765,8.95
+Tanger Med,Dakar,1450.0,12.3,Ro-Ro,12.08,3.01,0.808,10.53
+Tanger Med,Casablanca,280.0,16.39,Container,16.29,2.71,0.057,2.08
+Dakar,Tanger Med,1450.0,13.5,Ro-Ro,13.28,2.42,0.115,3.23
+Casablanca,Dakar,1300.0,12.85,Container,12.09,2.22,0.576,6.74
+Casablanca,Dakar,1300.0,17.22,Tanker,18.52,1.35,0.824,8.18
+Tanger Med,Casablanca,280.0,16.69,Tanker,28.82,0.9,0.044,1.59
+Tanger Med,Dakar,1450.0,14.61,Ro-Ro,18.2,2.54,0.341,4.87
+Dakar,Tanger Med,1450.0,15.78,Tanker,25.37,2.39,0.798,10.3
+Dakar,Tanger Med,1450.0,15.7,Tanker,24.57,2.01,0.17,2.65
+Dakar,Tanger Med,1450.0,16.7,Ro-Ro,11.99,1.31,0.602,6.27
+Dakar,Casablanca,1300.0,15.55,Ro-Ro,31.76,1.79,0.779,10.46
+Dakar,Tanger Med,1450.0,12.65,Container,13.42,1.77,0.122,2.13
+Casablanca,Dakar,1300.0,13.24,Ro-Ro,8.78,1.46,0.005,0.24
+Dakar,Tanger Med,1450.0,21.48,Ro-Ro,13.61,0.1,0.516,5.17

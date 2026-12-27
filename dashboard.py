@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import os
+
 import requests
 import folium
 import streamlit as st
@@ -9,7 +11,7 @@ from streamlit_folium import st_folium
 
 from contract import DISTANCES_NM, PORTS
 
-API_URL = "http://localhost:8000"
+API_URL = os.getenv("OCEANDELAY_API_URL", "http://localhost:8000").rstrip("/")
 COORDINATES = {
     "Tanger Med": (35.88, -5.50),
     "Casablanca": (33.60, -7.62),
@@ -66,7 +68,6 @@ with st.sidebar:
     wind = st.slider("Vent (noeuds)", 0.0, 50.0, 18.0)
     wave = st.slider("Houle (m)", 0.1, 5.0, 1.8)
     congestion = st.slider("Congestion du port", 0.0, 1.0, 0.35)
-    api_url = st.text_input("URL API", API_URL)
 
 data = payload(origin, destination, speed, vessel_type, wind, wave, congestion)
 points = route_points(origin, destination)
@@ -88,13 +89,13 @@ with right:
     st.subheader("Résultats")
     if st.button("Prédire et expliquer", type="primary"):
         try:
-            prediction = requests.post(f"{api_url}/predict", json=data, timeout=10)
+            prediction = requests.post(f"{API_URL}/predict", json=data, timeout=10)
             prediction.raise_for_status()
             result = prediction.json()
             st.metric("Retard prédit", f"{result['predicted_delay_hours']:.2f} h")
             st.metric("Durée ETA totale", f"{result['eta_hours']:.2f} h")
 
-            explanation = requests.post(f"{api_url}/explain", json=data, timeout=30)
+            explanation = requests.post(f"{API_URL}/explain", json=data, timeout=30)
             explanation.raise_for_status()
             details = explanation.json()
             st.markdown("**Explication**")

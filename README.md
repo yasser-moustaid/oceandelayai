@@ -1,77 +1,273 @@
-# OceanDelay AI — livrable PFA
+# OceanDelay AI — Maritime Voyage Delay Prediction & Explainability Platform
 
-Prototype fonctionnel de prédiction du retard sur l'axe **Tanger Med -
-Casablanca - Dakar**. Le livrable suit le contrat de données du rapport :
+**OceanDelay AI** is an end-to-end machine learning and decision-support application designed to predict maritime transit delays, estimate total Estimated Time of Arrival (ETA), and explain delay drivers across the Atlantic corridor **Tanger Med – Casablanca – Dakar**.
 
-- features : `origin`, `destination`, `distance_nm`, `vessel_speed_knots`,
-  `vessel_type`, `wind_speed_knots`, `wave_height_m`,
-  `port_congestion_level` ;
-- cible : `actual_delay_hours` ;
-- l'ETA théorique est `distance_nm / vessel_speed_knots`, puis l'ETA avec
-  retard ajoute `actual_delay_hours` (ou le retard prédit).
+This README documents the complete system—domain model, synthetic data simulator, XGBoost ML pipeline, FastAPI service, React + TypeScript operations dashboard, Streamlit prototype, and architectural critique—structured to support both daily engineering work and your **PFA (Projet de Fin d'Année) report**.
 
-## Installation et exécution
+![OceanDelay AI System Architecture](docs/images/architecture-diagram.png)
 
-Dans PowerShell, depuis la racine du projet :
+---
+
+## Table of Contents
+
+1. [Project Objectives & Scope](#1-project-objectives--scope)
+2. [Documentation & Repository Guide](#2-documentation--repository-guide)
+3. [Repository Structure (Implemented vs. Scaffolded)](#3-repository-structure-implemented-vs-scaffolded)
+4. [Shared Data Contract & Maritime Domain Model](#4-shared-data-contract--maritime-domain-model)
+5. [Synthetic Voyage Simulator (`simulator.py`)](#5-synthetic-voyage-simulator-simulatorpy)
+6. [Machine Learning Pipeline (`train_model.py`)](#6-machine-learning-pipeline-train_modelpy)
+7. [FastAPI Backend & AI Explainability (`api.py`)](#7-fastapi-backend--ai-explainability-apipy)
+8. [Web Applications (React SPA & Streamlit Prototype)](#8-web-applications-react-spa--streamlit-prototype)
+9. [Installation, Configuration & Running Guide](#9-installation-configuration--running-guide)
+10. [Architectural Critique, Limitations & Future Roadmap](#10-architectural-critique-limitations--future-roadmap)
+
+---
+
+## 1. Project Objectives & Scope
+
+Maritime shipping along the Atlantic corridor linking Morocco (**Tanger Med**, **Casablanca**) and Senegal (**Dakar**) faces schedule uncertainty caused by port terminal congestion, sea state (wave height), marine wind conditions, and vessel cruising speed.
+
+OceanDelay AI addresses three core operational goals:
+
+1. **Delay & ETA Prediction**: Predict voyage delay (`predicted_delay_hours`) using an **XGBoost Regressor** trained on observable voyage, weather, and port-congestion features, then compute total ETA:
+   $$\text{ETA}_{\text{hours}} = \frac{\text{distance}_{\text{nm}}}{\text{vessel\_speed\_knots}} + \text{predicted\_delay\_hours}$$
+2. **Transparent AI Explainability**: Return the top contributing XGBoost feature importances (`model.feature_importances_`) paired with a concise natural-language explanation generated via OpenAI (`gpt-4o-mini`) or an automatic local deterministic fallback when no LLM key is available.
+3. **Interactive Operational Decision Support**: Provide both a full multi-page **React + TypeScript** maritime operations web app (dashboard KPIs, voyage planner with weather-routing comparison, animated vessel trajectory tracking, What-If simulations, model evaluation analytics, and A4 PDF report export) and a lightweight **Streamlit + Folium** prototype.
+
+---
+
+## 2. Documentation & Repository Guide
+
+| Document | Purpose |
+| :--- | :--- |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | System layers, data flow, and contract alignment details |
+| [docs/API.md](docs/API.md) | REST endpoints, Pydantic schemas, auth (`X-API-Key`), and examples |
+| [docs/SETUP.md](docs/SETUP.md) | Step-by-step local Python and Node.js environment setup |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Production build, Uvicorn workers, and reverse-proxy guidelines |
+| [docs/TESTING.md](docs/TESTING.md) | Build checks, ML evaluation verification, and API smoke tests |
+| [examples/sample-config.yml](examples/sample-config.yml) | Reference YAML configuration for ports, model, and API |
+| [CHANGELOG.md](CHANGELOG.md) | Release history and notable changes |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Branching, contract synchronization, and verification checklist |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community participation standards |
+| [SECURITY.md](SECURITY.md) | Vulnerability reporting policy and deployment security notes |
+| [LICENSE](LICENSE) | MIT License |
+
+---
+
+## 3. Repository Structure (Implemented vs. Scaffolded)
+
+This repository contains:
+- The **working implementation** (root Python modules, trained artifacts, `frontend/`, and `docs/`).
+- **Scaffolded modular placeholders** (`0`-byte files in `simulator/`, `ml/`, `agents/`, `api/`, `tests/`, `data/`, `docker-compose.yml`) reflecting the target modular package layout proposed in Chapter 2 of the PFA report.
+
+```text
+oceandelayai/
+├── README.md
+├── LICENSE
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── .gitignore
+├── .editorconfig
+├── .env.example
+├── contract.py                  # Shared data contract (ports, distances, vessel types, features, target)
+├── simulator.py                 # Synthetic maritime trip generator -> data.csv
+├── train_model.py               # XGBoost training script -> model.json + features.json
+├── api.py                       # FastAPI service (/health, /predict, /explain) + OpenAI/fallback
+├── dashboard.py                 # Streamlit + Folium rapid prototype dashboard
+├── requirements.txt             # Python dependencies
+├── data.csv                     # Generated dataset (2,000 simulated voyages)
+├── model.json                   # Trained XGBoost model artifact
+├── features.json                # Ordered list of 14 one-hot encoded feature columns
+│
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── API.md
+│   ├── SETUP.md
+│   ├── DEPLOYMENT.md
+│   ├── TESTING.md
+│   └── images/
+│       └── architecture-diagram.png
+│
+├── examples/
+│   └── sample-config.yml
+│
+├── frontend/                    # Full React 18 + TypeScript + Vite + Tailwind CSS v4 SPA
+│   ├── index.html
+│   ├── package.json
+│   ├── tsconfig.json
+│   ├── vite.config.ts           # Proxies /api -> FastAPI and serves /local-data.csv
+│   └── src/
+│       ├── App.tsx
+│       ├── vite-env.d.ts
+│       ├── config/contract.ts   # Frontend mirror of contract + coordinates & waypoints
+│       ├── types/voyage.ts
+│       ├── utils/units.ts       # NM/km, kn/km/h, m/ft conversions & localStorage persistence
+│       ├── services/
+│       │   ├── api.ts           # HTTP client for /predict, /explain, 40-row evaluation
+│       │   ├── dataset.ts       # PapaParse CSV loader for /local-data.csv
+│       │   └── pdfReport.ts     # Client-side A4 PDF report generator (jsPDF + autoTable)
+│       ├── components/          # Sidebar, TopBar, KpiCard, StatusBadge, EmptyState
+│       └── pages/               # Dashboard, VoyagePlanner, LiveTracking, AiPredictions,
+│                                # Analytics, Reports, Settings
+│
+└── [Scaffolded Placeholders — currently 0-byte empty files]
+    ├── simulator/               # __init__.py, config.py, engine.py, environment.py, generate_data.py, network.py
+    ├── ml/                      # __init__.py, features.py, train.py, predict.py, explain.py
+    ├── agents/                  # __init__.py, schemas.py, explainer.py, advisor.py
+    ├── api/                     # __init__.py, main.py, schemas.py, routes/{predictions.py, vessels.py}
+    ├── tests/                   # __init__.py, test_simulator.py
+    ├── data/                    # raw/.gitkeep, processed/.gitkeep
+    └── docker-compose.yml
+```
+
+---
+
+## 4. Shared Data Contract & Maritime Domain Model
+
+Defined in `contract.py` (backend) and mirrored in `frontend/src/config/contract.ts`:
+
+### Ports & Geographic Network
+
+| Port | Country | UN/LOCODE | Corridor | Coordinates (Lat, Lon) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tanger Med** | Morocco | `MAPTM` | Strait of Gibraltar | `(35.88, -5.50)` |
+| **Casablanca** | Morocco | `MACAS` | Atlantic Coast | `(33.60, -7.62)` |
+| **Dakar** | Senegal | `SNDKR` | West Africa Atlantic | `(14.69, -17.45)` |
+
+### Bidirectional Corridor Distances
+
+| Origin $\leftrightarrow$ Destination | Distance (NM) | Distance (km) | Maritime Waypoints |
+| :--- | :---: | :---: | :--- |
+| **Tanger Med $\leftrightarrow$ Casablanca** | `280.0 NM` | `518.6 km` | Strait of Gibraltar `(35.75, -5.85)` $\rightarrow$ `(35.65, -6.10)` |
+| **Casablanca $\leftrightarrow$ Dakar** | `1300.0 NM` | `2407.6 km` | Offshore Atlantic track via `(31.00, -15.00)`, `(29.50, -18.80)`, `(27.00, -19.00)`, `(20.00, -20.00)` |
+| **Tanger Med $\leftrightarrow$ Dakar** | `1450.0 NM` | `2685.4 km` | Strait of Gibraltar exit + Atlantic waypoints |
+
+### Input Features, Target & Operational Tiers
+
+- **8 Input Features (`FEATURE_COLUMNS`)**: `origin`, `destination`, `distance_nm`, `vessel_speed_knots`, `vessel_type` (`Container`, `Tanker`, `Ro-Ro`), `wind_speed_knots`, `wave_height_m`, `port_congestion_level` (`[0.0, 1.0]`).
+- **Target (`TARGET_COLUMN`)**: `actual_delay_hours` (`>= 0`).
+- **Operational Status Tiers (`classifyDelay`)**: **On Schedule** (`< 2.0 h`), **Moderate Delay** (`2.0–6.0 h`), **High Delay Risk** (`>= 6.0 h`).
+
+---
+
+## 5. Synthetic Voyage Simulator (`simulator.py`)
+
+`simulator.py` generates a reproducible synthetic dataset (`seed=42`, default `2000` voyages) with zero data leakage:
+
+```python
+weather_delay = max(0.0, wind - 20.0) * 0.12 + max(0.0, wave - 1.5) * 1.4
+congestion_delay = congestion * 10.0
+speed_effect = max(0.0, 18.0 - speed) * 0.08
+noise = rng.gauss(0.0, 0.35)
+delay = round(max(0.0, weather_delay + congestion_delay + speed_effect + noise), 2)
+```
+
+### Observed Statistics of `data.csv` (2,000 Rows)
+
+| Column | Mean | Std Dev | Min | Median | Max |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `distance_nm` | 1017.22 | 517.11 | 280.00 | 1300.00 | 1450.00 |
+| `vessel_speed_knots` | 16.92 | 2.86 | 12.01 | 16.92 | 22.00 |
+| `wind_speed_knots` | 18.04 | 7.89 | 0.00 | 17.92 | 44.92 |
+| `wave_height_m` | 1.82 | 0.79 | 0.10 | 1.83 | 4.55 |
+| `port_congestion_level` | 0.50 | 0.28 | 0.001 | 0.50 | 0.999 |
+| `actual_delay_hours` | **6.12** | **3.04** | **0.00** | **6.04** | **13.54** |
+
+- **Origins**: Dakar (`677`), Casablanca (`667`), Tanger Med (`656`)
+- **Vessel types**: Container (`679`), Ro-Ro (`670`), Tanker (`651`)
+
+---
+
+## 6. Machine Learning Pipeline (`train_model.py`)
+
+`train_model.py` encodes `origin`, `destination`, and `vessel_type` via `pd.get_dummies(...)` to produce **14 aligned features** (persisted in `features.json`), splits the dataset **80% / 20%** (`random_state=42`), and trains `xgboost.XGBRegressor`:
+- `n_estimators=300`, `max_depth=5`, `learning_rate=0.05`, `subsample=0.9`, `colsample_bytree=0.9`, `objective="reg:squarederror"`, `random_state=42`, `n_jobs=2`.
+
+### Observed Test-Set Performance (`model.json` on 400 Test Voyages)
+
+- **MAE**: `0.310 hours`
+- **RMSE**: `0.391 hours`
+- **$R^2$ Score**: `0.9842`
+- **Top Learned Feature Importances**:
+  1. `port_congestion_level`: `0.8442`
+  2. `wave_height_m`: `0.0718`
+  3. `wind_speed_knots`: `0.0250`
+  4. `origin_Tanger Med`: `0.0138`
+  5. `origin_Casablanca`: `0.0088`
+  6. `vessel_speed_knots`: `0.0078`
+
+---
+
+## 7. FastAPI Backend & AI Explainability (`api.py`)
+
+`api.py` validates payloads with Pydantic v2 (`VoyageInput`), verifies route distances against `DISTANCES_NM`, enforces optional `X-API-Key` authentication when `OCEANDELAY_API_KEY` is set, and aligns features with `.reindex(columns=features, fill_value=0)`.
+
+- **`GET /health`**: Returns `{"status": "ok", "model": "loaded"}`.
+- **`POST /predict`**: Returns `predicted_delay_hours` and `eta_hours`.
+- **`POST /explain`**: Returns `predicted_delay_hours`, top 5 non-zero `factors`, and a French `explanation` via OpenAI `gpt-4o-mini` (if `OPENAI_API_KEY` is set) or local deterministic fallback.
+
+See [docs/API.md](docs/API.md) for full request/response schemas.
+
+---
+
+## 8. Web Applications (React SPA & Streamlit Prototype)
+
+### React + TypeScript Workspace (`frontend/`)
+
+- **Dashboard**: Historical KPIs (`data.csv`), delay histogram, vessel-type breakdown, congestion bands, recent voyages, and 40-sample model accuracy scatter plot.
+- **Voyage Planner**: 4-section configuration form + optional **Weather Routing Comparison** (`+0% to +25%` detour with mitigated sea state).
+- **Live Tracking**: Dynamic **Leaflet** map with animated directional vessel movement along waypoints, traveled vs. remaining trajectory lines, playback dock (`Play/Pause`, `1×–10×`, scrubber, loop), interactive clickable waypoints & legs list, 4 basemap themes (`Nautical Light`, `OpenStreetMap`, `Satellite`, `Night Watch`), OpenSeaMap seamarks overlay, and `Follow` / `Expand` controls.
+- **AI Predictions**: Delay & ETA summary, XGBoost feature importance chart/table, AI explanation, Weather Routing comparison, interactive **What-If Scenario Analysis**, and JSON/CSV export.
+- **Analytics**: Filterable route/vessel statistics, congestion bands & scatter analysis, CSV exports, and 40-sample live model evaluation (`MAE`, `RMSE`, `Max Error`).
+- **Reports**: Preview and export **A4 PDF** voyage intelligence reports (`jsPDF` + `jspdf-autotable`) with embedded corridor geometry schematics.
+- **Settings**: Maritime unit preferences (`NM`/`km`, `kn`/`km/h`, `m`/`ft` saved in `localStorage`) and session history management.
+
+### Streamlit Prototype (`dashboard.py`)
+
+Rapid single-file Python UI (`streamlit run dashboard.py`) displaying a Folium OpenStreetMap corridor map and calling `/predict` and `/explain`.
+
+---
+
+## 9. Installation, Configuration & Running Guide
+
+See [docs/SETUP.md](docs/SETUP.md) for full instructions. Quick start in Windows PowerShell:
 
 ```powershell
+# 1. Python environment
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+
+# 2. Optional: regenerate dataset and retrain model
 python simulator.py
 python train_model.py
+
+# 3. Start FastAPI backend
+.\.venv\Scripts\python.exe -m uvicorn api:app --host 127.0.0.1 --port 8000 --reload
+
+# 4. In a second terminal, start the React frontend
+cd frontend
+npm install
+npm run dev
 ```
 
-Les deux scripts créent `data.csv`, `model.json` et `features.json`.
+Open `http://localhost:5173/` in your browser (or run `.\.venv\Scripts\python.exe -m streamlit run dashboard.py` for the Streamlit UI).
 
-### API
+---
 
-```powershell
-uvicorn api:app --reload
-```
+## 10. Architectural Critique, Limitations & Future Roadmap
 
-Endpoints :
+### Critique of the Initial Chapter 2 Architecture vs. Delivered Prototype
 
-- `POST /predict` : retourne `predicted_delay_hours` et `eta_hours` ;
-- `POST /explain` : retourne les facteurs `feature_importances_` et une
-  explication en français ;
-- `GET /health` : vérifie que le modèle est chargé.
+1. **Fragmented Entry Points Without a Shared Contract**: Separating `graph.py` and `weather.py` risked schema drift; centralizing constants in `contract.py` resolved this.
+2. **Train/Serve Feature Alignment**: Persisting `features.json` alongside `model.json` and calling `.reindex(columns=features, fill_value=0)` guarantees consistent one-hot column ordering at inference.
+3. **Scope Discipline**: Implementing the core backend in 5 focused root modules (`contract.py`, `simulator.py`, `train_model.py`, `api.py`, `dashboard.py`) paired with the React SPA delivered the full feature set cleanly without over-engineering empty microservices prematurely.
 
-Pour activer l'authentification prévue dans le rapport :
+### Known Limitations & Next Steps
 
-```powershell
-$env:OCEANDELAY_API_KEY="une-cle-secrete"
-```
-
-Le client doit alors envoyer cette valeur dans l'en-tête `X-API-Key`.
-L'appel OpenAI est activé avec `OPENAI_API_KEY`. Sans cette variable, `/explain`
-utilise une explication de secours basée sur les importances XGBoost.
-
-### Dashboard
-
-Dans un autre terminal :
-
-```powershell
-streamlit run dashboard.py
-```
-
-La carte Folium utilise OpenStreetMap et affiche des waypoints réalistes,
-notamment le passage par le détroit de Gibraltar pour Tanger Med-Casablanca.
-
-## Critique de l'arborescence du rapport
-
-L'arborescence proposée dans le chapitre 2 est lisible et sépare correctement
-simulation, ML, agents, API et interface. Elle présente toutefois trois défauts
-pour un livrable en deux jours :
-
-1. `graph.py` et `weather.py` multiplient les points d'entrée alors que le
-   contrat de données n'est pas centralisé ;
-2. `ml_model/` ne précise pas où sont les artefacts `model.json` et
-   `features.json`, ni comment garantir l'ordre des features à l'inférence ;
-3. l'architecture mentionne `/vessels`, Docker, Advisor et NetworkX, alors que
-   les endpoints demandés ici sont seulement `/predict` et `/explain`.
-
-Pour la démonstration rapide, les six fichiers à la racine rendent l'ordre
-d'exécution explicite. Pour une version de production, il faudrait ensuite
-réintroduire des packages (`simulator/`, `ml/`, `agents/`, `api/`,
-`dashboard/`) et déplacer les constantes de contrat dans un module partagé.
+- **Synthetic Dataset**: `data.csv` is generated analytically; replacing it with historical AIS and port-call logs will capture real-world disruptions.
+- **Global vs. Local Explainability**: `/explain` uses global `model.feature_importances_`; migrating to per-prediction **SHAP** (`TreeExplainer`) values will give exact local attributions.
+- **Point Estimates Only**: Adding quantile XGBoost models (`P10`/`P50`/`P90`) will provide ETA uncertainty intervals.
+- **Modularization & Testing**: Migrate root modules into `simulator/`, `ml/`, `agents/`, and `api/`, populate `tests/test_simulator.py` with `pytest` coverage, and add container definitions to `docker-compose.yml`.

@@ -127,12 +127,17 @@ export function AiPredictionsPage({
   const { payload } = prediction;
   const status = classifyDelay(prediction.predictedDelayHours);
   const factorChartData = [...prediction.factors]
-    .sort((a, b) => a.importance - b.importance)
+    .sort((a, b) => Math.abs(b.contribution_hours ?? b.importance) - Math.abs(a.contribution_hours ?? a.importance))
+    .reverse()
     .map((f) => ({
       name: FEATURE_LABELS[f.feature] ?? f.feature,
+      contribution: Number((f.contribution_hours ?? 0).toFixed(3)),
       importance: Number(f.importance.toFixed(4)),
       value: f.value,
+      direction: f.direction ?? 'neutral',
     }));
+
+  const hasShap = prediction.factors.some((f) => typeof f.contribution_hours === 'number');
 
   const topFactorLabels = prediction.factors
     .slice(0, 3)
@@ -237,9 +242,18 @@ export function AiPredictionsPage({
             accent={status.tone}
           />
           <KpiCard
-            label="Prediction Confidence"
-            value="Not Supported"
-            subtext="XGBRegressor outputs point estimates only"
+            label="Prediction Interval (P10–P90)"
+            value={
+              prediction.predictionInterval
+                ? `${prediction.predictionInterval.p10_delay_hours.toFixed(2)} – ${prediction.predictionInterval.p90_delay_hours.toFixed(2)} h`
+                : 'Unavailable'
+            }
+            subtext={
+              prediction.predictionInterval
+                ? `Median P50: ${prediction.predictionInterval.p50_delay_hours.toFixed(2)} h · ${(prediction.predictionInterval.empirical_coverage * 100).toFixed(1)}% held-out coverage (80% nominal)`
+                : 'Quantile models not loaded'
+            }
+            accent="cyan"
             icon={<ShieldAlert className="h-4 w-4" />}
           />
         </div>
@@ -284,10 +298,12 @@ export function AiPredictionsPage({
         <section className="rounded-xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] lg:col-span-7">
           <div className="mb-4">
             <h2 className="text-sm font-semibold text-slate-900">
-              C. Delay Factor Analysis
+              C. Local Delay Drivers ({prediction.xaiMethod ?? 'XGBoost TreeSHAP'})
             </h2>
             <p className="text-xs text-slate-500">
-              Top non-zero XGBoost feature importances paired with voyage values
+              {hasShap
+                ? `Per-prediction TreeSHAP contributions in hours relative to baseline (${(prediction.baseValueHours ?? 0).toFixed(2)} h)`
+                : 'Top non-zero XGBoost feature importances paired with voyage values'}
             </p>
           </div>
 
@@ -298,30 +314,85 @@ export function AiPredictionsPage({
                   <BarChart
                     data={factorChartData}
                     layout="vertical"
-                    margin={{ top: 4, right: 20, bottom: 4, left: 20 }}
+                    margin={{ top: 4, right: 24, bottom: 4, left: 20 }}
                   >
                     <CartesianGrid stroke="#E2E8F0" horizontal={false} />
                     <XAxis
                       type="number"
                       tick={{ fill: '#64748B', fontSize: 11 }}
+                      unit={hasShap ? 'h' : ''}
                       stroke="#CBD5E1"
                     />
                     <YAxis
                       type="category"
                       dataKey="name"
-                      width={150}
+                      width={155}
                       tick={{ fill: '#0F172A', fontSize: 11 }}
                       stroke="#CBD5E1"
                     />
-                    <Tooltip contentStyle={TOOLTIP_STYLE} />
+                    <Tooltip
+                      contentStyle={TOOLTIP_STYLE}
+                      formatter={(val: number) => [
+                        hasShap ? `${val >= 0 ? '+' : ''}${Number(val).toFixed(3)} hours` : Number(val).toFixed(4),
+                        hasShap ? 'TreeSHAP Contribution' : 'Model Importance',
+                      ]}
+                    />
                     <Bar
-                      dataKey="importance"
-                      name="Model Importance"
+                      dataKey={hasShap ? 'contribution' : 'importance'}
+                      name={hasShap ? 'Contribution (h)' : 'Model Importance'}
                       fill="#0F4C81"
                       radius={[0, 4, 4, 0]}
                     />
                   </BarChart>
                 </ResponsiveContainer>
+              </div>
+
+              <div className="space-y-2">
+                {prediction.factors.slice(0, 3).map((f, idx) => {
+                  const label = FEATURE_LABELS[f.feature] ?? f.feature;
+                  const contrib = f.contribution_hours;
+                  const dir = f.direction ?? 'neutral';
+                  const dirText =
+                    dir === 'increases'
+                      ? 'Increases predicted delay'
+                      : dir === 'decreases'
+                        ? 'Decreases predicted delay'
+                        : 'Minimal impact on delay';
+                  return (
+                    <div
+                      key={f.feature}
+                      className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50/80 px-3 py-2 text-xs"
+                    >
+                      <div>
+                        <span className="font-semibold text-slate-900">
+                          Driver {idx + 1} — {label}
+                        </span>
+                        <div className="text-[11px] text-slate-500">
+                          Input Value: <strong className="text-slate-700">{f.value.toFixed(3)}</strong> · {dirText}
+                        </div>
+                      </div>
+                      <div className="text-right tabular-nums">
+                        {typeof contrib === 'number' && (
+                          <div
+                            className={`font-semibold ${
+                              contrib > 0.02
+                                ? 'text-rose-700'
+                                : contrib < -0.02
+                                  ? 'text-emerald-700'
+                                  : 'text-slate-700'
+                            }`}
+                          >
+                            {contrib >= 0 ? '+' : ''}
+                            {contrib.toFixed(3)} h
+                          </div>
+                        )}
+                        <div className="text-[10.5px] text-slate-500">
+                          Global gain: {f.importance.toFixed(4)}
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
 
               <div className="overflow-x-auto">
@@ -330,7 +401,8 @@ export function AiPredictionsPage({
                     <tr>
                       <th className="py-2 pr-3 font-semibold">Rank</th>
                       <th className="py-2 pr-3 font-semibold">Feature</th>
-                      <th className="py-2 pr-3 text-right font-semibold">Model Importance</th>
+                      <th className="py-2 pr-3 text-right font-semibold">TreeSHAP (h)</th>
+                      <th className="py-2 pr-3 text-right font-semibold">Global Gain</th>
                       <th className="py-2 text-right font-semibold">Input Value</th>
                     </tr>
                   </thead>
@@ -342,6 +414,11 @@ export function AiPredictionsPage({
                           {FEATURE_LABELS[f.feature] ?? f.feature}
                         </td>
                         <td className="py-2 pr-3 text-right font-semibold text-[#0F4C81]">
+                          {typeof f.contribution_hours === 'number'
+                            ? `${f.contribution_hours >= 0 ? '+' : ''}${f.contribution_hours.toFixed(3)} h`
+                            : '—'}
+                        </td>
+                        <td className="py-2 pr-3 text-right text-slate-600">
                           {f.importance.toFixed(4)}
                         </td>
                         <td className="py-2 text-right text-slate-800">
@@ -368,7 +445,7 @@ export function AiPredictionsPage({
               <div>
                 <h2 className="text-sm font-semibold text-slate-900">D. AI Explanation</h2>
                 <p className="text-xs text-slate-500">
-                  Natural-language summary of voyage delay drivers
+                  {prediction.explanationEngine ?? 'Local Explainability Engine (TreeSHAP)'}
                 </p>
               </div>
             </div>

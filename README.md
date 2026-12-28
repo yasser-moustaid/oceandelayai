@@ -268,6 +268,19 @@ Open `http://localhost:5173/` in your browser (or run `.\.venv\Scripts\python.ex
 ### Known Limitations & Next Steps
 
 - **Synthetic Dataset**: `data.csv` is generated analytically; replacing it with historical AIS and port-call logs will capture real-world disruptions.
-- **Global vs. Local Explainability**: `/explain` uses global `model.feature_importances_`; migrating to per-prediction **SHAP** (`TreeExplainer`) values will give exact local attributions.
-- **Point Estimates Only**: Adding quantile XGBoost models (`P10`/`P50`/`P90`) will provide ETA uncertainty intervals.
-- **Modularization & Testing**: Migrate root modules into `simulator/`, `ml/`, `agents/`, and `api/`, populate `tests/test_simulator.py` with `pytest` coverage, and add container definitions to `docker-compose.yml`.
+- **Modularization**: Migrate root modules into `simulator/`, `ml/`, `agents/`, and `api/` and add container definitions to `docker-compose.yml`.
+
+---
+
+## 11. Academic Defense Reference (Q&A)
+
+1. **Where does the dataset come from?**  
+   `data.csv` (2,000 rows, 0 missing, 0 duplicates) is **synthetically generated** by `simulator.py` (`seed=42`) using uniform route/vessel/speed/congestion sampling, Gaussian wind/wave distributions, and an analytical delay formula plus Gaussian noise ($\sigma = 0.35\text{ h}$). Because it is synthetic, it does not capture unmodeled real-world disruptions (strikes, customs holds, crane breakdowns) and has no chronological timestamps.
+2. **Why XGBoost?**  
+   Gradient-boosted decision trees handle mixed numerical and one-hot categorical tabular features, capture non-linear threshold effects (such as wind $> 20\text{ kn}$ and wave height $> 1.5\text{ m}$), support L1/L2 regularization, run sub-millisecond inference, and provide native **TreeSHAP** (`pred_contribs=True`) and **Quantile Regression** (`reg:quantileerror`).
+3. **How is prediction uncertainty handled?**  
+   Three quantile models (`model_p10.json`, `model_p50.json`, `model_p90.json`) trained with `objective="reg:quantileerror"` produce an **80% nominal prediction interval** (`P10–P90`), validated on the 400-row held-out test set (**83.2% empirical coverage**, mean width `1.45 h`). It is explicitly labeled a **prediction interval**, not a confidence interval.
+4. **Why does port congestion dominate feature importance?**  
+   Both Pearson correlation ($r = 0.9411$) and held-out permutation importance (`1.7871` vs. `0.1142` for wave height) confirm that `port_congestion_level` genuinely dominates `actual_delay_hours` because `simulator.py` assigns `congestion * 10.0` linearly across `[0, 1]`, whereas weather and speed penalties only activate above thresholds.
+5. **Is Live Tracking real-time AIS?**  
+   **No.** Live Tracking renders **simulated vessel playback** along verified static port coordinates and maritime waypoints (including the Strait of Gibraltar). No live AIS telemetry feed is connected.

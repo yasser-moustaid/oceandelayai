@@ -1,4 +1,4 @@
-"""Dashboard Streamlit et Folium pour OceanDelay AI."""
+"""Streamlit and Folium prototype dashboard for OceanDelay AI."""
 
 from __future__ import annotations
 
@@ -56,29 +56,29 @@ def payload(origin: str, destination: str, speed: float, vessel_type: str,
 
 st.set_page_config(page_title="OceanDelay AI", layout="wide")
 st.title("OceanDelay AI")
-st.caption("Prédiction du retard et visualisation des routes Tanger Med - Casablanca - Dakar")
+st.caption("Maritime delay prediction and route visualization: Tanger Med - Casablanca - Dakar")
 
 with st.sidebar:
-    st.header("Scénario du navire")
-    origin = st.selectbox("Origine", PORTS, index=0)
+    st.header("Voyage Scenario")
+    origin = st.selectbox("Origin", PORTS, index=0)
     destination_options = [port for port in PORTS if port != origin]
     destination = st.selectbox("Destination", destination_options)
-    vessel_type = st.selectbox("Type de navire", ["Container", "Tanker", "Ro-Ro"])
-    speed = st.slider("Vitesse (noeuds)", 12.0, 22.0, 18.0)
-    wind = st.slider("Vent (noeuds)", 0.0, 50.0, 18.0)
-    wave = st.slider("Houle (m)", 0.1, 5.0, 1.8)
-    congestion = st.slider("Congestion du port", 0.0, 1.0, 0.35)
+    vessel_type = st.selectbox("Vessel Type", ["Container", "Tanker", "Ro-Ro"])
+    speed = st.slider("Vessel Speed (knots)", 12.0, 22.0, 18.0)
+    wind = st.slider("Wind Speed (knots)", 0.0, 50.0, 18.0)
+    wave = st.slider("Wave Height (m)", 0.1, 5.0, 1.8)
+    congestion = st.slider("Port Congestion Level", 0.0, 1.0, 0.35)
 
 data = payload(origin, destination, speed, vessel_type, wind, wave, congestion)
 points = route_points(origin, destination)
 center = ((points[0][0] + points[-1][0]) / 2, (points[0][1] + points[-1][1]) / 2)
 map_view = folium.Map(location=center, zoom_start=4, tiles="OpenStreetMap")
-folium.PolyLine(points, color="#1565c0", weight=4, tooltip="Itinéraire prévu").add_to(map_view)
+folium.PolyLine(points, color="#1565c0", weight=4, tooltip="Planned corridor").add_to(map_view)
 for port, coordinates in COORDINATES.items():
     folium.Marker(coordinates, tooltip=port, icon=folium.Icon(color="blue")).add_to(map_view)
 folium.Marker(
     points[len(points) // 2],
-    tooltip="Navire sélectionné",
+    tooltip="Selected vessel",
     icon=folium.Icon(color="red", icon="ship", prefix="fa"),
 ).add_to(map_view)
 
@@ -86,21 +86,21 @@ left, right = st.columns([1.5, 1])
 with left:
     st_folium(map_view, width=850, height=560, returned_objects=[])
 with right:
-    st.subheader("Résultats")
-    if st.button("Prédire et expliquer", type="primary"):
+    st.subheader("Prediction Results")
+    if st.button("Predict & Explain", type="primary"):
         try:
             prediction = requests.post(f"{API_URL}/predict", json=data, timeout=10)
             prediction.raise_for_status()
             result = prediction.json()
-            st.metric("Retard prédit", f"{result['predicted_delay_hours']:.2f} h")
-            st.metric("Durée ETA totale", f"{result['eta_hours']:.2f} h")
+            st.metric("Predicted Delay", f"{result['predicted_delay_hours']:.2f} h")
+            st.metric("Total ETA", f"{result['eta_hours']:.2f} h")
 
             explanation = requests.post(f"{API_URL}/explain", json=data, timeout=30)
             explanation.raise_for_status()
             details = explanation.json()
-            st.markdown("**Explication**")
+            st.markdown("**AI Explanation**")
             st.write(details["explanation"])
-            st.markdown("**Facteurs XGBoost**")
+            st.markdown("**Local TreeSHAP Drivers**")
             st.json(details["factors"])
         except requests.RequestException as exc:
-            st.error(f"API inaccessible: {exc}")
+            st.error(f"API unreachable: {exc}")

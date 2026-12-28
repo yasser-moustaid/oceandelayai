@@ -82,8 +82,20 @@ input[type='range'].od-slider::-moz-range-thumb {
 }
 
 .od-leaflet-map .leaflet-control-scale {
-  margin-bottom: 10px !important;
-  margin-left: 10px !important;
+  margin-bottom: 14px !important;
+  margin-left: 12px !important;
+}
+
+.od-leaflet-map .leaflet-top.leaflet-left {
+  margin-top: 8px;
+  margin-left: 8px;
+}
+
+.od-leaflet-map .leaflet-control-attribution {
+  max-width: 65%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .od-leaflet-map .leaflet-control-scale-line {

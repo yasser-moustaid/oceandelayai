@@ -14,97 +14,24 @@ Authentication is optional and controlled by the `OCEANDELAY_API_KEY` environmen
 ## Endpoints
 
 ### `GET /health`
-
-Checks service availability and whether `model.json` is loaded.
-
-**Response (`200 OK`)**
+Returns service, primary model, quantile model, and version status:
 ```json
 {
   "status": "ok",
-  "model": "loaded"
+  "model": "loaded",
+  "quantile_models": "loaded",
+  "version": "1.1.0"
 }
 ```
-If `model.json` is missing, `"model"` is `"missing"` and prediction endpoints return `503 Service Unavailable`.
 
----
+### `GET /evaluation`
+Returns the held-out test set evaluation report (`evaluation_report.json`) including `MAE`, `RMSE`, `MAPE` (with near-zero threshold handling), `R²`, `prediction_interval` empirical coverage, `residual_summary` histogram, `feature_analysis` (permutation importance, gain, target correlation), and 400 `held_out_points`.
+
+### `GET /metadata`
+Returns model metadata and dataset provenance (`model_metadata.json`): algorithm, XGBoost version, model version, training/evaluation timestamps, dataset size, feature counts, missing values, and duplicate count.
 
 ### `POST /predict`
-
-Predicts voyage delay (`predicted_delay_hours`) and total arrival duration (`eta_hours`).
-
-**Request Body (`VoyageInput`)**
-
-| Field | Type | Constraints | Description |
-| :--- | :--- | :--- | :--- |
-| `origin` | `string` | One of `Tanger Med`, `Casablanca`, `Dakar` | Departure port |
-| `destination` | `string` | Must differ from `origin` | Arrival port |
-| `distance_nm` | `float` | `> 0`, matches `DISTANCES_NM[(origin, destination)]` ($\pm 0.01$) | Corridor distance in nautical miles |
-| `vessel_speed_knots` | `float` | `> 0` | Cruising speed in knots |
-| `vessel_type` | `string` | `Container`, `Tanker`, or `Ro-Ro` | Commercial vessel class |
-| `wind_speed_knots` | `float` | `>= 0` | Forecast marine wind speed (knots) |
-| `wave_height_m` | `float` | `>= 0` | Significant wave height (meters) |
-| `port_congestion_level` | `float` | `0.0` to `1.0` | Normalized destination congestion index |
-
-**Example Request**
-```json
-{
-  "origin": "Tanger Med",
-  "destination": "Casablanca",
-  "distance_nm": 280.0,
-  "vessel_speed_knots": 18.0,
-  "vessel_type": "Container",
-  "wind_speed_knots": 22.0,
-  "wave_height_m": 2.4,
-  "port_congestion_level": 0.65
-}
-```
-
-**Response (`200 OK`)**
-```json
-{
-  "predicted_delay_hours": 7.98,
-  "eta_hours": 23.54
-}
-```
-
-**Error Responses**
-- `400 Bad Request`: Unknown port pair or `distance_nm` does not match the corridor distance.
-- `401 Unauthorized`: Invalid or missing `X-API-Key` when `OCEANDELAY_API_KEY` is configured.
-- `422 Unprocessable Entity`: Pydantic field validation failed.
-- `503 Service Unavailable`: `model.json` or `features.json` is missing.
-
----
+Returns `predicted_delay_hours`, `eta_hours`, and `prediction_interval` (`p10_delay_hours`, `p50_delay_hours`, `p90_delay_hours`, `p10_eta_hours`, `p90_eta_hours`, `nominal_coverage`, `empirical_coverage`).
 
 ### `POST /explain`
-
-Computes predicted delay, returns the top 5 non-zero XGBoost feature importances paired with the voyage's encoded feature values, and generates a French explanation (up to 3 sentences).
-
-- Uses OpenAI `gpt-4o-mini` when `OPENAI_API_KEY` is configured.
-- Automatically falls back to `fallback_explanation()` when `OPENAI_API_KEY` is absent or an `OpenAIError` occurs.
-
-**Request Body**: Same `VoyageInput` JSON schema as `POST /predict`.
-
-**Response (`200 OK`)**
-```json
-{
-  "predicted_delay_hours": 7.98,
-  "factors": [
-    {
-      "feature": "port_congestion_level",
-      "importance": 0.8441519141197205,
-      "value": 0.65
-    },
-    {
-      "feature": "wave_height_m",
-      "importance": 0.0717526525259018,
-      "value": 2.4
-    },
-    {
-      "feature": "wind_speed_knots",
-      "importance": 0.02498791180551052,
-      "value": 22.0
-    }
-  ],
-  "explanation": "Le retard prédit est de 8.0 heure(s)..."
-}
-```
+Computes exact local **XGBoost TreeSHAP** (`pred_contribs=True`) feature attributions (`contribution_hours`, `direction`, `importance`, `value`), `base_value_hours`, `xai_method`, `explanation_engine`, and a concise **English** operational summary (via OpenAI `gpt-4o-mini` if `OPENAI_API_KEY` is set, or the Local Explainability Engine).

@@ -1,7 +1,9 @@
 import type {
   EvaluatedSampleRow,
+  EvaluationReport,
   ExplainResponse,
   HistoricalVoyageRow,
+  ModelMetadata,
   PredictResponse,
   VoyageInput,
 } from '../types/voyage';
@@ -59,12 +61,31 @@ export async function requestExplanation(payload: VoyageInput): Promise<ExplainR
   return (await resp.json()) as ExplainResponse;
 }
 
+export async function fetchEvaluationReport(): Promise<EvaluationReport | null> {
+  try {
+    const resp = await fetch(`${API_BASE}/evaluation`);
+    if (!resp.ok) return null;
+    return (await resp.json()) as EvaluationReport;
+  } catch {
+    return null;
+  }
+}
+
+export async function fetchModelMetadata(): Promise<ModelMetadata | null> {
+  try {
+    const resp = await fetch(`${API_BASE}/metadata`);
+    if (!resp.ok) return null;
+    return (await resp.json()) as ModelMetadata;
+  } catch {
+    return null;
+  }
+}
+
 export async function evaluateSampleViaApi(
   rows: HistoricalVoyageRow[],
   sampleSize = 40,
 ): Promise<EvaluatedSampleRow[]> {
   if (rows.length === 0) return [];
-  // Deterministic stride sampling so repeated evaluations are reproducible
   const step = Math.max(1, Math.floor(rows.length / sampleSize));
   const picked: HistoricalVoyageRow[] = [];
   for (let i = 0; i < rows.length && picked.length < sampleSize; i += step) {

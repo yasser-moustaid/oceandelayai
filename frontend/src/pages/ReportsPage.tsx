@@ -4,7 +4,12 @@ import { EmptyState } from '../components/EmptyState';
 import { StatusBadge } from '../components/StatusBadge';
 import { FEATURE_LABELS, getRouteWaypoints } from '../config/contract';
 import { downloadPredictionPdf } from '../services/pdfReport';
-import type { PageId, PredictionRecord } from '../types/voyage';
+import type {
+  EvaluationReport,
+  ModelMetadata,
+  PageId,
+  PredictionRecord,
+} from '../types/voyage';
 import {
   formatDistance,
   formatSpeed,
@@ -15,10 +20,18 @@ import {
 interface ReportsPageProps {
   history: PredictionRecord[];
   units: UnitPreferences;
+  evaluationReport: EvaluationReport | null;
+  modelMetadata: ModelMetadata | null;
   onNavigate: (page: PageId) => void;
 }
 
-export function ReportsPage({ history, units, onNavigate }: ReportsPageProps) {
+export function ReportsPage({
+  history,
+  units,
+  evaluationReport,
+  modelMetadata,
+  onNavigate,
+}: ReportsPageProps) {
   const [selectedIdx, setSelectedIdx] = useState(0);
 
   if (history.length === 0) {
@@ -47,7 +60,22 @@ export function ReportsPage({ history, units, onNavigate }: ReportsPageProps) {
   const waypoints = getRouteWaypoints(payload.origin, payload.destination);
 
   const handleDownloadJson = () => {
-    const blob = new Blob([JSON.stringify(record, null, 2)], {
+    const exportBundle = {
+      report_id: `RPT-${record.runId}`,
+      generated_at: new Date().toISOString(),
+      voyage: record,
+      model_metadata: modelMetadata,
+      evaluation_summary: evaluationReport
+        ? {
+            model_version: evaluationReport.model_version,
+            evaluated_at: evaluationReport.evaluated_at,
+            sample_count: evaluationReport.sample_count,
+            metrics: evaluationReport.metrics,
+            prediction_interval: evaluationReport.prediction_interval,
+          }
+        : null,
+    };
+    const blob = new Blob([JSON.stringify(exportBundle, null, 2)], {
       type: 'application/json',
     });
     const url = URL.createObjectURL(blob);
@@ -84,7 +112,7 @@ export function ReportsPage({ history, units, onNavigate }: ReportsPageProps) {
           <div className="flex items-center gap-2.5">
             <button
               type="button"
-              onClick={() => downloadPredictionPdf(record)}
+              onClick={() => downloadPredictionPdf(record, evaluationReport, modelMetadata)}
               className="inline-flex items-center gap-2 rounded-lg bg-[#0F4C81] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#163A5F]"
             >
               <FileText className="h-3.5 w-3.5" />

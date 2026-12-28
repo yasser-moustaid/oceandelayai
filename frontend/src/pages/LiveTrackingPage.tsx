@@ -240,7 +240,7 @@ function createPortAnchorIcon(color: string, label: string, darkTheme: boolean):
             <path d="M5 12H2a10 10 0 0 0 20 0h-3"></path>
           </svg>
         </div>
-        <span style="position:absolute;top:31px;left:50%;transform:translateX(-50%);white-space:nowrap;background:${labelBg};color:${labelColor};font-size:10px;font-weight:600;padding:1px 6px;border-radius:4px;border:1px solid ${labelBorder};box-shadow:0 2px 6px rgba(15,23,42,0.18);">${label}</span>
+        <span style="position:absolute;top:33px;left:50%;transform:translateX(-50%);white-space:nowrap;background:${labelBg};color:${labelColor};font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:5px;border:1px solid ${labelBorder};box-shadow:0 2px 6px rgba(15,23,42,0.18);">${label}</span>
       </div>
     `,
   });
@@ -336,9 +336,6 @@ export function LiveTrackingPage({
     : form.wave_height_m;
 
   const theoreticalHours = activeSpeedKnots > 0 ? distanceNm / activeSpeedKnots : 0;
-  const totalTripHours = matchingPrediction
-    ? matchingPrediction.etaHours
-    : theoreticalHours;
 
   const delayStatus = matchingPrediction
     ? classifyDelay(matchingPrediction.predictedDelayHours)
@@ -526,12 +523,9 @@ export function LiveTrackingPage({
 
       if (isOrigin || isDest) {
         const markerColor = isOrigin ? '#059669' : '#0F4C81';
+        const fullLabel = `${isOrigin ? 'Origin' : 'Destination'}: ${portName} (${meta.code})`;
         L.marker(coords, {
-          icon: createPortAnchorIcon(
-            markerColor,
-            `${meta.code} · ${isOrigin ? 'Origin' : 'Dest'}`,
-            isDarkTheme,
-          ),
+          icon: createPortAnchorIcon(markerColor, fullLabel, isDarkTheme),
           zIndexOffset: 200,
         })
           .bindPopup(popupHtml)
@@ -700,9 +694,14 @@ export function LiveTrackingPage({
 
   const coveredNm = distanceNm * progress;
   const remainingNm = Math.max(0, distanceNm - coveredNm);
-  const elapsedHours = totalTripHours * progress;
-  const remainingHours = Math.max(0, totalTripHours - elapsedHours);
+  const predictedDelayHours = matchingPrediction ? matchingPrediction.predictedDelayHours : 0;
+  const totalEtaHours = theoreticalHours + predictedDelayHours;
+  const elapsedHours = totalEtaHours * progress;
+  const remainingBaseTransitHours = activeSpeedKnots > 0 ? remainingNm / activeSpeedKnots : 0;
+  const remainingDelayHours = predictedDelayHours * (1 - progress);
+  const remainingTotalEtaHours = remainingBaseTransitHours + remainingDelayHours;
   const currentLeg = legs[vesselState.activeLegIndex];
+  const completionPct = (progress * 100).toFixed(1);
 
   return (
     <div className="space-y-4">
@@ -839,56 +838,18 @@ export function LiveTrackingPage({
             </div>
           </div>
 
-          {/* Map Canvas + Overlays */}
-          <div className="od-leaflet-map relative">
-            <div
-              ref={mapContainerRef}
-              className={`w-full transition-all duration-200 ${
-                isExpanded ? 'h-[600px]' : 'h-[490px]'
-              }`}
-            />
+            {/* Map Canvas + Non-Overlapping Legend */}
+            <div className="od-leaflet-map relative">
+              <div
+                ref={mapContainerRef}
+                className={`w-full transition-all duration-200 ${
+                  isExpanded ? 'h-[560px]' : 'h-[450px]'
+                }`}
+              />
 
-            {/* Floating Live Telemetry HUD */}
-            <div className="pointer-events-none absolute left-3 top-3 z-[500] hidden sm:block">
-              <div className="pointer-events-auto rounded-lg border border-slate-200/90 bg-white/95 px-3 py-2 text-[11px] shadow-lg backdrop-blur">
-                <div className="mb-1 flex items-center gap-2 border-b border-slate-200 pb-1">
-                  <Ship className="h-3.5 w-3.5 text-[#0F4C81]" />
-                  <span className="font-semibold text-slate-900">
-                    {activeVesselType} · {formatSpeed(activeSpeedKnots, units.speed)}
-                  </span>
-                  <span className="ml-auto font-mono text-[10px] text-slate-500">
-                    {vesselState.bearingDeg.toFixed(0)}° {compassCardinal(vesselState.bearingDeg)}
-                  </span>
-                </div>
-                <div className="grid grid-cols-3 gap-3 tabular-nums">
-                  <div>
-                    <span className="text-[10px] text-slate-500">Coords</span>
-                    <div className="font-mono text-[10.5px] font-semibold text-slate-800">
-                      {vesselState.position[0].toFixed(2)}°, {vesselState.position[1].toFixed(2)}°
-                    </div>
-                  </div>
-                  <div>
-                    <span className="text-[10px] text-slate-500">Wind / Wave</span>
-                    <div className="flex items-center gap-1 font-semibold text-slate-800">
-                      <Wind className="h-3 w-3 text-slate-400" />
-                      <span>{formatSpeed(activeWindKnots, units.speed)}</span>
-                      <Waves className="ml-0.5 h-3 w-3 text-slate-400" />
-                      <span>{formatWaveHeight(activeWaveM, units.wave)}</span>
-                    </div>
-                  </div>
-                  <div>
-                    <span className="text-[10px] text-slate-500">Progress</span>
-                    <div className="font-semibold text-[#0F4C81]">
-                      {(progress * 100).toFixed(1)}% ({formatDistance(coveredNm, units.distance)})
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Collapsible Floating Map Legend */}
-            {showLegend && (
-              <div className="pointer-events-auto absolute right-3 top-3 z-[500] w-60 rounded-lg border border-slate-200 bg-white/95 p-3 text-[11px] shadow-lg backdrop-blur">
+              {/* Collapsible Floating Map Legend (top-right, clear of top-left zoom & bottom-left scale) */}
+              {showLegend && (
+                <div className="pointer-events-auto absolute right-3 top-3 z-[450] w-60 rounded-lg border border-slate-200 bg-white/95 p-3 text-[11px] shadow-lg backdrop-blur">
                 <div className="mb-2 text-[10px] font-semibold uppercase tracking-wider text-slate-500">
                   Trajectory Legend
                 </div>
@@ -929,8 +890,55 @@ export function LiveTrackingPage({
             )}
           </div>
 
-          {/* Trajectory Playback & Scrubber Dock */}
-          <div className="border-t border-slate-200 bg-slate-50/90 px-4 py-3">
+            {/* Live Vessel Telemetry & Simulated Weather Bar (Zero Map Control Overlap) */}
+            <div className="grid grid-cols-2 gap-3 border-t border-slate-200 bg-white px-4 py-2.5 text-xs tabular-nums sm:grid-cols-5">
+              <div>
+                <span className="text-[10px] font-medium uppercase tracking-wider text-slate-400">
+                  Vessel Speed
+                </span>
+                <div className="mt-0.5 flex items-center gap-1.5 font-semibold text-slate-900">
+                  <Ship className="h-3.5 w-3.5 text-[#0F4C81]" />
+                  <span>{activeVesselType} · {formatSpeed(activeSpeedKnots, units.speed)}</span>
+                </div>
+              </div>
+              <div>
+                <span className="text-[10px] font-medium uppercase tracking-wider text-slate-400">
+                  Position &amp; Heading
+                </span>
+                <div className="mt-0.5 font-mono text-[11px] font-semibold text-slate-800">
+                  {vesselState.position[0].toFixed(2)}°, {vesselState.position[1].toFixed(2)}° · {vesselState.bearingDeg.toFixed(0)}° {compassCardinal(vesselState.bearingDeg)}
+                </div>
+              </div>
+              <div>
+                <span className="text-[10px] font-medium uppercase tracking-wider text-slate-400">
+                  Simulated Wind Speed
+                </span>
+                <div className="mt-0.5 flex items-center gap-1 font-semibold text-slate-800">
+                  <Wind className="h-3.5 w-3.5 text-slate-400" />
+                  <span>{formatSpeed(activeWindKnots, units.speed)}</span>
+                </div>
+              </div>
+              <div>
+                <span className="text-[10px] font-medium uppercase tracking-wider text-slate-400">
+                  Simulated Wave Height
+                </span>
+                <div className="mt-0.5 flex items-center gap-1 font-semibold text-slate-800">
+                  <Waves className="h-3.5 w-3.5 text-slate-400" />
+                  <span>{formatWaveHeight(activeWaveM, units.wave)}</span>
+                </div>
+              </div>
+              <div>
+                <span className="text-[10px] font-medium uppercase tracking-wider text-slate-400">
+                  Operational Progress
+                </span>
+                <div className="mt-0.5 font-semibold text-[#0F4C81]">
+                  Leg {vesselState.activeLegIndex + 1}/{legs.length} · {completionPct}%
+                </div>
+              </div>
+            </div>
+
+            {/* Trajectory Playback & Scrubber Dock */}
+            <div className="border-t border-slate-200 bg-slate-50/90 px-4 py-3">
             <div className="flex flex-wrap items-center gap-3">
               {/* Play / Pause & Reset */}
               <div className="flex items-center gap-1.5">
@@ -976,18 +984,18 @@ export function LiveTrackingPage({
               <div className="min-w-[180px] flex-1">
                 <div className="mb-1 flex items-center justify-between text-[11px] tabular-nums text-slate-600">
                   <span>
-                    Traveled:{' '}
+                    Completed:{' '}
                     <strong className="text-slate-900">
                       {formatDistance(coveredNm, units.distance)}
                     </strong>{' '}
-                    ({elapsedHours.toFixed(1)} h)
+                    ({elapsedHours.toFixed(2)} h elapsed)
                   </span>
                   <span>
                     Remaining:{' '}
                     <strong className="text-[#0F4C81]">
                       {formatDistance(remainingNm, units.distance)}
                     </strong>{' '}
-                    ({remainingHours.toFixed(1)} h)
+                    ({remainingTotalEtaHours.toFixed(2)} h ETA left)
                   </span>
                 </div>
                 <input
@@ -1198,36 +1206,98 @@ export function LiveTrackingPage({
             </div>
           </section>
 
-          {/* Estimated Arrival Info */}
+          {/* Operational Progress & Consistent ETA Model */}
           <section className="rounded-xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
-            <div className="mb-3 flex items-center gap-2">
-              <MapPin className="h-4 w-4 text-[#0F4C81]" />
-              <h2 className="text-sm font-semibold text-slate-900">
-                Estimated Arrival Info
-              </h2>
+            <div className="mb-3 flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <MapPin className="h-4 w-4 text-[#0F4C81]" />
+                <h2 className="text-sm font-semibold text-slate-900">
+                  Operational Progress &amp; ETA
+                </h2>
+              </div>
+              <span className="rounded-full bg-[#EFF6FF] px-2.5 py-0.5 text-[11px] font-semibold tabular-nums text-[#0F4C81]">
+                Leg {vesselState.activeLegIndex + 1} / {legs.length} · {completionPct}%
+              </span>
+            </div>
+
+            <div className="mb-3">
+              <div className="mb-1 flex justify-between text-[11px] text-slate-600 tabular-nums">
+                <span>
+                  {currentLeg ? `${currentLeg.fromLabel} → ${currentLeg.toLabel}` : `${origin} → ${destination}`}
+                </span>
+                <span className="font-semibold text-slate-900">
+                  {formatDistance(remainingNm, units.distance)} Remaining
+                </span>
+              </div>
+              <div className="h-2 w-full overflow-hidden rounded-full bg-slate-200">
+                <div
+                  className="h-full rounded-full bg-cyan-500 transition-all duration-100"
+                  style={{ width: `${completionPct}%` }}
+                />
+              </div>
+            </div>
+
+            <div className="space-y-2.5 text-xs tabular-nums">
+              <div className="rounded-lg border border-slate-200 bg-slate-50/80 p-3">
+                <div className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+                  Total Voyage
+                </div>
+                <div className="grid grid-cols-2 gap-y-1">
+                  <span className="text-slate-500">Total Distance</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {formatDistance(distanceNm, units.distance)}
+                  </span>
+                  <span className="text-slate-500">Base Transit</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {theoreticalHours.toFixed(2)} h
+                  </span>
+                  <span className="text-slate-500">Predicted Total Delay</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {matchingPrediction ? `${predictedDelayHours.toFixed(2)} h` : 'Not predicted'}
+                  </span>
+                  <span className="font-semibold text-slate-700">Total Voyage ETA</span>
+                  <span className="text-right font-semibold text-[#0F4C81]">
+                    {totalEtaHours.toFixed(2)} h
+                  </span>
+                </div>
+              </div>
+
+              <div className="rounded-lg border border-cyan-200 bg-cyan-50/40 p-3">
+                <div className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-cyan-800">
+                  Current Voyage Progress
+                </div>
+                <div className="grid grid-cols-2 gap-y-1">
+                  <span className="text-slate-600">Distance Completed</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {formatDistance(coveredNm, units.distance)} ({completionPct}%)
+                  </span>
+                  <span className="text-slate-600">Elapsed Time</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {elapsedHours.toFixed(2)} h
+                  </span>
+                  <span className="text-slate-600">Remaining Base Transit</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {remainingBaseTransitHours.toFixed(2)} h
+                  </span>
+                  <span className="text-slate-600">Remaining Est. Delay</span>
+                  <span className="text-right font-medium text-slate-900">
+                    {matchingPrediction ? `${remainingDelayHours.toFixed(2)} h` : '0.00 h'}
+                  </span>
+                  <span className="font-semibold text-cyan-900">Remaining Arrival Time</span>
+                  <span className="text-right font-semibold text-cyan-800">
+                    {remainingTotalEtaHours.toFixed(2)} h
+                  </span>
+                </div>
+              </div>
             </div>
 
             {matchingPrediction ? (
-              <div className="space-y-3">
+              <div className="mt-3 space-y-2">
                 <div className="flex items-center justify-between">
                   <span className="text-xs text-slate-600">
-                    Run {matchingPrediction.runId} ({matchingPrediction.payload.vessel_type})
+                    Voyage {matchingPrediction.runId} ({matchingPrediction.payload.vessel_type})
                   </span>
                   <StatusBadge delayHours={matchingPrediction.predictedDelayHours} />
-                </div>
-                <div className="grid grid-cols-2 gap-3 rounded-lg border border-slate-200 bg-slate-50/80 p-3 text-xs tabular-nums">
-                  <div>
-                    <span className="text-slate-500">Predicted Delay</span>
-                    <div className="mt-0.5 text-base font-semibold text-slate-900">
-                      {matchingPrediction.predictedDelayHours.toFixed(2)} h
-                    </div>
-                  </div>
-                  <div>
-                    <span className="text-slate-500">Total ETA</span>
-                    <div className="mt-0.5 text-base font-semibold text-[#0F4C81]">
-                      {matchingPrediction.etaHours.toFixed(2)} h
-                    </div>
-                  </div>
                 </div>
                 <button
                   type="button"
@@ -1239,19 +1309,21 @@ export function LiveTrackingPage({
                 </button>
               </div>
             ) : (
-              <EmptyState
-                title="No Prediction for This Corridor"
-                description="Generate a prediction in Voyage Planner for this route to display estimated delay and arrival duration."
-                action={
-                  <button
-                    type="button"
-                    onClick={() => onNavigate('planner')}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#0F4C81] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-[#163A5F]"
-                  >
-                    <span>Open Voyage Planner</span>
-                  </button>
-                }
-              />
+              <div className="mt-3">
+                <EmptyState
+                  title="No Delay Prediction for This Corridor"
+                  description="Run Voyage Planner for this route to include predicted delay in the Total and Remaining ETA."
+                  action={
+                    <button
+                      type="button"
+                      onClick={() => onNavigate('planner')}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#0F4C81] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-[#163A5F]"
+                    >
+                      <span>Open Voyage Planner</span>
+                    </button>
+                  }
+                />
+              </div>
             )}
           </section>
         </div>

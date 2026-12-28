@@ -18,7 +18,9 @@ import { EmptyState } from '../components/EmptyState';
 import { KpiCard } from '../components/KpiCard';
 import type {
   EvaluatedSampleRow,
+  EvaluationReport,
   HistoricalVoyageRow,
+  ModelMetadata,
 } from '../types/voyage';
 
 interface AnalyticsPageProps {
@@ -26,6 +28,8 @@ interface AnalyticsPageProps {
   evaluatedSample: EvaluatedSampleRow[];
   evaluatingSample: boolean;
   onRunSampleEvaluation: () => Promise<void>;
+  evaluationReport: EvaluationReport | null;
+  modelMetadata: ModelMetadata | null;
 }
 
 const TOOLTIP_STYLE = {
@@ -70,9 +74,12 @@ export function AnalyticsPage({
   evaluatedSample,
   evaluatingSample,
   onRunSampleEvaluation,
+  evaluationReport,
+  modelMetadata,
 }: AnalyticsPageProps) {
   const [routeFilter, setRouteFilter] = useState<string>('All Routes');
   const [vesselFilter, setVesselFilter] = useState<string>('All Vessel Types');
+  const [congestionFilter, setCongestionFilter] = useState<string>('All Levels');
   const [congestionTab, setCongestionTab] = useState<'bands' | 'scatter'>('bands');
 
   const routes = useMemo(
@@ -86,12 +93,20 @@ export function AnalyticsPage({
 
   const filtered = useMemo(
     () =>
-      dataset.filter(
-        (r) =>
-          (routeFilter === 'All Routes' || r.route === routeFilter) &&
-          (vesselFilter === 'All Vessel Types' || r.vessel_type === vesselFilter),
-      ),
-    [dataset, routeFilter, vesselFilter],
+      dataset.filter((r) => {
+        const matchRoute = routeFilter === 'All Routes' || r.route === routeFilter;
+        const matchVessel =
+          vesselFilter === 'All Vessel Types' || r.vessel_type === vesselFilter;
+        const matchCongestion =
+          congestionFilter === 'All Levels' ||
+          (congestionFilter === 'Low (< 0.35)' && r.port_congestion_level < 0.35) ||
+          (congestionFilter === 'Moderate (0.35 - 0.70)' &&
+            r.port_congestion_level >= 0.35 &&
+            r.port_congestion_level < 0.7) ||
+          (congestionFilter === 'High (>= 0.70)' && r.port_congestion_level >= 0.7);
+        return matchRoute && matchVessel && matchCongestion;
+      }),
+    [dataset, routeFilter, vesselFilter, congestionFilter],
   );
 
   const analytics = useMemo(() => {
@@ -190,9 +205,58 @@ export function AnalyticsPage({
 
   return (
     <div className="space-y-5">
+      {/* Dataset Quality & Provenance Summary */}
+      <section className="rounded-xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-sm font-semibold text-slate-900">
+              Dataset Quality &amp; Provenance Summary
+            </h2>
+            <p className="text-xs text-slate-500">
+              Verified schema and integrity metrics for the loaded training/evaluation dataset
+            </p>
+          </div>
+          <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800 ring-1 ring-amber-600/20">
+            {modelMetadata?.is_synthetic_data !== false
+              ? 'Synthetic Dataset (simulator.py)'
+              : 'Historical Dataset'}
+          </span>
+        </div>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+          {[
+            ['Total Records', dataset.length.toLocaleString()],
+            ['Input Features', String(modelMetadata?.num_raw_features ?? 8)],
+            ['Target Variable', modelMetadata?.target_column ?? 'actual_delay_hours'],
+            ['Missing Values', String(modelMetadata?.missing_values ?? 0)],
+            ['Duplicate Rows', String(modelMetadata?.duplicate_records ?? 0)],
+            [
+              'Quality Status',
+              (modelMetadata?.missing_values ?? 0) === 0 &&
+              (modelMetadata?.duplicate_records ?? 0) === 0
+                ? 'Clean (Verified)'
+                : 'Needs Review',
+            ],
+            ['Timestamps', 'None (Synthetic)'],
+          ].map(([k, v]) => (
+            <div
+              key={k}
+              className="rounded-lg border border-slate-200 bg-slate-50/80 px-3 py-2"
+            >
+              <div className="text-[10px] font-medium uppercase tracking-wider text-slate-500">
+                {k}
+              </div>
+              <div className="mt-0.5 truncate text-xs font-semibold tabular-nums text-slate-900">
+                {v}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Filter Bar */}
       <section className="rounded-xl border border-slate-200/90 bg-white p-4 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           <div>
             <label className="mb-1.5 block text-xs font-medium text-slate-600">
               Route Filter
@@ -226,9 +290,33 @@ export function AnalyticsPage({
               ))}
             </select>
           </div>
+
+          <div>
+            <label className="mb-1.5 block text-xs font-medium text-slate-600">
+              Congestion Level Filter
+            </label>
+            <select
+              value={congestionFilter}
+              onChange={(e) => setCongestionFilter(e.target.value)}
+              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-slate-900 focus:border-[#0F4C81] focus:outline-none"
+            >
+              {['All Levels', 'Low (< 0.35)', 'Moderate (0.35 - 0.70)', 'High (>= 0.70)'].map(
+                (c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ),
+              )}
+            </select>
+          </div>
         </div>
-        <div className="mt-2.5 text-[11px] tabular-nums text-slate-500">
-          Showing {filtered.length.toLocaleString()} of {dataset.length.toLocaleString()} historical voyage records
+        <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] tabular-nums text-slate-500">
+          <span>
+            Showing {filtered.length.toLocaleString()} of {dataset.length.toLocaleString()} historical voyage records
+          </span>
+          <span>
+            Monthly &amp; seasonal time-series trends are omitted because synthetic records do not carry sailing dates.
+          </span>
         </div>
       </section>
 
@@ -448,7 +536,175 @@ export function AnalyticsPage({
         </section>
       </div>
 
-      {/* Row 3: Live Model Performance & Predicted vs Actual */}
+      {/* Row 3: Held-Out Model Evaluation & Residual Analysis */}
+      {evaluationReport && (
+        <section className="rounded-xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="text-sm font-semibold text-slate-900">
+                Held-Out Model Evaluation ({evaluationReport.sample_count} Test Voyages)
+              </h2>
+              <p className="text-xs text-slate-500">
+                Model v{evaluationReport.model_version} · {evaluationReport.split} · Evaluated{' '}
+                {evaluationReport.evaluated_at.replace('T', ' ').replace('Z', ' UTC')}
+              </p>
+            </div>
+            <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-600/20">
+              P10–P90 Coverage: {(evaluationReport.prediction_interval.empirical_coverage * 100).toFixed(1)}%
+            </span>
+          </div>
+
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <KpiCard
+              label="MAE (Test Set)"
+              value={`${evaluationReport.metrics.mae_hours.toFixed(3)} h`}
+              subtext="Mean Absolute Error"
+              accent="cyan"
+            />
+            <KpiCard
+              label="RMSE (Test Set)"
+              value={`${evaluationReport.metrics.rmse_hours.toFixed(3)} h`}
+              subtext="Root Mean Squared Error"
+            />
+            <KpiCard
+              label="MAPE (Test Set)"
+              value={
+                evaluationReport.metrics.mape_pct !== null
+                  ? `${evaluationReport.metrics.mape_pct.toFixed(2)}%`
+                  : 'N/A'
+              }
+              subtext={`Excludes ${evaluationReport.metrics.mape_details.excluded_near_zero} rows < ${evaluationReport.metrics.mape_details.threshold_hours}h`}
+            />
+            <KpiCard
+              label="R² Score"
+              value={evaluationReport.metrics.r2_score.toFixed(4)}
+              subtext="Coefficient of Determination"
+              accent="success"
+            />
+          </div>
+
+          <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-2">
+            <div className="h-[270px] rounded-lg border border-slate-200 bg-slate-50/70 p-3">
+              <div className="mb-2 flex items-center justify-between">
+                <span className="text-xs font-medium text-slate-600">
+                  Predicted vs Actual Delay (400 Held-Out Samples)
+                </span>
+                <button
+                  type="button"
+                  onClick={() =>
+                    downloadCsv(
+                      'oceandelay_heldout_eval.csv',
+                      ['route', 'vessel_type', 'actual_delay_hours', 'predicted_delay_hours', 'residual_hours', 'p10_delay_hours', 'p90_delay_hours'],
+                      evaluationReport.held_out_points.map((r) => [
+                        r.route,
+                        r.vessel_type,
+                        r.actual_delay_hours,
+                        r.predicted_delay_hours,
+                        r.residual_hours,
+                        r.p10_delay_hours,
+                        r.p90_delay_hours,
+                      ]),
+                    )
+                  }
+                  title="Download held-out evaluation CSV"
+                  className="inline-flex h-6 w-6 items-center justify-center rounded border border-slate-200 bg-white text-slate-500 transition hover:border-[#0F4C81]/40 hover:text-[#0F4C81]"
+                >
+                  <Download className="h-3 w-3" />
+                </button>
+              </div>
+              <ResponsiveContainer width="100%" height="88%">
+                <ScatterChart margin={{ top: 8, right: 16, bottom: 8, left: -10 }}>
+                  <CartesianGrid stroke="#E2E8F0" />
+                  <XAxis
+                    type="number"
+                    dataKey="actual_delay_hours"
+                    name="Actual Delay"
+                    unit="h"
+                    tick={{ fill: '#64748B', fontSize: 11 }}
+                    stroke="#CBD5E1"
+                  />
+                  <YAxis
+                    type="number"
+                    dataKey="predicted_delay_hours"
+                    name="Predicted Delay"
+                    unit="h"
+                    tick={{ fill: '#64748B', fontSize: 11 }}
+                    stroke="#CBD5E1"
+                  />
+                  <Tooltip
+                    contentStyle={TOOLTIP_STYLE}
+                    formatter={(value: number, name: string) => [`${Number(value).toFixed(2)} hours`, name]}
+                  />
+                  <ReferenceLine
+                    segment={[
+                      { x: 0, y: 0 },
+                      { x: 15, y: 15 },
+                    ]}
+                    stroke="#94A3B8"
+                    strokeDasharray="4 4"
+                  />
+                  <Scatter data={evaluationReport.held_out_points} fill="#0F4C81" fillOpacity={0.65} />
+                </ScatterChart>
+              </ResponsiveContainer>
+            </div>
+
+            <div className="h-[270px] rounded-lg border border-slate-200 bg-slate-50/70 p-3">
+              <div className="mb-2 flex items-center justify-between">
+                <span className="text-xs font-medium text-slate-600">
+                  Residual Distribution (Actual − Predicted, σ = {evaluationReport.residual_summary.std_hours.toFixed(3)} h)
+                </span>
+              </div>
+              <ResponsiveContainer width="100%" height="88%">
+                <BarChart
+                  data={evaluationReport.residual_summary.histogram}
+                  margin={{ top: 8, right: 12, bottom: 8, left: -12 }}
+                >
+                  <CartesianGrid stroke="#E2E8F0" vertical={false} />
+                  <XAxis dataKey="label" tick={{ fill: '#64748B', fontSize: 9.5 }} stroke="#CBD5E1" />
+                  <YAxis tick={{ fill: '#64748B', fontSize: 11 }} stroke="#CBD5E1" />
+                  <Tooltip
+                    contentStyle={TOOLTIP_STYLE}
+                    formatter={(value: number) => [`${value} voyages`, 'Count']}
+                  />
+                  <Bar dataKey="count" name="Voyages" fill="#0D9488" radius={[4, 4, 0, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+
+          {/* Feature Importance & Correlation Audit Table */}
+          <div className="mt-4 overflow-x-auto rounded-lg border border-slate-200">
+            <table className="w-full text-left text-xs">
+              <thead className="border-b border-slate-200 bg-slate-50 text-[11px] uppercase tracking-wider text-slate-500">
+                <tr>
+                  <th className="px-3 py-2 font-semibold">Feature</th>
+                  <th className="px-3 py-2 text-right font-semibold">Permutation Importance</th>
+                  <th className="px-3 py-2 text-right font-semibold">XGBoost Gain</th>
+                  <th className="px-3 py-2 text-right font-semibold">Target Pearson r</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 tabular-nums">
+                {evaluationReport.feature_analysis.slice(0, 8).map((fa) => (
+                  <tr key={fa.feature}>
+                    <td className="px-3 py-2 font-medium text-slate-900">{fa.feature}</td>
+                    <td className="px-3 py-2 text-right font-semibold text-[#0F4C81]">
+                      {fa.permutation_importance_mean.toFixed(4)} ± {fa.permutation_importance_std.toFixed(4)}
+                    </td>
+                    <td className="px-3 py-2 text-right text-slate-700">
+                      {fa.gain_importance.toFixed(4)}
+                    </td>
+                    <td className="px-3 py-2 text-right text-slate-700">
+                      {fa.target_pearson_corr !== null ? fa.target_pearson_corr.toFixed(4) : '—'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {/* Row 4: Interactive Live 40-Sample API Benchmark */}
       <section className="rounded-xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div>

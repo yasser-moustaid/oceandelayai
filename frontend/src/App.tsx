@@ -11,6 +11,8 @@ import { SettingsPage } from './pages/SettingsPage';
 import { VoyagePlannerPage } from './pages/VoyagePlannerPage';
 import {
   evaluateSampleViaApi,
+  fetchEvaluationReport,
+  fetchModelMetadata,
   requestExplanation,
   requestPrediction,
 } from './services/api';
@@ -22,7 +24,9 @@ import {
 } from './utils/units';
 import type {
   EvaluatedSampleRow,
+  EvaluationReport,
   HistoricalVoyageRow,
+  ModelMetadata,
   PageId,
   PlannerFormState,
   PredictionRecord,
@@ -30,6 +34,38 @@ import type {
   WeatherRoutingConfig,
   WhatIfResult,
 } from './types/voyage';
+
+const HISTORY_STORAGE_KEY = 'oceandelay_voyage_history_v1';
+
+function generateVoyageId(): string {
+  const datePart = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+  const randBytes = new Uint8Array(3);
+  window.crypto.getRandomValues(randBytes);
+  const hex = Array.from(randBytes)
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('')
+    .toUpperCase();
+  return `ODV-${datePart}-${hex}`;
+}
+
+function loadSessionHistory(): PredictionRecord[] {
+  try {
+    const raw = window.sessionStorage.getItem(HISTORY_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? (parsed as PredictionRecord[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveSessionHistory(records: PredictionRecord[]): void {
+  try {
+    window.sessionStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(records));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
 
 const DEFAULT_WEATHER_ROUTING: WeatherRoutingConfig = {
   enabled: false,
@@ -53,13 +89,15 @@ export function App() {
   const [activePage, setActivePage] = useState<PageId>('dashboard');
   const [dataset, setDataset] = useState<HistoricalVoyageRow[]>([]);
   const [datasetLoading, setDatasetLoading] = useState<boolean>(true);
+  const [evaluationReport, setEvaluationReport] = useState<EvaluationReport | null>(null);
+  const [modelMetadata, setModelMetadata] = useState<ModelMetadata | null>(null);
 
   const [plannerForm, setPlannerForm] = useState<PlannerFormState>(INPUT_DEFAULTS);
   const [weatherRouting, setWeatherRouting] = useState<WeatherRoutingConfig>(
     DEFAULT_WEATHER_ROUTING,
   );
   const [units, setUnits] = useState<UnitPreferences>(() => loadSavedUnits());
-  const [history, setHistory] = useState<PredictionRecord[]>([]);
+  const [history, setHistory] = useState<PredictionRecord[]>(() => loadSessionHistory());
   const [predicting, setPredicting] = useState<boolean>(false);
   const [predictError, setPredictError] = useState<string | null>(null);
 
@@ -74,7 +112,13 @@ export function App() {
     void loadHistoricalDataset()
       .then((rows) => setDataset(rows))
       .finally(() => setDatasetLoading(false));
+    void fetchEvaluationReport().then((rep) => setEvaluationReport(rep));
+    void fetchModelMetadata().then((meta) => setModelMetadata(meta));
   }, []);
+
+  useEffect(() => {
+    saveSessionHistory(history);
+  }, [history]);
 
   const handleSubmitPrediction = async () => {
     setPredicting(true);
@@ -131,7 +175,7 @@ export function App() {
 
       const sailingHours =
         Math.round((payload.distance_nm / payload.vessel_speed_knots) * 100) / 100;
-      const runId = `RUN-${String(history.length + 1).padStart(3, '0')}`;
+      const runId = generateVoyageId();
       const timestamp = new Date().toISOString().replace('T', ' ').slice(0, 19);
 
       const record: PredictionRecord = {
@@ -141,6 +185,10 @@ export function App() {
         sailingHours,
         predictedDelayHours: pred.predicted_delay_hours,
         etaHours: pred.eta_hours,
+        predictionInterval: pred.prediction_interval ?? null,
+        baseValueHours: expl.base_value_hours,
+        xaiMethod: expl.xai_method,
+        explanationEngine: expl.explanation_engine,
         factors: expl.factors,
         explanation: expl.explanation,
         weatherRouting: weatherRoutingComparison,
@@ -174,6 +222,7 @@ export function App() {
         sailingHours,
         predictedDelayHours: pred.predicted_delay_hours,
         etaHours: pred.eta_hours,
+        predictionInterval: pred.prediction_interval ?? null,
         explanation: expl.explanation,
       });
     } catch (err) {
@@ -201,6 +250,11 @@ export function App() {
 
   const handleClearSession = () => {
     setHistory([]);
+    try {
+      window.sessionStorage.removeItem(HISTORY_STORAGE_KEY);
+    } catch {
+      // Ignore
+    }
     setWhatIfResult(null);
     setEvaluatedSample([]);
     setPlannerForm(INPUT_DEFAULTS);
@@ -292,6 +346,8 @@ export function App() {
                 evaluatedSample={evaluatedSample}
                 evaluatingSample={evaluatingSample}
                 onRunSampleEvaluation={handleRunSampleEvaluation}
+                evaluationReport={evaluationReport}
+                modelMetadata={modelMetadata}
               />
             )}
 
@@ -299,6 +355,8 @@ export function App() {
               <ReportsPage
                 history={history}
                 units={units}
+                evaluationReport={evaluationReport}
+                modelMetadata={modelMetadata}
                 onNavigate={setActivePage}
               />
             )}
